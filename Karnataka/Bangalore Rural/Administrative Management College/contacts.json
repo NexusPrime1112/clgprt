@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:48Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:42:34Z",
+  "clubs": [
+    {
+      "name": "ADMINISTRATIVE Definition & Meaning - Merriam-Webster",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "merriam-webster.com\nhttps://www.merriam-webster.com › dictionary › administrative\nADMINISTRATIVE Definition & Meaning - Merriam-Webster\n\nNov 20, 2026 · The meaning of ADMINISTRATIVE is of or relating to administration or an administration : relating to the …Read more"
+    }
+  ],
   "leads": []
 }

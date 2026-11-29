@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:03Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:42:52Z",
+  "clubs": [
+    {
+      "name": "Cambridge Dictionary | English Dictionary, Translations & Thesaurus",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "cambridge.org\nhttps://dictionary.cambridge.org\nCambridge Dictionary | English Dictionary, Translations & Thesaurus\n\nThe most popular dictionary and thesaurus for learners of English. Meanings and definitions of words with pronunciations and …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Pavan.S.H",
+      "position": ":\r\n\r\n🎓 CS Student at Cambridge Institute of Technology (North Campus) | 💻 Skilled in Java & Python | ",
+      "college": "Cambridge Institute Of Technology North Campus",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/pavanhadimani",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "P G Dale ",
+      "position": "Graduated in  B. E Cambridge Institute of technology north campus in CSE branch \r\nCurrently upskilling through Python \r\n",
+      "college": "Cambridge Institute Of Technology North Campus",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "pgdale2@gmail.com",
+      "github_url": "https://github.com/pgdale",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Mohammed Saad",
+      "position": "Hello, Everyone. I am Mohammed Saad. I am studying CSE(Data Science) at Cambridge Institute of Technology North Campus. ",
+      "college": "Cambridge Institute Of Technology North Campus",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "mohammedsaad63600@gmail.com",
+      "github_url": "https://github.com/Saad63600",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Prashanth Kumar R",
+      "position": "I am Prashanth kumar R i am persuing my 3rd year Btech of computer science and engineering at cambridge institute of tec",
+      "college": "Cambridge Institute Of Technology North Campus",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/123Prashanthkumar",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }

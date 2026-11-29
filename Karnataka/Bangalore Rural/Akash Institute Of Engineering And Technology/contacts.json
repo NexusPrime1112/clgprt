@@ -5,7 +5,51 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:55Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:42:43Z",
+  "clubs": [
+    {
+      "name": "Microsoft - Official Home Page",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "microsoft.com\nhttps://www.microsoft.com › en-us\nMicrosoft - Official Home Page\n\nAt Microsoft our mission and values are to help people and businesses throughout the world realize their full potential."
+    }
+  ],
+  "leads": [
+    {
+      "name": "Harsh Chaurasia",
+      "position": "I am a student, currently pursuing my degree in Artificial Intelligence and Data Science from Akash Institute of Enginee",
+      "college": "Akash Institute Of Engineering And Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "harshchaurasia077@gmail.com",
+      "github_url": "https://github.com/harshchaurasia077-prog",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Pooja N S",
+      "position": "Final year Computer Science and Engineering student at Akash Institute of Engineering and Technology, Bangalore Rural. B",
+      "college": "Akash Institute Of Engineering And Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/PoojaGowdaNS",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }

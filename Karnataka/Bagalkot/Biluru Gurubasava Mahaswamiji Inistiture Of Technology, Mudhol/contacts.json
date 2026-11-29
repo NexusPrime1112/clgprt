@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:40Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:42:26Z",
+  "clubs": [
+    {
+      "name": "How Many Days until July 2027? | Countdown",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "days.to\nhttps://days.to › july\nHow Many Days until July 2027? | Countdown\n\n16 hours ago · As of Sunday 29 November 2026, there are 214 days until July 2027 on Thursday, 1 July 2027. That's 30 weeks and 4 …Read more"
+    }
+  ],
   "leads": []
 }
