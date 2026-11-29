@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:05:24Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:06Z",
+  "clubs": [
+    {
+      "name": "Washington vs Oregon | INCREDIBLE RIVALRY GAME! | 2026 …",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "youtube.com\nhttps://m.youtube.com › watch\nWashington vs Oregon | INCREDIBLE RIVALRY GAME! | 2026 …\n\n1 day ago · Oregon vs Washington Football Highlights. Oregon Football and Washington Football played in week 13 of the 2026 …Read more"
+    }
+  ],
   "leads": []
 }

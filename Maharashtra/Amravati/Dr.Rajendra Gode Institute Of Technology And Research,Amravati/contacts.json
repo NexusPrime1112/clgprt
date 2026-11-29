@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:08:10Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:50Z",
+  "clubs": [
+    {
+      "name": "Healthgrades | Find a Doctor - Doctor Reviews - Online Doctor …",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "healthgrades.com\nhttps://www.healthgrades.com\nHealthgrades | Find a Doctor - Doctor Reviews - Online Doctor …\n\nHealthgrades is the leading online resource for comprehensive information about physicians and hospitals."
+    }
+  ],
   "leads": []
 }
