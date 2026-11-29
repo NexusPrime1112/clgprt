@@ -5,7 +5,25 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:21:23Z",
+  "discovered_at": "2026-11-29T16:48:03Z",
   "clubs": [],
-  "leads": []
+  "leads": [
+    {
+      "name": "Tadepalli Sai Nikhil",
+      "position": "ECE Student at Koneru Lakshmaiah Education Foundation (Deemed to be University)\r\n",
+      "college": "Koneru Lakshmaiah Education Foundation Deemed To B University Off Campus Aziznagar Hyderabad",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Nikhil0109",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
 }

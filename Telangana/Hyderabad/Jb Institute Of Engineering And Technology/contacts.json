@@ -5,7 +5,25 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:15:24Z",
+  "discovered_at": "2026-11-29T16:47:25Z",
   "clubs": [],
-  "leads": []
+  "leads": [
+    {
+      "name": "Vishnu vardhan",
+      "position": "Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at JB Institute of Engineeri",
+      "college": "Jb Institute Of Engineering And Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "vishnuvardhanmvv3456@gmail.com",
+      "github_url": "https://github.com/Vishnu2556",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
 }

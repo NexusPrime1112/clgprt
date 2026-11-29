@@ -5,7 +5,25 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:25:47Z",
+  "discovered_at": "2026-11-29T16:48:24Z",
   "clubs": [],
-  "leads": []
+  "leads": [
+    {
+      "name": "chinthakindi shobharani",
+      "position": "\"MCA student at Manpower Development College (Affiliated to Osmania University). Currently focusing on Computer Applicat",
+      "college": "Manpower Development College",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/chinthakindishobarani-oss",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
 }
