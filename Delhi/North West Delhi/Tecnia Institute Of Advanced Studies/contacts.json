@@ -3,70 +3,8 @@
   "state": "Delhi",
   "city": "North West Delhi",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:43:41Z",
-  "clubs": [
-    {
-      "name": "BJ's Wholesale Club - Low Prices from Leading Brands",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "bjs.com\nhttps://www.bjs.com\nBJ's Wholesale Club - Low Prices from Leading Brands\n\nShop BJ's Wholesale Club online and in-club for all your needs from groceries and paper products to TVs and tires. Join today to …Read more"
-    }
-  ],
-  "leads": [
-    {
-      "name": "Ritik Garg",
-      "position": "Data Analyst Intern || Web Development Enthusiast || Python, SQL, Power BI || BCA 🎓 Student at Tecnia Institute of Advan",
-      "college": "Tecnia Institute Of Advanced Studies",
-      "city": "North West Delhi",
-      "platform": "github",
-      "linkedin_url": "",
-      "instagram_url": "",
-      "email": "ritikgarg8910@gmail.com",
-      "github_url": "https://github.com/RitikGarg89",
-      "twitter_url": "",
-      "connections": null,
-      "followers": "0",
-      "reach_summary": "GH Fol: 0",
-      "status": "DISCOVERED",
-      "state": "Delhi"
-    },
-    {
-      "name": "Tanishk Gupta",
-      "position": "AI & Data Science Enthusiast | BCA Student @ Tecnia Institute of Advanced Studies | Microsoft Learn Student Ambassador A",
-      "college": "Tecnia Institute Of Advanced Studies",
-      "city": "North West Delhi",
-      "platform": "github",
-      "linkedin_url": "",
-      "instagram_url": "",
-      "email": "guptatanishk1806@gmail.com",
-      "github_url": "https://github.com/tanishkgupta365",
-      "twitter_url": "",
-      "connections": null,
-      "followers": "0",
-      "reach_summary": "GH Fol: 0",
-      "status": "DISCOVERED",
-      "state": "Delhi"
-    },
-    {
-      "name": "Saksham Yadav",
-      "position": "ICT | Student of Tecnia Institute Of Advanced Studies",
-      "college": "Tecnia Institute Of Advanced Studies",
-      "city": "North West Delhi",
-      "platform": "github",
-      "linkedin_url": "",
-      "instagram_url": "",
-      "email": "sakshamyadav0807@gmail.com",
-      "github_url": "https://github.com/Sakshamyadav018",
-      "twitter_url": "",
-      "connections": null,
-      "followers": "0",
-      "reach_summary": "GH Fol: 0",
-      "status": "DISCOVERED",
-      "state": "Delhi"
-    }
-  ]
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:08:28Z",
+  "leads": []
 }
