@@ -3,18 +3,8 @@
   "state": "Delhi",
   "city": "North West Delhi",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:42:57Z",
-  "clubs": [
-    {
-      "name": "Delhi - Wikipedia",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › Delhi\nDelhi - Wikipedia\n\nNew Delhi is jointly administered by the federal government of India and the local government of Delhi, and serves as the capital of …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:05:49Z",
   "leads": []
 }
