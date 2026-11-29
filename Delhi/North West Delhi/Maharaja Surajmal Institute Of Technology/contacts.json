@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:45Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:30Z",
+  "clubs": [
+    {
+      "name": "Maharaja - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Maharaja\nMaharaja - Wikipedia\n\nMaharaja[a] (also spelled Maharajah or Maharaj; lit. 'great ruler'; feminine: Maharani or Maharajin) [2] is a royal title in the Indian …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Shubham Pal",
+      "position": "Information Technology Undergrad at Maharaja Surajmal Institute of technology",
+      "college": "Maharaja Surajmal Institute Of Technology",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "www.linkedin.com/in/shubhampal98",
+      "instagram_url": "",
+      "email": "shubhampal1898@gmail.com",
+      "github_url": "https://github.com/shubhampal98",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "19",
+      "reach_summary": "GH Fol: 19",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Abuzaid",
+      "position": "Second year computer science student at Maharaja Surajmal Institute of Technology",
+      "college": "Maharaja Surajmal Institute Of Technology",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Abuzaid-01",
+      "twitter_url": "https://x.com/Abuzaid340209",
+      "connections": null,
+      "followers": "11",
+      "reach_summary": "GH Fol: 11",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Ayush Jain",
+      "position": "Tech Enthusiast pursuing B.Tech at Maharaja Surajmal Institute of Technology, Delhi. ",
+      "college": "Maharaja Surajmal Institute Of Technology",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "aayushhjain23@gmail.com",
+      "github_url": "https://github.com/infinity052",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "18",
+      "reach_summary": "GH Fol: 18",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Varun Singh",
+      "position": " Information Technology undergraduate at Maharaja Surajmal Institute of Technology,New Delhi\r\n\r\n",
+      "college": "Maharaja Surajmal Institute Of Technology",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "https://www.linkedin.com/in/varun-singh-49a78216b/",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/VarunSingh029",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "7",
+      "reach_summary": "GH Fol: 7",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    }
+  ]
 }

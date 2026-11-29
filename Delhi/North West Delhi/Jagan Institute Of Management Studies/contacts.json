@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:38Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:23Z",
+  "clubs": [
+    {
+      "name": "Resultados de Animalitos de Hoy | Venezuela | TuAzar",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "tuazar.com\nhttps://www.tuazar.com › loteria › animalitos › resultados\nResultados de Animalitos de Hoy | Venezuela | TuAzar\n\nNov 10, 2026 · Revisa en TuAzar.com los resultados de los sorteos de lotería actuales de Venezuela, en su día y horario."
+    }
+  ],
+  "leads": [
+    {
+      "name": "Charu Gupta",
+      "position": "MCA Student at Jagan Institute of Management Studies ",
+      "college": "Jagan Institute Of Management Studies",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/guptacharu01",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "JIMS",
+      "position": "Jagan Institute of Management Studies",
+      "college": "Jagan Institute Of Management Studies",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "info@jimsindia.org",
+      "github_url": "https://github.com/jims-india",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Yogesh Kumar ",
+      "position": "Assistant Professor in Information Technology , Jagan Institute of Management Studies  Rohini Delhi . With 15 years of e",
+      "college": "Jagan Institute Of Management Studies",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/sangwan130",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Neerja Modi",
+      "position": "BCA Student at Jagan Institute of Management Studies | Python | DBMS | Data Analysis | Power BI | NPTEL Top 5% Learner",
+      "college": "Jagan Institute Of Management Studies",
+      "city": "North West Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/neerjamodi114-design",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    }
+  ]
 }
