@@ -3,18 +3,8 @@
   "state": "Delhi",
   "city": "North Delhi",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:42:48Z",
-  "clubs": [
-    {
-      "name": "Swami Vivekananda - Wikipedia",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Swami_Vivekananda\nSwami Vivekananda - Wikipedia\n\nSwami Vivekananda (/ ˈswɑːmi ˌvɪveɪˈkɑːnəndə / listen ⓘ) [a] (12 January 1863 – 4 July 1902), born Narendranath Datta, [b] was an …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:05:16Z",
   "leads": []
 }
