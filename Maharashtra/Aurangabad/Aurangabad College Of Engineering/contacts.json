@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:25:42Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:55:16Z",
+  "clubs": [
+    {
+      "name": "Aurangabad - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Aurangabad\nAurangabad - Wikipedia\n\nAurangabad (pronunciation ⓘ), [6][7] officially Chhatrapati Sambhajinagar[8][9][10] is a city in the Indian state of Maharashtra. [9] It is …Read more"
+    }
+  ],
   "leads": []
 }

@@ -5,7 +5,34 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:27:08Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:55:30Z",
+  "clubs": [
+    {
+      "name": "The Best CD Rates Of November 2026 (Up To 5.30% APY) - Forbes",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "forbes.com\nhttps://www.forbes.com › advisor › banking › cds › best-cd-rates\nThe Best CD Rates Of November 2026 (Up To 5.30% APY) - Forbes\n\nNov 10, 2026 · The best CD rates currently reach as high as 5.30% APY. Here are the best CD rates for more than a dozen different …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "DEVANAND RAUT ",
+      "position": "B-TECH LEARNING \r\nCDS COLLEGE OF ENGINEERING \r\n#Python #Html ",
+      "college": "Cds College Of Engineering",
+      "city": "Aurangabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "dgrautpatil@gmail.com",
+      "github_url": "https://github.com/dgrautpatil",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Maharashtra"
+    }
+  ]
 }
