@@ -5,7 +5,34 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:28Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:23Z",
+  "clubs": [
+    {
+      "name": "How to Make Mayonnaise - Allrecipes",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "allrecipes.com\nhttps://www.allrecipes.com › article › making-mayonnaise\nHow to Make Mayonnaise - Allrecipes\n\nMay 30, 2026 · Learn how to make your own quick and easy mayo with ingredients you likely have on hand."
+    }
+  ],
+  "leads": [
+    {
+      "name": "BHUVAN H T",
+      "position": "HARSHA INSTITUTE OF TECHNOLOGY\r\nENGINEERING STUDENT\r\n",
+      "college": "Harsha Institute Of Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/bhuvanht42-oss",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }

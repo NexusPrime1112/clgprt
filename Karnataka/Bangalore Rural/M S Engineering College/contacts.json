@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:44Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:40Z",
+  "clubs": [
+    {
+      "name": "M - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki\nM - Wikipedia\n\nM (minuscule: m) is the thirteenth letter of the Latin alphabet, used in the modern English alphabet, the alphabets of several Western …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Jatin dev",
+      "position": "Student at I.M.S. ENGINEERING COLLEGE,\r\n\r\nBeginner - AI/ML | JAVA | C++ | Python\r\n",
+      "college": "M S Engineering College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/JatinKr876",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Preetham K A",
+      "position": "Hii, I am Preetham\r\nStudying in M S Engineering College",
+      "college": "M S Engineering College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Preethamkun",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Ayush shukla",
+      "position": "Currently 4th year student at I.M.S Engineering College and\r\nPassionate about Data analyst role.",
+      "college": "M S Engineering College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "ayushshukla752494@gmail.com",
+      "github_url": "https://github.com/Ayush7524",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Tilak Shrikar Naik",
+      "position": "Studying In M S Engineering college",
+      "college": "M S Engineering College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/tilaknaik1",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }

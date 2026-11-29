@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:35Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:32Z",
+  "clubs": [
+    {
+      "name": "Motivational Biases - Sources of Insight",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "sourcesofinsight.com\nhttps://sourcesofinsight.com › motivational-biases\nMotivational Biases - Sources of Insight\n\nThose are motivational biases. What are Motivational Biases? Motivational biases come from your goals, desires, and rewards. They …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Chidambaram-CPS",
+      "position": "Pursuing BCA with Analytics @ Kristu jayanti college",
+      "college": "Kristu Jayanti College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "chidambaramps081@gmail.com",
+      "github_url": "https://github.com/Chidambaram-CPS",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "59",
+      "reach_summary": "GH Fol: 59",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "ABHINAV GR",
+      "position": "Pursuing BCA with Analytics @ Kristu jayanti college",
+      "college": "Kristu Jayanti College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "githubabhinav77@gmail.com",
+      "github_url": "https://github.com/ABHINAV-GR77",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "60",
+      "reach_summary": "GH Fol: 60",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Ryan Mathew",
+      "position": "2nd year BCA with Data Analytics student from Kristu Jayanti College.",
+      "college": "Kristu Jayanti College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Cofe-123",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "45",
+      "reach_summary": "GH Fol: 45",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "prahalad singh",
+      "position": "BCA STUDENT | pursuing BCA with a specialization in analytics at kristu jayanti college..",
+      "college": "Kristu Jayanti College",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "prahalad53150@gmail.com",
+      "github_url": "https://github.com/Prahaladsingh221",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "57",
+      "reach_summary": "GH Fol: 57",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }

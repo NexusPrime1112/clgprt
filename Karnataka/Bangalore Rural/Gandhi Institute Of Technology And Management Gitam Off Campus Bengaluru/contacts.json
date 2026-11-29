@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:21Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:16Z",
+  "clubs": [
+    {
+      "name": "Mahatma Gandhi - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › Mahatma_Gandhi\nMahatma Gandhi - Wikipedia\n\nGandhi's birthday, 2 October, is commemorated in India as Gandhi Jayanti, a national holiday, and worldwide as the International …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Areef Khan",
+      "position": "\r\nI am Areef Khan, pursuing B.Tech in Computer Science at Gandhi Institute of Technology and Management (GITAM). I have ",
+      "college": "Gandhi Institute Of Technology And Management Gitam Off Campus Bengaluru",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Areeff10",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Prasanth",
+      "position": "Student at Gandhi Institute of Technology and Management (GITAM) || Absolute Learner ||",
+      "college": "Gandhi Institute Of Technology And Management Gitam Off Campus Bengaluru",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "prasanthboddeda@gmail.com",
+      "github_url": "https://github.com/Prasanthb3399",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Polishetwar Sravani",
+      "position": "I'm a student pursuing btech in Mahatma gandhi institute of technology and aspirant of gaining knowledge, skills require",
+      "college": "Gandhi Institute Of Technology And Management Gitam Off Campus Bengaluru",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/PolishetwarSravani",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Bijaya senapati",
+      "position": "Student at Gandhi Institute of Technology and Management, BBSR B.Tech in CSE. | Aspiring Software Developer | Passionate",
+      "college": "Gandhi Institute Of Technology And Management Gitam Off Campus Bengaluru",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "bijay9692323118@gmail.com",
+      "github_url": "https://github.com/BIJAYASENAPATI",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }
