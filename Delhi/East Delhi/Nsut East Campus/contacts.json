@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:39Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:42:24Z",
+  "clubs": [
+    {
+      "name": "Fort Valley, GA | Super-Sod | Georgia's farm-fresh sod",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "supersod.com\nhttps://info.supersod.com › middle-georgia\nFort Valley, GA | Super-Sod | Georgia's farm-fresh sod\n\nSuper-Sod is your ultimate source for sod, grass seed, and Soil³ bulk compost. Our farms across the Southeast provide superior, …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Deepali Verma",
+      "position": "Student at NSUT(East Campus)",
+      "college": "Nsut East Campus",
+      "city": "East Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/DeepaliVerma011",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "8",
+      "reach_summary": "GH Fol: 8",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Prabhat sharma",
+      "position": "\r\nPROGRAMMER | DEVELOPER | ARTIST | NSUT-East Campus",
+      "college": "Nsut East Campus",
+      "city": "East Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "prabhat.04011998@gmail.com",
+      "github_url": "https://github.com/prabhat04011998",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "6",
+      "reach_summary": "GH Fol: 6",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "PUNEET DHIMAN",
+      "position": "Full Stack Developer | Coder | NSUT East Campus 23",
+      "college": "Nsut East Campus",
+      "city": "East Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/puneetdhiman06",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "7",
+      "reach_summary": "GH Fol: 7",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "MOHAMMAD KAIF",
+      "position": "Student at NSUT East Campus \r\n",
+      "college": "Nsut East Campus",
+      "city": "East Delhi",
+      "platform": "github",
+      "linkedin_url": "https://www.linkedin.com/in/mohammad-kaif-1809a7192",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/MohammadKaif1",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "4",
+      "reach_summary": "GH Fol: 4",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    }
+  ]
 }

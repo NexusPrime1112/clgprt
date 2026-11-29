@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:48Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:42:33Z",
+  "clubs": [
+    {
+      "name": "SMK Negeri 1 Windusari",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "smkn1windusari.sch.id\nhttps://smkn1windusari.sch.id › profil-sekolah › guru-dan...\nSMK Negeri 1 Windusari\n\nMungkid – SMK Negeri 1 Windusari kembali mengukir prestasi membanggakan dengan meraih Juara 1 Festival Budaya Berkarya...Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Jitender Mittal",
+      "position": "Student at Guru Tegh Bahadur Institute of Technology",
+      "college": "Guru Tegh Bahadur Institute Of Technology",
+      "city": "New Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "jitendermittal8697@gmail.com",
+      "github_url": "https://github.com/jitendermittal8697",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "8",
+      "reach_summary": "GH Fol: 8",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Manpreet Kaur",
+      "position": "Student at Guru Tegh Bahadur Institute Of Technology\r\nFrontend Developer",
+      "college": "Guru Tegh Bahadur Institute Of Technology",
+      "city": "New Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "kmanpreet0150@gmail.com",
+      "github_url": "https://github.com/ManpreetKaur0715",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "BISHMEET KAUR",
+      "position": "Student at GURU TEGH BAHADUR INSTITUTE OF TECHNOLOGY",
+      "college": "Guru Tegh Bahadur Institute Of Technology",
+      "city": "New Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/BishmeetKaur",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "MD SHEZAD ANSARI",
+      "position": "Passionate Java Backend Developer 🚀 | Student at Guru Tegh Bahadur Institute of Technology 🎓 | Turning Coffee into Code ",
+      "college": "Guru Tegh Bahadur Institute Of Technology",
+      "city": "New Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/shezad-linux",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    }
+  ]
 }

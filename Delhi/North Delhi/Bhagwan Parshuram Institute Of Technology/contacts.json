@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:57Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:42:40Z",
+  "clubs": [
+    {
+      "name": "Osho - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › Osho\nOsho - Wikipedia\n\nOsho, who from childhood was called Rajneesh (a nickname from the Sanskrit रजनी, rajanee, \"night\", and ईश, isha, \"lord\") was born …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Kunal Rawat",
+      "position": "IT Student from Bhagwan Parshuram Institute of Technology !!\r\n",
+      "college": "Bhagwan Parshuram Institute Of Technology",
+      "city": "North Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "kunal.rawat.official@gmail.com",
+      "github_url": "https://github.com/Kunal-Rawat22",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "11",
+      "reach_summary": "GH Fol: 11",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "BPIT Open Source Community (BOSC)",
+      "position": "An open source organization of Bhagwan Parshuram Institute of Technology.",
+      "college": "Bhagwan Parshuram Institute Of Technology",
+      "city": "North Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "bosc@bpitindia.com",
+      "github_url": "https://github.com/Bpitorg",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "11",
+      "reach_summary": "GH Fol: 11",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Harshit Sachdeva",
+      "position": "SDE@ CG Infinity |\r\nFinal Year B.Tech (IT) Student at Bhagwan Parshuram Institute of Technology\r\n",
+      "college": "Bhagwan Parshuram Institute Of Technology",
+      "city": "North Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Harshitron",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "8",
+      "reach_summary": "GH Fol: 8",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    },
+    {
+      "name": "Aastha Jain",
+      "position": "Student at Bhagwan Parshuram Institute Of Technology | Cse’26 | C| C++| Beginner in DSA | Front End Developer",
+      "college": "Bhagwan Parshuram Institute Of Technology",
+      "city": "North Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Aashi19234",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "13",
+      "reach_summary": "GH Fol: 13",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    }
+  ]
 }
