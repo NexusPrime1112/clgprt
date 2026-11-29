@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:34:24Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:55:22Z",
+  "clubs": [
+    {
+      "name": "Pricing Strategy Consulting for Revenue Growth | Acustrategy",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "acustrategy.com\nhttps://acustrategy.com\nPricing Strategy Consulting for Revenue Growth | Acustrategy\n\nPricing strategy consulting for B2B and PE-backed companies. Acustrategy helps optimize pricing, packaging, and monetization to …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Sadan Mian",
+      "position": "Zakir Husain College of Engineering and Technology | AMU",
+      "college": "Zakir Husain College Of Engineering & Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/sadanmian",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "6",
+      "reach_summary": "GH Fol: 6",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Naveen Kumar",
+      "position": "Computer Engineering Student, Zakir Husain College Of Engineering & Technology, Aligarh Muslim University",
+      "college": "Zakir Husain College Of Engineering & Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "naveen2951996@gmail.com",
+      "github_url": "https://github.com/naveen-ku",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "20",
+      "reach_summary": "GH Fol: 20",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "VIKALP",
+      "position": "Software Developer@StarlabCapital|\r\nB.Tech in Artificial Intelligence \r\nZakir Husain College of engineering and Technolo",
+      "college": "Zakir Husain College Of Engineering & Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/vikalp026var",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "14",
+      "reach_summary": "GH Fol: 14",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Asmer Hamid Ali",
+      "position": "ECE Undergrad at Zakir Husain College of Engineering and Technology, AMU",
+      "college": "Zakir Husain College Of Engineering & Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "asmerali4feb@gmail.com",
+      "github_url": "https://github.com/Asmer-Hamid-Ali",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "6",
+      "reach_summary": "GH Fol: 6",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    }
+  ]
 }

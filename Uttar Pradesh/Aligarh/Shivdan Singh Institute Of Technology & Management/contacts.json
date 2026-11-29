@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:28:35Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:54:21Z",
+  "clubs": [
+    {
+      "name": "Which zoo is better, Riverbanks Zoo (Columbia, SC) or the North ...",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "city-data.com\nhttps://www.city-data.com › forum › charlotte\nWhich zoo is better, Riverbanks Zoo (Columbia, SC) or the North ...\n\nApr 29, 2010 · NC Zoo is a safari zoo the animals probably more happy because they have more natural type habitat. This is …"
+    }
+  ],
   "leads": []
 }

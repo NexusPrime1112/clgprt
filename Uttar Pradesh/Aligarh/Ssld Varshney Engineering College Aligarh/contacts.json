@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:30:01Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:54:36Z",
+  "clubs": [
+    {
+      "name": "GitHub - icyavocado/calibre-annas-archive: Calibre store plugin for ...",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "github.com\nhttps://github.com › icyavocado › calibre-annas-archive\nGitHub - icyavocado/calibre-annas-archive: Calibre store plugin for ...\n\nApr 26, 2026 · Calibre store plugin for Anna's Archive. Contribute to icyavocado/calibre-annas-archive development by creating an …"
+    }
+  ],
   "leads": []
 }

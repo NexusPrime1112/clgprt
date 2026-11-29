@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:31:29Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:54:52Z",
+  "clubs": [
+    {
+      "name": "Vision (Marvel Comics) - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Vision_(Marvel_Comics)\nVision (Marvel Comics) - Wikipedia\n\nA great fan of Golden Age heroes, he first thought to bring back Aarkus, a 1940s hero who had been called the Vision due to his …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Oche Success",
+      "position": "machine learning engeeneer\r\nTrained at New Vision Institute of Technology\r\n@Nvit",
+      "college": "Vision Institute Of Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Success-dev",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "3",
+      "reach_summary": "GH Fol: 3",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Vision Institute of Technology",
+      "position": "GitHub Student/Org",
+      "college": "Vision Institute Of Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/vispad-complexity",
+      "twitter_url": "https://x.com/VspadComplexity",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Goodluck Awele",
+      "position": "I am an AWS restart graduate from New Vision Institute of Technology",
+      "college": "Vision Institute Of Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/cloudviper",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Sumesh",
+      "position": "i am currently 4 year computer science engineering (AI & ML)/intern #codesoft /i am currently study the vision institute",
+      "college": "Vision Institute Of Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/SUMESH21",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    }
+  ]
 }
