@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Amravati",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:54:17Z",
-  "clubs": [
-    {
-      "name": "Tee Higgins Injury Update: Health, Status and Outlook",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "fantasy-injury-news.com\nhttps://fantasy-injury-news.com › players › tee-higgins\nTee Higgins Injury Update: Health, Status and Outlook\n\n4 days ago · Tee Higgins injury news: Is the Bengals WR playing this week? Live status, his 2023-24 hamstring history and fantasy …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:34:07Z",
   "leads": []
 }

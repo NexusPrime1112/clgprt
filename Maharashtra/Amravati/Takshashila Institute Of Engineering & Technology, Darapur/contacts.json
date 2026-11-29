@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Amravati",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:54:46Z",
-  "clubs": [
-    {
-      "name": "Custom Pet Portraits & Handmade Pet Gifts | PetPortraArt",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "petportraart.com\nhttps://petportraart.com\nCustom Pet Portraits & Handmade Pet Gifts | PetPortraArt\n\nTurn your pet photos into handmade portraits, felt replicas, 3D figurines, crystal keepsakes and personalized gifts. Preview and …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:36:07Z",
   "leads": []
 }
