@@ -1,0 +1,20 @@
+{
+  "college": "Government S. K. S. J. T. Institute",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:56:04Z",
+  "clubs": [
+    {
+      "name": "Government - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Government\nGovernment - Wikipedia\n\nIn British English, \"government\" sometimes refers to what is also known as a \"ministry\" or an \"administration\", i.e., the policies and …"
+    }
+  ],
+  "leads": []
+}

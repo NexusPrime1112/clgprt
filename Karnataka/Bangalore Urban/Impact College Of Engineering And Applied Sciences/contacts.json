@@ -1,0 +1,46 @@
+{
+  "college": "Impact College Of Engineering And Applied Sciences",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:57:17Z",
+  "clubs": [],
+  "leads": [
+    {
+      "name": "Ganesh Jadhav",
+      "position": "Python Full-Stack Developer | BE (AI & ML), Final Year — Impact College of Engineering and Applied Sciences, Bangalore",
+      "college": "Impact College Of Engineering And Applied Sciences",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "https://www.linkedin.com/in/ganesh-jadhav-104156429/",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Ganeshjadhav9611",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Chiranjeevi SM",
+      "position": "BE 3rd Year CSE student at Impact College of Engineering And Appllied Sciences",
+      "college": "Impact College Of Engineering And Applied Sciences",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "chiru14328@gmail.com",
+      "github_url": "https://github.com/chiru1328",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}
