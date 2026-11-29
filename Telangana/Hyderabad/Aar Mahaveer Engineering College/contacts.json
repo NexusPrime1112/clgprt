@@ -5,7 +5,34 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:08Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:42:49Z",
+  "clubs": [
+    {
+      "name": "AAR Corp - AAR is an independent provider of aviation services …",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "aarcorp.com\nhttps://www.aarcorp.com\nAAR Corp - AAR is an independent provider of aviation services …\n\n5 days ago · AAR is an award-winning provider of aviation parts, repair, software, and government solutions worldwide. Doing it right. …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "hemanth-developer",
+      "position": "Student at AAR Mahaveer Engineering College",
+      "college": "Aar Mahaveer Engineering College",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/hemanth-developer",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
 }

@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:42Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:42:26Z",
+  "clubs": [
+    {
+      "name": "Ulta Beauty - Official Site",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "ulta.com\nhttps://www.ulta.com\nUlta Beauty - Official Site\n\nULTA Beauty offers customers prestige & mass cosmetics, makeup, fragrance, skincare, bath & body, haircare tools & salon. …Read more"
+    }
+  ],
   "leads": []
 }
