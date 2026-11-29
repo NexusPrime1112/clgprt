@@ -5,7 +5,34 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:03Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:44Z",
+  "clubs": [
+    {
+      "name": "Bots | Nitro Wiki | Fandom",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "fandom.com\nhttps://nitro.fandom.com › wiki › Bots\nBots | Nitro Wiki | Fandom\n\nConsidering that ghost racer accounts all seem to meet specific criteria, it is plausible that they are a feature implemented by Nitro …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Priyanshu Sharma",
+      "position": "a frontend developer and currently pursuing MCA (Master of Computer Applications) from Banarsidas Chandiwala Institute o",
+      "college": "Banarsidas Chandiwala Institute Of Information Technology",
+      "city": "South Delhi",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/priyanshu083",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Delhi"
+    }
+  ]
 }
