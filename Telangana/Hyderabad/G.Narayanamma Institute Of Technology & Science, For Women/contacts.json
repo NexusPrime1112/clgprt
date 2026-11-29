@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:10:58Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:02Z",
+  "clubs": [
+    {
+      "name": "Google",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "google.com\nhttps://www.google.com\nGoogle\n\nSearch the world's information, including webpages, images, videos and more. Google has many special features to help you find …"
+    }
+  ],
   "leads": []
 }

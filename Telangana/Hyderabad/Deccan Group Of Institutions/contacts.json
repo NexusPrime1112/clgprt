@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:08:03Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:34Z",
+  "clubs": [
+    {
+      "name": "Deccan Chronicle - News Headlines | Today Headlines | Hyderabad …",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "deccanchronicle.com\nhttps://www.deccanchronicle.com\nDeccan Chronicle - News Headlines | Today Headlines | Hyderabad …\n\n1 day ago · News Headlines: Deccan Chronicle provides exclusive top stories of the day, today headlines from politics, current affairs …"
+    }
+  ],
   "leads": []
 }

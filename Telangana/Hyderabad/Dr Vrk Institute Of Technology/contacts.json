@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:09:31Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:49Z",
+  "clubs": [
+    {
+      "name": "Find a Doctor | Ohio State Medical Center",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "osu.edu\nhttps://wexnermedical.osu.edu › find-a-doctor\nFind a Doctor | Ohio State Medical Center\n\nFind top ranked Central Ohio doctors today at the Ohio State Medical Center. Search by condition, specialty or urgent care."
+    }
+  ],
   "leads": []
 }

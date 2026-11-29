@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:05:26Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:03Z",
+  "clubs": [
+    {
+      "name": "CMR meaning in transport : what is CMR, eCMR, and the CMR …",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "shiptify.com\nhttps://www.shiptify.com › en › blog › cmr-transport\nCMR meaning in transport : what is CMR, eCMR, and the CMR …\n\nNov 19, 2026 · What is a CMR document? A CMR document, also called a CMR consignment note, is the standardized transport …"
+    }
+  ],
   "leads": []
 }

@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:06:35Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:19Z",
+  "clubs": [
+    {
+      "name": "CSI: Crime Scene Investigation (TV Series 2000–2015) - IMDb",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "imdb.com\nhttps://www.imdb.com › title\nCSI: Crime Scene Investigation (TV Series 2000–2015) - IMDb\n\nCSI: Crime Scene Investigation: Created by Anthony E. Zuiker. With William Petersen, Laurence Fishburne, Ted Danson, George …"
+    }
+  ],
   "leads": []
 }
