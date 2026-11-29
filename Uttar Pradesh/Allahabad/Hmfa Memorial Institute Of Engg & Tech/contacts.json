@@ -1,0 +1,20 @@
+{
+  "college": "Hmfa Memorial Institute Of Engg & Tech.",
+  "state": "Uttar Pradesh",
+  "city": "Allahabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:55:56Z",
+  "clubs": [
+    {
+      "name": "Healthcare Financial Management Association | HFMA",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "hfma.org\nhttps://www.hfma.org\nHealthcare Financial Management Association | HFMA\n\nThe Healthcare Financial Management Association (HFMA) equips its members to navigate a complex healthcare landscape. …"
+    }
+  ],
+  "leads": []
+}

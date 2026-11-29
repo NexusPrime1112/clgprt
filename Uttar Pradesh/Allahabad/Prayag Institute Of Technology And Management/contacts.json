@@ -1,0 +1,29 @@
+{
+  "college": "Prayag Institute Of Technology And Management",
+  "state": "Uttar Pradesh",
+  "city": "Allahabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:56:56Z",
+  "clubs": [],
+  "leads": [
+    {
+      "name": "Pranod Kumar Mishra ",
+      "position": "Assistant Professor @ Department of Computer Science & Engineering / Department of Compter Appliaction in Prayag Institu",
+      "college": "Prayag Institute Of Technology And Management",
+      "city": "Allahabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "kmishrapramod@gmail.com",
+      "github_url": "https://github.com/Pramod-PITM",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    }
+  ]
+}

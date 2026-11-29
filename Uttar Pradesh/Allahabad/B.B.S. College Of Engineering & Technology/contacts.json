@@ -1,0 +1,20 @@
+{
+  "college": "B.B.S. College Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Allahabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:55:39Z",
+  "clubs": [
+    {
+      "name": "B - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki\nB - Wikipedia\n\nB (minuscule: b) is the second letter of the Latin alphabet, used in the modern English alphabet, the alphabets of other western …"
+    }
+  ],
+  "leads": []
+}

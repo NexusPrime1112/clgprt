@@ -1,0 +1,89 @@
+{
+  "college": "Institute Of Engineering And Rural Technology",
+  "state": "Uttar Pradesh",
+  "city": "Allahabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:56:10Z",
+  "clubs": [
+    {
+      "name": "INSTITUTE Definition & Meaning - Merriam-Webster",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "merriam-webster.com\nhttps://www.merriam-webster.com › dictionary › institute\nINSTITUTE Definition & Meaning - Merriam-Webster\n\nNov 9, 2012 · The meaning of INSTITUTE is something that is instituted. How to use institute in a sentence."
+    }
+  ],
+  "leads": [
+    {
+      "name": "Institute of Engineering and Rural Technology ",
+      "position": "Institute of Engineering and Rural Technology is a state government engineering institution in Allahabad (officially Pra",
+      "college": "Institute Of Engineering And Rural Technology",
+      "city": "Allahabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "itssvinayak@gmail.com",
+      "github_url": "https://github.com/IERT-Prayagraj",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Institute Of Engineering and Rural Technology, Prayagraj ",
+      "position": "Welcome to the official GitHub page of the Institute of Engineering and Rural Technology (IERT), Prayagraj.",
+      "college": "Institute Of Engineering And Rural Technology",
+      "city": "Allahabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "mailedd@iert.ac.in",
+      "github_url": "https://github.com/iertprayagraj",
+      "twitter_url": "https://x.com/IertPrayagraj",
+      "connections": null,
+      "followers": "4",
+      "reach_summary": "GH Fol: 4",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Ishika Jaiswal",
+      "position": "I am a B.Tech CSE 3rd year student at Institute of Engineering and Rural Technology, Allahabad...",
+      "college": "Institute Of Engineering And Rural Technology",
+      "city": "Allahabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Ishika06",
+      "twitter_url": "https://x.com/Ishikaj06",
+      "connections": null,
+      "followers": "5",
+      "reach_summary": "GH Fol: 5",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Majazul Haque",
+      "position": "I graduated in 2023 from the Institute of Engineering and Rural Technology, Allahabad, with a major in Computer Science ",
+      "college": "Institute Of Engineering And Rural Technology",
+      "city": "Allahabad",
+      "platform": "github",
+      "linkedin_url": "linkedin.com/in/majaz-ul-haque-683b1b239",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/majazulhaque",
+      "twitter_url": "https://x.com/imsharzel",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    }
+  ]
+}
