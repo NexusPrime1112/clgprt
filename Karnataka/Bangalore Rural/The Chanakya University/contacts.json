@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:51Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:51:06Z",
+  "clubs": [
+    {
+      "name": "The - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › The\nThe - Wikipedia\n\nThe is a grammatical article in English, denoting nouns that are already or about to be mentioned, under discussion, implied or …"
+    }
+  ],
   "leads": []
 }

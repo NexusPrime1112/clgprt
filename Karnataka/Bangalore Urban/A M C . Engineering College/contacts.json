@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:05:09Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:51:21Z",
+  "clubs": [
+    {
+      "name": "A - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki\nA - Wikipedia\n\nPronunciation of the name of the letter a in European languages. /a/ and /aː/ can differ phonetically between [a], [ä], [æ] and [ɑ] …"
+    }
+  ],
   "leads": []
 }

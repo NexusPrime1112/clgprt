@@ -5,7 +5,56 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:40Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:50:52Z",
+  "clubs": [
+    {
+      "name": "en.wikipedia.org\nhttps://en.wikipedia.org › wiki › Sir\nSir - Wikipedia",
+      "platform": "web",
+      "url": "https://en.wikipedia.org/wiki/Sir",
+      "email": "",
+      "followers": null,
+      "snippet": "en.wikipedia.org\nhttps://en.wikipedia.org › wiki › Sir\nSir - Wikipedia\n\nSir is a formal honorific address in English for men, derived from Sire in the High Middle Ages. Both are derived from the Old French \" Sire \" (Lord), which was brought to England by the French-speaking Normans."
+    },
+    {
+      "name": "ceotelangana.nic.in\nhttps://ceotelangana.nic.in › SIR_2026\nSIR (Special Intensive Revision) - 2026 - CEO",
+      "platform": "web",
+      "url": "https://ceotelangana.nic.in/SIR_2026.html",
+      "email": "",
+      "followers": null,
+      "snippet": "ceotelangana.nic.in\nhttps://ceotelangana.nic.in › SIR_2026\nSIR (Special Intensive Revision) - 2026 - CEO\n\nJun 25, 2026 · SIR (Special Intensive Revision) - 2026 Key Dates House-to-House Enumeration 25.06.2026 – 10.08.2026"
+    },
+    {
+      "name": "voters.eci.gov.in\nhttps://voters.eci.gov.in\nCitizen Service Portal",
+      "platform": "web",
+      "url": "https://voters.eci.gov.in/",
+      "email": "",
+      "followers": null,
+      "snippet": "voters.eci.gov.in\nhttps://voters.eci.gov.in\nCitizen Service Portal\n\nJul 29, 2026 · View current election results or view past election results and statistical report. The Election Commission of India is an autonomous constitutional authority responsible for administering Union and State election processes in India."
+    },
+    {
+      "name": "ceotelangana.nic.in\nhttps://ceotelangana.nic.in › home\nCeo-Telangana",
+      "platform": "web",
+      "url": "https://ceotelangana.nic.in/home.html",
+      "email": "",
+      "followers": null,
+      "snippet": "ceotelangana.nic.in\nhttps://ceotelangana.nic.in › home\nCeo-Telangana\n\nWelcome to Office of the Chief Electoral Officer Telangana. The Chief Electoral Office functions under the overall supervision and control of the Election Commission of India."
+    },
+    {
+      "name": "merriam-webster.com\nhttps://www.merriam-webster.com › dictionary › sir\nSIR Definition & Meaning - Merriam-Webster",
+      "platform": "web",
+      "url": "https://www.merriam-webster.com/dictionary/sir",
+      "email": "",
+      "followers": null,
+      "snippet": "merriam-webster.com\nhttps://www.merriam-webster.com › dictionary › sir\nSIR Definition & Meaning - Merriam-Webster\n\nNov 2, 2026 · The meaning of SIR is a man entitled to be addressed as sir —used as a title before the given name of a knight or baronet and formerly sometimes before the given name of a priest."
+    },
+    {
+      "name": "Sir - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Sir\nSir - Wikipedia\n\nSir is a formal honorific address in English for men, derived from Sire in the High Middle Ages. Both are derived from the Old French …"
+    }
+  ],
   "leads": []
 }
