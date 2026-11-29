@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:54Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:43:51Z",
+  "clubs": [
+    {
+      "name": "30 Cutest Puppy Breeds That Melt Hearts Instantly",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "dogbreedpro.com\nhttps://dogbreedpro.com › cutest-puppy-breeds-that-melt-hearts-instantly\n30 Cutest Puppy Breeds That Melt Hearts Instantly\n\nAug 23, 2026 · Here are the 30 cutest puppy breeds that melt hearts instantly. Golden Retriever puppies look like soft, stuffed …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "NITINKUMAR",
+      "position": "Student at Nagarjuna College Of Engineering And Tech",
+      "college": "Nagarjuna College Of Engineering And Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "1nc24cs146@ncetmail.com",
+      "github_url": "https://github.com/1nc24cs146-cmyk",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "5",
+      "reach_summary": "GH Fol: 5",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Varun",
+      "position": "I AM STUDENT @ NAGARJUNA COLLEGE OF ENGINEERING AND TECHNOLOGY,BENGALURU",
+      "college": "Nagarjuna College Of Engineering And Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Varunmattur",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "3",
+      "reach_summary": "GH Fol: 3",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Adithya K V",
+      "position": "Pursing engineering at nagarjuna college of engineering and technology",
+      "college": "Nagarjuna College Of Engineering And Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/adithya567-opp",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "JAYASHREE A",
+      "position": "Trainee@ToriiMinds,Student at Nagarjuna college of engineering and Technology,passionate about technology,software devel",
+      "college": "Nagarjuna College Of Engineering And Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Jayashree-A",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "5",
+      "reach_summary": "GH Fol: 5",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }

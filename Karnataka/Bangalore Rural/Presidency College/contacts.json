@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:10Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:44:12Z",
+  "clubs": [
+    {
+      "name": "Presidency - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › Presidency\nPresidency - Wikipedia\n\nA presidency is an administration or the executive, the collective administrative and governmental entity that exists around an office …Read more"
+    }
+  ],
   "leads": []
 }

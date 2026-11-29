@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:01Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:44:01Z",
+  "clubs": [
+    {
+      "name": "8 Film yang Menyertakan Adegan Seks Sungguhan | KASKUS",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "kaskus.co.id\nhttps://www.kaskus.co.id › thread\n8 Film yang Menyertakan Adegan Seks Sungguhan | KASKUS\n\n8 Film yang Menyertakan Adegan Seks Sungguhan - Film-film mancanegara tak jarang menyertakan adegan seks dalam jalinan …Read more"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Aman Raj",
+      "position": "Computer Science Engineering graduate from NMIT (Nitte Meenakshi Institute of Technology)",
+      "college": "Nitte Meenakshi Institute Of Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "amanraj08072001@gmail.com",
+      "github_url": "https://github.com/AmanRaj08",
+      "twitter_url": "https://x.com/Rajaman_0807",
+      "connections": null,
+      "followers": "6",
+      "reach_summary": "GH Fol: 6",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Dheemanth M D",
+      "position": "SDE2 at CIMPRESS TECHNOLOGY INDIA, \r\nGraduate from Nitte Meenakshi Institute of Technology, Bengaluru.",
+      "college": "Nitte Meenakshi Institute Of Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "dheemanthmd12@gmail.com",
+      "github_url": "https://github.com/Dheemanth-gowda",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "8",
+      "reach_summary": "GH Fol: 8",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "G Deekshitha ",
+      "position": "Student at Nitte Meenakshi Institute of Technology",
+      "college": "Nitte Meenakshi Institute Of Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/DeekshithaGudise",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Mahima M",
+      "position": "Nitte Meenakshi Institute of Technology",
+      "college": "Nitte Meenakshi Institute Of Technology",
+      "city": "Bangalore Rural",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/mchavan12",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }
