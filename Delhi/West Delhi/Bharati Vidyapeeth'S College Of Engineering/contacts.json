@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:05:23Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:50:54Z",
+  "clubs": [
+    {
+      "name": "Bharati",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "rajbhasha.gov.in\nhttps://bharati.rajbhasha.gov.in\nBharati\n\nBharati is the official document translation and management portal of Rajbhasha Vibhag, Ministry of Home Affairs, Government of India."
+    }
+  ],
   "leads": []
 }
