@@ -5,7 +5,25 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:34:18Z",
+  "discovered_at": "2026-11-29T16:47:28Z",
   "clubs": [],
-  "leads": []
+  "leads": [
+    {
+      "name": "Mervin A",
+      "position": "Student at Christ (Deemed to be University) Kengeri Campus",
+      "college": "Christ Deemed To Be University Kengeri Campus",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "mervin.a@btech.christuniversity.in",
+      "github_url": "https://github.com/Mervin0206",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
 }
