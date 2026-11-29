@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:14:00Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:49Z",
+  "clubs": [
+    {
+      "name": "Pinterest",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "pinterest.com\nhttps://www.pinterest.com\nPinterest\n\nDiscover recipes, home ideas, style inspiration and other ideas to try."
+    }
+  ],
   "leads": []
 }

@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:16:55Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:54:03Z",
+  "clubs": [
+    {
+      "name": "Tour — PROF",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "profgampo.com\nhttps://www.profgampo.com › tour\nTour — PROF\n\nExplore Prof's official tour details, showcasing his electrifying performances and upcoming events. Stay updated on the latest from …Read more"
+    }
+  ],
   "leads": []
 }
