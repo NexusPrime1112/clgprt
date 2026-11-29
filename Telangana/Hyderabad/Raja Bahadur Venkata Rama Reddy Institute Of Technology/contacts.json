@@ -1,0 +1,20 @@
+{
+  "college": "Raja Bahadur Venkata Rama Reddy Institute Of Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:55:55Z",
+  "clubs": [
+    {
+      "name": "Raja - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › Raja\nRaja - Wikipedia\n\nRaja (/ ˈrɑːdʒɑː /; from IAST rājan-) is a noble or royal Sanskrit title historically used by some Indian rulers, monarchs, and highest …"
+    }
+  ],
+  "leads": []
+}

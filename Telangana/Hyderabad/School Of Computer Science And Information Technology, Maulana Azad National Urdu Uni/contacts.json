@@ -1,0 +1,89 @@
+{
+  "college": "School Of Computer Science And Information Technology, Maulana Azad National Urdu University",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:56:42Z",
+  "clubs": [
+    {
+      "name": "Home - Port Arthur Independent School District",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "paisd.org\nhttps://www.paisd.org\nHome - Port Arthur Independent School District\n\nStudents or parents in the school community can anonymously submit any suspicious activity, bullying or other student related …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Xiao Wang（王逍）",
+      "position": "Associate Professor, School of Computer Science and Technology, Anhui University, Hefei, Anhui Province, China",
+      "college": "School Of Computer Science And Information Technology, Maulana Azad National Urdu University",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "wangxiao5791509@gmail.com",
+      "github_url": "https://github.com/wangxiao5791509",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "516",
+      "reach_summary": "GH Fol: 516",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Lei-Lei Ma",
+      "position": "PhD students from the School of Computer Science and Technology, Anhui University",
+      "college": "School Of Computer Science And Information Technology, Maulana Azad National Urdu University",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "xiaoleilei1990@gmail.com",
+      "github_url": "https://github.com/sorrowyn",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "70",
+      "reach_summary": "GH Fol: 70",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Jie Zhou",
+      "position": "Young researcher at the School of Computer Science and Technology, East China Normal University.",
+      "college": "School Of Computer Science And Information Technology, Maulana Azad National Urdu University",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "1633636038@qq.com",
+      "github_url": "https://github.com/DrJZhou",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "188",
+      "reach_summary": "GH Fol: 188",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": " University of New South Wales School of Computer Science and Engineering",
+      "position": "GitHub Student/Org",
+      "college": "School Of Computer Science And Information Technology, Maulana Azad National Urdu University",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/UNSWComputing",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "28",
+      "reach_summary": "GH Fol: 28",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
+}

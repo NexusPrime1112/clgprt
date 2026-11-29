@@ -1,0 +1,20 @@
+{
+  "college": "Ramnath Guljarilal Kedia College Of Commerce",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:56:09Z",
+  "clubs": [
+    {
+      "name": "The McAfee shortcut is missing from your Windows desktop",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "mcafee.com\nhttps://www.mcafee.com › support › article\nThe McAfee shortcut is missing from your Windows desktop\n\nIf the McAfee icon is missing from your Windows desktop, you can usually get it back by finding McAfee under All apps in the Start …"
+    }
+  ],
+  "leads": []
+}

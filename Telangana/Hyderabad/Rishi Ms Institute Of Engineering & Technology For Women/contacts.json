@@ -1,0 +1,55 @@
+{
+  "college": "Rishi Ms Institute Of Engineering & Technology For Women",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:56:25Z",
+  "clubs": [
+    {
+      "name": "Rishi Tea & Botanicals",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "rishi-tea.com\nhttps://rishi-tea.com\nRishi Tea & Botanicals\n\nRishi teas are inspired by equal parts: ancient herbal medicinal traditions and modern culinary innovation. Discover new teas and …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Avanthika Sharma C",
+      "position": "B.Tech IT student at Rishi MS Institute of Engineering and Technology. Exploring web development and building small proj",
+      "college": "Rishi Ms Institute Of Engineering & Technology For Women",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Avanthika107",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Alagala Sherlyn Samuel ",
+      "position": "student of Rishi MS Institute of Engineering and Technology ",
+      "college": "Rishi Ms Institute Of Engineering & Technology For Women",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/sherlynsamuel11",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
+}

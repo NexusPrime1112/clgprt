@@ -1,0 +1,20 @@
+{
+  "college": "Shadan Institute Of Computer Studies",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:57:02Z",
+  "clubs": [
+    {
+      "name": "Hotels.com - Deals & Discounts for Hotel Reservations from Luxury ...",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "hotels.com\nhttps://www.hotels.com\nHotels.com - Deals & Discounts for Hotel Reservations from Luxury ...\n\nFind cheap hotels and discounts when you book on Hotels.com. Compare hotel deals, offers and read unbiased reviews on hotels."
+    }
+  ],
+  "leads": []
+}
