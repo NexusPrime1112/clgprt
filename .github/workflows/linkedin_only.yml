@@ -1,15 +1,13 @@
-name: CPR Reach Enrichment (1-IP Multi-Window)
+name: LinkedIn-Only CPR Worker
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 */5 * * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: reach-enrichment
+  group: linkedin-only
   cancel-in-progress: false
 
 jobs:
@@ -32,9 +30,9 @@ jobs:
         run: |
           rm -rf cpr_profile
           git clone --depth 1 "https://github.com/NexusPrime1112/cpr.git" cpr_profile
-      - name: Run Reach Enrichment Worker
+      - name: Run LinkedIn-Only Worker
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
           PYTHONUNBUFFERED: "1"
         run: |
-          python _scripts/reach_worker.py --profile-path cpr_profile --workflow-file reach_enrichment.yml
+          python _scripts/linkedin_worker.py --profile-path cpr_profile --workflow-file linkedin_only.yml
