@@ -71,13 +71,52 @@ def github_student_search(college_name: str, city: str) -> list[dict]:
     return leads
 
 
-def browser_search(page, query: str, max_results: int = 6) -> tuple[bool, list[dict[str, str]]]:
-    """Search Bing (with Google fallback) using real Chromium. Returns (ok, results)."""
-    # 1. Try Bing
+def _safe_reset_page(context, page):
+    try:
+        page.goto("about:blank", timeout=5000)
+        return page
+    except Exception:
+        try:
+            page.close()
+        except Exception:
+            pass
+        return context.new_page()
+
+
+def browser_search(context, page, query: str, max_results: int = 6) -> tuple[bool, list[dict[str, str]], object]:
+    """Search Yahoo -> Bing -> Google using Chromium with clean page resets."""
+    # 1. Try Yahoo (very reliable on Ubuntu/Azure)
+    try:
+        y_url = f"https://search.yahoo.com/search?p={urllib.parse.quote_plus(query)}"
+        page.goto(y_url, wait_until="domcontentloaded", timeout=20000)
+        time.sleep(random.uniform(1.5, 2.8))
+        items = page.query_selector_all("div.dd.algo, li div.algo")
+        if items:
+            results = []
+            for item in items[:max_results]:
+                a_el = item.query_selector("h3 a, a[href]")
+                if not a_el:
+                    continue
+                href = a_el.get_attribute("href") or ""
+                if "r.search.yahoo.com" in href and "/RU=" in href:
+                    try:
+                        href = urllib.parse.unquote(href.split("/RU=")[1].split("/RK=")[0])
+                    except Exception:
+                        pass
+                title = (a_el.inner_text() or "").strip()
+                snippet = (item.inner_text() or "").strip()
+                if href.startswith("http") and "yahoo.com" not in href:
+                    results.append({"title": title, "url": href, "snippet": snippet[:400]})
+            return True, results, page
+    except Exception as exc:
+        log.warning("Yahoo search err: %s", str(exc)[:120])
+        page = _safe_reset_page(context, page)
+
+    # 2. Try Bing
     try:
         bing_url = f"https://www.bing.com/search?q={urllib.parse.quote_plus(query)}&count=10"
         page.goto(bing_url, wait_until="domcontentloaded", timeout=20000)
-        time.sleep(random.uniform(1.5, 3.0))
+        time.sleep(random.uniform(1.5, 2.8))
         items = page.query_selector_all("li.b_algo")
         if items:
             results = []
@@ -90,15 +129,16 @@ def browser_search(page, query: str, max_results: int = 6) -> tuple[bool, list[d
                 snippet = (item.inner_text() or "").strip()
                 if href.startswith("http"):
                     results.append({"title": title, "url": href, "snippet": snippet[:400]})
-            return True, results
+            return True, results, page
     except Exception as exc:
-        log.warning("Bing search err: %s", exc)
+        log.warning("Bing search err: %s", str(exc)[:120])
+        page = _safe_reset_page(context, page)
 
-    # 2. Fallback to Google
+    # 3. Fallback to Google
     try:
         g_url = f"https://www.google.com/search?q={urllib.parse.quote_plus(query)}&num=10"
         page.goto(g_url, wait_until="domcontentloaded", timeout=20000)
-        time.sleep(random.uniform(2.0, 3.5))
+        time.sleep(random.uniform(2.0, 3.0))
         if "sorry/index" not in page.url:
             items = page.query_selector_all("div.g")
             results = []
@@ -114,14 +154,15 @@ def browser_search(page, query: str, max_results: int = 6) -> tuple[bool, list[d
                         "url": href,
                         "snippet": item.inner_text().strip()[:400],
                     })
-            return True, results
+            return True, results, page
     except Exception as exc:
-        log.warning("Google fallback err: %s", exc)
+        log.warning("Google fallback err: %s", str(exc)[:120])
+        page = _safe_reset_page(context, page)
 
-    return False, []
+    return False, [], page
 
 
-def discover_college(page, college_name: str, city: str, state: str) -> dict | None:
+def discover_college(context, page, college_name: str, city: str, state: str) -> tuple[dict | None, object]:
     clubs: list[dict] = []
     leads: list[dict] = []
     seen: set[str] = set()
@@ -136,7 +177,7 @@ def discover_college(page, college_name: str, city: str, state: str) -> dict | N
     ]
 
     for q in club_queries:
-        ok, hits = browser_search(page, q, max_results=5)
+        ok, hits, page = browser_search(context, page, q, max_results=5)
         any_ok = any_ok or ok
         for h in hits:
             u = h["url"].split("?")[0]
@@ -155,7 +196,7 @@ def discover_college(page, college_name: str, city: str, state: str) -> dict | N
             })
 
     for q in leader_queries:
-        ok, hits = browser_search(page, q, max_results=6)
+        ok, hits, page = browser_search(context, page, q, max_results=6)
         any_ok = any_ok or ok
         for h in hits:
             u = h["url"].split("?")[0]
@@ -192,7 +233,7 @@ def discover_college(page, college_name: str, city: str, state: str) -> dict | N
         any_ok = True
 
     if not any_ok:
-        return None  # Do NOT save empty file if all search engines failed
+        return None, page  # Do NOT save empty file if all search engines failed
 
     return {
         "college": college_name,
@@ -204,7 +245,7 @@ def discover_college(page, college_name: str, city: str, state: str) -> dict | N
         "discovered_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "clubs": clubs[:10],
         "leads": leads[:8],
-    }
+    }, page
 
 
 def main() -> int:
@@ -243,7 +284,10 @@ def main() -> int:
     processed = 0
 
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(headless=True)
+        browser = pw.chromium.launch(
+            headless=True,
+            args=["--no-sandbox", "--disable-dev-shm-usage", "--disable-http2", "--disable-blink-features=AutomationControlled"],
+        )
         context = browser.new_context(
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
             viewport={"width": 1366, "height": 768},
@@ -269,7 +313,7 @@ def main() -> int:
                     pass
 
             log.info("[W%s] Discovering: %s (%s, %s)", args.worker_id, clg_name, city_name, state_name)
-            data = discover_college(page, clg_name, city_name, state_name)
+            data, page = discover_college(context, page, clg_name, city_name, state_name)
             if data is None:
                 log.warning("[W%s] Search unavailable for %s; backing off 15s.", args.worker_id, clg_name)
                 time.sleep(15)

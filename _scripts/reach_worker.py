@@ -127,7 +127,7 @@ def main() -> int:
             user_data_dir=str(profile_dir),
             headless=True,
             viewport={"width": 1345, "height": 720},
-            args=["--disable-blink-features=AutomationControlled"],
+            args=["--no-sandbox", "--disable-dev-shm-usage", "--disable-http2", "--disable-blink-features=AutomationControlled"],
         )
         # 3 parallel windows/tabs on 1 IP & 1 CPR profile
         li_page = ctx.pages[0] if ctx.pages else ctx.new_page()
