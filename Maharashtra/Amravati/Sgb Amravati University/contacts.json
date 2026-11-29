@@ -5,7 +5,25 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:18:22Z",
+  "discovered_at": "2026-11-29T16:47:55Z",
   "clubs": [],
-  "leads": []
+  "leads": [
+    {
+      "name": "cvdeshmukh",
+      "position": "I am a post graduate in Computer Application (MCA) under the faculty of engineering & technology from SGB Amravati Unive",
+      "college": "Sgb Amravati University",
+      "city": "Amravati",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/cvdeshmukh",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Maharashtra"
+    }
+  ]
 }
