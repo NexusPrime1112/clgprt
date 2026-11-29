@@ -3,18 +3,8 @@
   "state": "Delhi",
   "city": "West Delhi",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:51:22Z",
-  "clubs": [
-    {
-      "name": "SMK Negeri 1 Windusari",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "smkn1windusari.sch.id\nhttps://smkn1windusari.sch.id › profil-sekolah › guru-dan...\nSMK Negeri 1 Windusari\n\nMungkid – SMK Negeri 1 Windusari kembali mengukir prestasi membanggakan dengan meraih Juara 1 Festival Budaya Berkarya..."
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:14:21Z",
   "leads": []
 }
