@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:59Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:43:47Z",
+  "clubs": [
+    {
+      "name": "Aurora - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Aurora\nAurora - Wikipedia\n\nAn aurora (pl. aurorae or auroras) is a natural light display in Earth's upper atmosphere caused by charged particles from the Sun …Read more"
+    }
+  ],
   "leads": []
 }
