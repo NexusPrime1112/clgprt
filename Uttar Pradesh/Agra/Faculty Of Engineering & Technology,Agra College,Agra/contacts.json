@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:16:49Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:24Z",
+  "clubs": [
+    {
+      "name": "About – IIYM Official Website",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "iiym.org\nhttps://iiym.org › about\nAbout – IIYM Official Website\n\nOur faculty members are experts in their respective fields, with extensive experience in delivering such courses. They are committed …"
+    }
+  ],
   "leads": []
 }
