@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:43:32Z",
-  "clubs": [
-    {
-      "name": "Bing Homepage Quiz | Bing Weekly Quiz",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "bingweeklyquiz.com\nhttp://www.bingweeklyquiz.com › bing-homepage-quiz\nBing Homepage Quiz | Bing Weekly Quiz\n\nIn the past year, Bing makes the new experiences with offers a quiz in that homepage. According to the research …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:20:24Z",
   "leads": []
 }
