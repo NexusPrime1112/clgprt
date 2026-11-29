@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:41Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:42:26Z",
+  "clubs": [
+    {
+      "name": "DePauw University - A Private Liberal Arts College",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "depauw.edu\nhttp://depauw.edu\nDePauw University - A Private Liberal Arts College\n\nDePauw University develops leaders the world needs through an uncommon commitment to exploration, collaboration and …Read more"
+    }
+  ],
   "leads": []
 }

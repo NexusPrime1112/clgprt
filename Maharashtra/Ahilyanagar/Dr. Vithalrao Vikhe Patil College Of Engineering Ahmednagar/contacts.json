@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:02:32Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:42:19Z",
+  "clubs": [
+    {
+      "name": "Saurabh Gulati, MD Internal Medicine, Geriatric Medicine in Ellenwood, GA",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "piedmont.org\nhttps://www.care.piedmont.org › provider › Saurabh+Gulati\nSaurabh Gulati, MD Internal Medicine, Geriatric Medicine in Ellenwood, GA\n\nDr. Gulati is a board-certified primary care physician specializing in internal medicine and geriatric medicine. He offers …Read more"
+    }
+  ],
   "leads": []
 }
