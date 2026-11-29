@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:07:55Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:07Z",
+  "clubs": [
+    {
+      "name": "Microsoft - Official Home Page",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "microsoft.com\nhttps://www.microsoft.com › en-us\nMicrosoft - Official Home Page\n\nAt Microsoft our mission and values are to help people and businesses throughout the world realize their full potential."
+    }
+  ],
   "leads": []
 }

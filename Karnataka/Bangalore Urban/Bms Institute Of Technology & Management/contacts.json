@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:26:57Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:52:36Z",
+  "clubs": [
+    {
+      "name": "Bristol Myers Squibb - Global Biopharmaceutical Company",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "bms.com\nhttps://www.bms.com\nBristol Myers Squibb - Global Biopharmaceutical Company\n\nBristol Myers Squibb is a global biopharmaceutical company committed to discovering, developing and delivering innovative …"
+    }
+  ],
   "leads": []
 }
