@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:23Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:43:01Z",
+  "clubs": [
+    {
+      "name": "HON Office Furniture | Office Chairs, Desks, Tables, Files and More",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "hon.com\nhttps://www.hon.com\nHON Office Furniture | Office Chairs, Desks, Tables, Files and More\n\nThe HON Company designs and manufactures inspiring office furniture including office chairs, desks, tables, filing cabinets, …Read more"
+    }
+  ],
   "leads": []
 }

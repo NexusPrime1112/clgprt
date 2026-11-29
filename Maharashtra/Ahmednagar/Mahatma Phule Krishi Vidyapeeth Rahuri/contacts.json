@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:47Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:43:25Z",
+  "clubs": [
+    {
+      "name": "Mahatma Gandhi - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Mahatma_Gandhi\nMahatma Gandhi - Wikipedia\n\nMahatma Gandhi was the most influential of all the Indian politicians in the campaign for independence Prashad, G.; Nawani, A. …Read more"
+    }
+  ],
   "leads": []
 }

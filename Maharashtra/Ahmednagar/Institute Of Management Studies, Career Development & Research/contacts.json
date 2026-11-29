@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:03:39Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:43:16Z",
+  "clubs": [
+    {
+      "name": "INSTITUTE Definition & Meaning - Merriam-Webster",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "merriam-webster.com\nhttps://www.merriam-webster.com › dictionary › institute\nINSTITUTE Definition & Meaning - Merriam-Webster\n\nNov 9, 2012 · The meaning of INSTITUTE is something that is instituted. How to use institute in a sentence."
+    }
+  ],
   "leads": []
 }
