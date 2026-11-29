@@ -1,0 +1,20 @@
+{
+  "college": "Ghousia Institute Of Technology For Women",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:54:57Z",
+  "clubs": [
+    {
+      "name": "Speedtest by Ookla - The Global Broadband Speed Test",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "speedtest.net\nhttps://www.speedtest.net\nSpeedtest by Ookla - The Global Broadband Speed Test\n\nTest your internet speed on any device with Speedtest by Ookla, available for free on desktop and mobile apps."
+    }
+  ],
+  "leads": []
+}

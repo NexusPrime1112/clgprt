@@ -1,0 +1,89 @@
+{
+  "college": "Global Academy Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:55:14Z",
+  "clubs": [
+    {
+      "name": "Outlook.com - Official Site",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "outlook.com\nhttps://www.outlook.com\nOutlook.com - Official Site\n\nOutlook.com is a free, personal email service from Microsoft. Keep your inbox clutter-free with powerful organizational tools, and …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Sharan Raj",
+      "position": "CSE Student @ Global Academy of Technology, Bengaluru",
+      "college": "Global Academy Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/sharan9678",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "17",
+      "reach_summary": "GH Fol: 17",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Omkar khot",
+      "position": "Student at Global Academy of Technology | Web developer",
+      "college": "Global Academy Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/omkarkhot0500",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "13",
+      "reach_summary": "GH Fol: 13",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Jishnu C",
+      "position": "Student at Global Academy of Technology",
+      "college": "Global Academy Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/jishnu70",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "6",
+      "reach_summary": "GH Fol: 6",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Harshavardhan M G",
+      "position": "@Global Academy of Technology",
+      "college": "Global Academy Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "harshavardhangowda2004@gmail.com",
+      "github_url": "https://github.com/HarshavardhanMG",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "5",
+      "reach_summary": "GH Fol: 5",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}

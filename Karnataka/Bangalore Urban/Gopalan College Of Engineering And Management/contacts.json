@@ -1,0 +1,89 @@
+{
+  "college": "Gopalan College Of Engineering And Management",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:55:45Z",
+  "clubs": [
+    {
+      "name": "Grocery Delivery Near You - Order Groceries Online | Safeway",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "safeway.com\nhttps://www.safeway.com\nGrocery Delivery Near You - Order Groceries Online | Safeway\n\nThinking of grocery delivery? Shop at Safeway online store and get grocery delivered to your doorstep. Use Safeway for U rewards & …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "K Nithyanandan",
+      "position": "Student at Gopalan College Of Engineering And Management.\r\nGraduated Student.\r\nInterested in Development and Learning of",
+      "college": "Gopalan College Of Engineering And Management",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Nithyanandangit",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "4",
+      "reach_summary": "GH Fol: 4",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "CHANDAN N",
+      "position": "CSE Student @Gopalan college of engineering and management",
+      "college": "Gopalan College Of Engineering And Management",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "chandanchandanbn49@gmail.com",
+      "github_url": "https://github.com/Chandan1306",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "C Charan Kumar Reddy",
+      "position": "Aspiring AIML engineer, Student at Gopalan College Of Engineering And Management",
+      "college": "Gopalan College Of Engineering And Management",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "charankumarmkp@gmail.com",
+      "github_url": "https://github.com/charankumar06-ind",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "MANJUNATH.B.HUNAGUND",
+      "position": "Student at Gopalan College of Engineering and Management (GCEM), Bengaluru(PURSUING COMPUTER SCIENCE ENGINEERING) | Pyth",
+      "college": "Gopalan College Of Engineering And Management",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "manjunathbh619@gmail.com",
+      "github_url": "https://github.com/manjunathbh619-ui",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}
