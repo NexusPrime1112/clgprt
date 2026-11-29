@@ -3,58 +3,8 @@
   "state": "Delhi",
   "city": "South West Delhi",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:50:40Z",
-  "clubs": [
-    {
-      "name": "Fairfield University",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "fairfield.edu\nhttps://www.fairfield.edu\nFairfield University\n\nLocated within the heart of commerce and culture, our campus has the best of both worlds. Our University traditions foster …"
-    },
-    {
-      "name": "Instagram\nhttps://www.instagram.com › p › DYASUuqFIlp\nFAIRFIELD INSTITUTE_DELHI | ALBUM-1 The Grand Finale: FIMT ...",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DYASUuqFIlp/",
-      "email": "",
-      "followers": null,
-      "snippet": "Instagram\nhttps://www.instagram.com › p › DYASUuqFIlp\nFAIRFIELD INSTITUTE_DELHI | ALBUM-1 The Grand Finale: FIMT ...\n\n###WorldEntrepreneurship Day CelebrationInstitute of Management & Technology (IMT), Faridabad, in association with the Institution’s Innovation Council (IIC) and Visionary Minds – Entrepreneurship Club, organized a World Entrepreneurship Day celebration to foster an entrepreneurial"
-    },
-    {
-      "name": "Instagram\nhttps://www.instagram.com › reel › DefxiL5uQhG\n𝑻𝑾𝑶 𝑺𝑰𝑫𝑬𝑺 𝑶𝑭 𝑵𝑴𝑨𝑴𝑰𝑻 | NMAMIT Nitte Garba Night 20...",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DefxiL5uQhG/",
-      "email": "",
-      "followers": null,
-      "snippet": "Instagram\nhttps://www.instagram.com › reel › DefxiL5uQhG\n𝑻𝑾𝑶 𝑺𝑰𝑫𝑬𝑺 𝑶𝑭 𝑵𝑴𝑨𝑴𝑰𝑻 | NMAMIT Nitte Garba Night 20...\n\nOct 25, 2026 · 𝑻𝑾𝑶 𝑺𝑰𝑫𝑬𝑺 𝑶𝑭 𝑵𝑴𝑨𝑴𝑰𝑻 | NMAMIT Nitte Garba Night 2026 — where culture meets campus energy! 🪔"
-    },
-    {
-      "name": "Instagram\nhttps://www.instagram.com › reel › DcEOsrdSsEx\nRaghu Chandrashekharappa | Independence Day Celebration at ...",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DcEOsrdSsEx/",
-      "email": "",
-      "followers": null,
-      "snippet": "Instagram\nhttps://www.instagram.com › reel › DcEOsrdSsEx\nRaghu Chandrashekharappa | Independence Day Celebration at ...\n\nFollow 91likes fimtdelhi ALBUM-2-------------Fairfield Institute of Management and Technology (FIMT) successfully celebrated National Sports Day on August 29th at the FIMT Sports Complex. The event honored hockey legend Major Dhyan Chand by engaging students across all departmen"
-    },
-    {
-      "name": "Instagram\nhttps://www.instagram.com › reel › Dee0MuxyQTx\nSILENT FLEX | From practice mode to performance mode! ...",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/Dee0MuxyQTx/",
-      "email": "",
-      "followers": null,
-      "snippet": "Instagram\nhttps://www.instagram.com › reel › Dee0MuxyQTx\nSILENT FLEX | From practice mode to performance mode! ...\n\nFrom practice mode to performance mode! MITS Navaratri Special ️‍ Garba, Dandiya & unforgettable college memories! 欄 One campus, countless memories, unlimited energy! ⚡ Practice hard. Perform harder. Celebrate together. ️ MITS | Navaratri Vibes 2026 杖 #MITS #NavaratriSpecial #College"
-    },
-    {
-      "name": "Instagram\nhttps://www.instagram.com › reel › DfL5RaCRb2d\n| Hehehehe late but it’s okay! . . . . . . . (Dance ...",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DfL5RaCRb2d/",
-      "email": "",
-      "followers": null,
-      "snippet": "Instagram\nhttps://www.instagram.com › reel › DfL5RaCRb2d\n| Hehehehe late but it’s okay! . . . . . . . (Dance ...\n\nOctober 8 deejaymnj Follow Fairfield Institute of Management and Technology 3likes deejaymnj #dance#freshers#partytime#dancereels#masti"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:11:05Z",
   "leads": []
 }
