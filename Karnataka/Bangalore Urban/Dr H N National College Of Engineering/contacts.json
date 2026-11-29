@@ -1,0 +1,29 @@
+{
+  "college": "Dr H N National College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:48:24Z",
+  "clubs": [],
+  "leads": [
+    {
+      "name": "VAMSHI",
+      "position": "Hi, I’m Vamshi — an Electronics & Communication Engineering student at Dr. H.N National College Of Engineering",
+      "college": "Dr H N National College Of Engineering",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "vamshi.drhnce@gmail.com",
+      "github_url": "https://github.com/Vamshi-drhnnce",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}
