@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:13:56Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:17Z",
+  "clubs": [
+    {
+      "name": "AT&T Fiber Internet in Milton, FL | Speeds up to 5 GIG",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "att.com\nhttps://www.att.com › local › fiber › florida › milton\nAT&T Fiber Internet in Milton, FL | Speeds up to 5 GIG\n\nAT&T Fiber plans in Milton, FL with equal upload and download speeds and no annual contract. Check your address for availability, …"
+    }
+  ],
   "leads": []
 }

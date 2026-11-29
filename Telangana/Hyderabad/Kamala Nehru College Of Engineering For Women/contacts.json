@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:18:18Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:47Z",
+  "clubs": [
+    {
+      "name": "Kamala Harris - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Kamala_Harris\nKamala Harris - Wikipedia\n\nIn 2017, Kamala D. Harris was sworn in as a United States senator for California, the second African-American woman, and first …"
+    }
+  ],
   "leads": []
 }

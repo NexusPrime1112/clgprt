@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:16:51Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:33Z",
+  "clubs": [
+    {
+      "name": "Locate windows 11 product key? — Micro Center",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "microcenter.com\nhttps://community.microcenter.com › discussion\nLocate windows 11 product key? — Micro Center\n\nI had to reset/reinstall windows 11 on my new G903 I bought today, my own fault, but now when I try to activate windows 11 it says …"
+    }
+  ],
   "leads": []
 }

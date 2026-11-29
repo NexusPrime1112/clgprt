@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:24:19Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:54:03Z",
+  "clubs": [
+    {
+      "name": "Send Money, Pay Online or Set Up a Merchant Account - PayPal",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "paypal.com\nhttps://www.paypal.com\nSend Money, Pay Online or Set Up a Merchant Account - PayPal\n\nPaypal Home. Shopping online shouldn't cost you peace of mind. Buy from millions of online stores without sharing your financial …"
+    }
+  ],
   "leads": []
 }
