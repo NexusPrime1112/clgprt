@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:51:33Z",
-  "clubs": [
-    {
-      "name": "Reviews - The RAD Soap Co.",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "radsoap.com\nhttps://radsoap.com › pages › reviews\nReviews - The RAD Soap Co.\n\n1 day ago · Discover handmade soap and body care crafted in New York with plant oils, botanicals, and memorable scents. Shop bar …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:24:17Z",
   "leads": []
 }

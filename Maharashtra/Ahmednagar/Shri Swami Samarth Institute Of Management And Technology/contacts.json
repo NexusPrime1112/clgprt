@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:51:20Z",
-  "clubs": [
-    {
-      "name": "Shri Thanedar - Wikipedia",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Shri_Thanedar\nShri Thanedar - Wikipedia\n\nShri Thanedar (born February 22, 1955) is an Indian-born American businessman, author, and politician serving as the U.S. …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:23:44Z",
   "leads": []
 }

@@ -3,27 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:44:25Z",
-  "clubs": [],
-  "leads": [
-    {
-      "name": "Aditya Mete",
-      "position": "Student At Shri Chhatrapati Shivaji Maharaj College Of Engineering, Nepti, Ahmednagar\r\n",
-      "college": "Shri Chhatrapati Shivaji Maharaj College Of Engineering",
-      "city": "Ahmednagar",
-      "platform": "github",
-      "linkedin_url": "",
-      "instagram_url": "",
-      "email": "",
-      "github_url": "https://github.com/Adity15",
-      "twitter_url": "",
-      "connections": null,
-      "followers": "0",
-      "reach_summary": "GH Fol: 0",
-      "status": "DISCOVERED",
-      "state": "Maharashtra"
-    }
-  ]
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:23:09Z",
+  "leads": []
 }

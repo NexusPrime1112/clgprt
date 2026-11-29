@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:50:50Z",
-  "clubs": [
-    {
-      "name": "Samajbhushan Eknathrao Dhakane College of Engineering ...",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "instagram.com\nhttps://www.instagram.com › reel\nSamajbhushan Eknathrao Dhakane College of Engineering ...\n\nSheth Shri Otarmal Sheshmal Parmar College of Diploma Engineering. 242likes. _coesa______ Where ideas meet action.??????? …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:22:02Z",
   "leads": []
 }
