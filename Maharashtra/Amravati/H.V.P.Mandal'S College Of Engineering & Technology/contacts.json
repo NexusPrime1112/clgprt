@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Amravati",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:53:20Z",
-  "clubs": [
-    {
-      "name": "H - Wikipedia",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki\nH - Wikipedia\n\nH (minuscule: h) is the eighth letter of the Latin alphabet, used in the modern English alphabet, including the alphabets of other …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:28:05Z",
   "leads": []
 }
