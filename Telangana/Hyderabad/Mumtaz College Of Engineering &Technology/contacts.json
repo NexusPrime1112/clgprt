@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:31:38Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:55:06Z",
+  "clubs": [
+    {
+      "name": "10-Day Weather Forecast for Cave City, Kentucky - The Weather Channel ...",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "weather.com\nhttps://weather.com › us › kentucky › city › cave-city › tenday\n10-Day Weather Forecast for Cave City, Kentucky - The Weather Channel ...\n\nBe prepared with the most accurate 10-day forecast for Cave City, Kentucky with highs, lows, chance of precipitation from The …"
+    }
+  ],
   "leads": []
 }

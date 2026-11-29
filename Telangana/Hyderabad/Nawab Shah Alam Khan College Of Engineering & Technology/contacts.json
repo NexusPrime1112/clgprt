@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:34:34Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:55:36Z",
+  "clubs": [
+    {
+      "name": "Nawab - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › Nawab\nNawab - Wikipedia\n\nNawab[a][b] is a royal title indicating a ruler, often of a South Asian state, in many ways comparable to the Western title of Prince. …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "IEEE NSAKCET",
+      "position": "IEEE Student Branch of Nawab Shah Alam Khan College of Engineering and Tech.",
+      "college": "Nawab Shah Alam Khan College Of Engineering & Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "contact@ieeensakcet.com",
+      "github_url": "https://github.com/ieeensakcet",
+      "twitter_url": "https://x.com/ieeensakcet",
+      "connections": null,
+      "followers": "6",
+      "reach_summary": "GH Fol: 6",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "EPOCH NSAKCET",
+      "position": "The AIML Students Club of Nawab Shah Alam Khan College of Engineering and Technology",
+      "college": "Nawab Shah Alam Khan College Of Engineering & Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "epochnsakcet@gmail.com",
+      "github_url": "https://github.com/EPOCH-NSAKCET",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "11",
+      "reach_summary": "GH Fol: 11",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "mohammed zia",
+      "position": "Student at Nawab shah alam khan College of engineering and technology| Aspiring Cybersecurity Professional ",
+      "college": "Nawab Shah Alam Khan College Of Engineering & Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "mohammedmajid4327@gmail.com",
+      "github_url": "https://github.com/ziamohammed1122",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Syed Abdul Sami",
+      "position": "Student at Nawab Shah Alam Khan College of Engineering and Technology. majoring in CSE (IOT AND CYBER SECURITY INCLUDING",
+      "college": "Nawab Shah Alam Khan College Of Engineering & Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/syedabdulsami2005",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
 }

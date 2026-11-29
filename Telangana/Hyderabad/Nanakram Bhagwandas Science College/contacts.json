@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:33:07Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:55:21Z",
+  "clubs": [
+    {
+      "name": "ESPN - Serving Sports Fans. Anytime. Anywhere.",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "espn.com\nhttps://www.espn.com\nESPN - Serving Sports Fans. Anytime. Anywhere.\n\nVisit ESPN for live scores, highlights and sports news. Stream exclusive games on ESPN and play fantasy sports."
+    }
+  ],
   "leads": []
 }

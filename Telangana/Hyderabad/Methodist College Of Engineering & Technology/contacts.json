@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:28:44Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:54:37Z",
+  "clubs": [
+    {
+      "name": "Houston Methodist: Leading Hospitals in Houston, Texas",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "houstonmethodist.org\nhttps://www.houstonmethodist.org\nHouston Methodist: Leading Hospitals in Houston, Texas\n\nHouston Methodist is the leading hospital in Houston for delivering superior patient care. Schedule an appointment at one of our …"
+    }
+  ],
   "leads": []
 }

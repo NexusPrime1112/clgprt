@@ -5,7 +5,85 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:30:10Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:54:54Z",
+  "clubs": [
+    {
+      "name": "Bing Logo Effects (Preview 2B V35 Effects) - YouTube",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "youtube.com\nhttps://m.youtube.com › watch\nBing Logo Effects (Preview 2B V35 Effects) - YouTube\n\nSep 26, 2024 · My Logo Editing videos are funny parody videos that are made for fun. They are not meant to violate copyright laws in …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "mfatima1010",
+      "position": "I am a Computer Science Engineering undergraduate from Muffakham Jah College of Engineering and Technology.",
+      "college": "Muffakham Jah College Of Engineering And Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/mfatima1010",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "12",
+      "reach_summary": "GH Fol: 12",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Manzoor Mohd",
+      "position": "CSE(AIML) | Muffakham Jah College Of Engineering And Technology",
+      "college": "Muffakham Jah College Of Engineering And Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Manzoor-22",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Mauaz Ali Shaik",
+      "position": "🎓 CS Student @ Muffakham Jah College of Engineering & Technology\r\n⚙️ Building full-stack web apps and AI-powered automat",
+      "college": "Muffakham Jah College Of Engineering And Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "maazshaik866@gmail.com",
+      "github_url": "https://github.com/UnknownPerson-007n",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "3",
+      "reach_summary": "GH Fol: 3",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    },
+    {
+      "name": "Anwar Sk",
+      "position": "Hi, I am Anwar Shaik Graduated recently from Muffakham Jah College of Engineering and Technology pursuing a bachelor's i",
+      "college": "Muffakham Jah College Of Engineering And Technology",
+      "city": "Hyderabad",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/minion536",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "2",
+      "reach_summary": "GH Fol: 2",
+      "status": "DISCOVERED",
+      "state": "Telangana"
+    }
+  ]
 }
