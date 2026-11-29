@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:27Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:51:05Z",
+  "clubs": [
+    {
+      "name": "Aurora - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Aurora\nAurora - Wikipedia\n\nAuroras are the result of disturbances in the Earth's magnetosphere caused by enhanced speeds of solar wind from coronal holes …"
+    }
+  ],
   "leads": []
 }

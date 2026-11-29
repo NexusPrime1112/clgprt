@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:04:49Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:51:33Z",
+  "clubs": [
+    {
+      "name": "The Weather Channel - Official Site",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "weather.com\nhttps://weather.com\nThe Weather Channel - Official Site\n\nThe Weather Channel and weather.com provide a national and local weather forecast for cities, as well as weather radar, report and …"
+    }
+  ],
   "leads": []
 }

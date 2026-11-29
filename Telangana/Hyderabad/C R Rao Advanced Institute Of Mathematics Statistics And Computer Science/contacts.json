@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:05:16Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:51:47Z",
+  "clubs": [
+    {
+      "name": "Why is the C programming language called C? and what happened to …",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "makeuseof.com\nhttps://www.makeuseof.com › why-is-c-programming...\nWhy is the C programming language called C? and what happened to …\n\nFeb 23, 2026 · You might not see the C programming language everywhere, but it is invisibly everywhere. When you start your car, …"
+    }
+  ],
   "leads": []
 }
