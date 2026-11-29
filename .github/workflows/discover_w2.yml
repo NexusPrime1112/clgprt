@@ -1,0 +1,32 @@
+name: Discovery Worker 2 (West & Central India)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-w2
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Discovery Worker 2
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python _scripts/discover_worker.py \
+            --worker-id 2 \
+            --workflow-file discover_w2.yml \
+            --states "Maharashtra,Gujarat,Rajasthan,Madhya Pradesh,Goa,Chhattisgarh,Daman And Diu"

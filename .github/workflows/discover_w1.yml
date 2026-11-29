@@ -1,0 +1,32 @@
+name: Discovery Worker 1 (North India)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-w1
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Discovery Worker 1
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python _scripts/discover_worker.py \
+            --worker-id 1 \
+            --workflow-file discover_w1.yml \
+            --states "Delhi,Uttar Pradesh,Haryana,Punjab,Uttarakhand,Himachal Pradesh,Jammu And Kashmir,Chandigarh"

@@ -1,0 +1,40 @@
+name: CPR Reach Enrichment (1-IP Multi-Window)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reach-enrichment
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Playwright & Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+      - name: Clone CPR Chrome Profile
+        run: |
+          rm -rf cpr_profile
+          git clone --depth 1 "https://github.com/NexusPrime1112/cpr.git" cpr_profile
+      - name: Run Reach Enrichment Worker
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python _scripts/reach_worker.py --profile-path cpr_profile --workflow-file reach_enrichment.yml
