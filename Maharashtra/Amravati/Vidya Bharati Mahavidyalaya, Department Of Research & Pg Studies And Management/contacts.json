@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Amravati",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:55:00Z",
-  "clubs": [
-    {
-      "name": "CIMB Group Holdings Berhad (1023.KL) Stock Price, News, Quote",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "yahoo.com\nhttps://finance.yahoo.com › quote\nCIMB Group Holdings Berhad (1023.KL) Stock Price, News, Quote\n\nFind the latest CIMB Group Holdings Berhad (1023.KL) stock quote, history, news and other vital information to help you with your …Read more"
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:37:09Z",
   "leads": []
 }
