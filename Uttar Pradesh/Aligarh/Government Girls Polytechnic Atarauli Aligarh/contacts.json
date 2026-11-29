@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:25:39Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:51Z",
+  "clubs": [
+    {
+      "name": "Making government services easier to find | USAGov",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "usa.gov\nhttps://www.usa.gov\nMaking government services easier to find | USAGov\n\nFind government benefits, services, agencies, and information at USA.gov. Contact elected officials. Learn about passports, Social …"
+    }
+  ],
   "leads": []
 }

@@ -5,7 +5,68 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:24:11Z",
-  "clubs": [],
-  "leads": []
+  "discovered_at": "2026-11-29T16:53:37Z",
+  "clubs": [
+    {
+      "name": "Aligarh - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.wikipedia.org › wiki › Aligarh\nAligarh - Wikipedia\n\nIt is the administrative headquarters of Aligarh district and lies 342 kilometres (213 mi) northwest of state capital Lucknow and …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Umesh Pratap Singh",
+      "position": "Student in Aligarh college of engineering and technology",
+      "college": "Aligarh College Of Engineering And Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Umeshpratapsingh1306",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Sumit Gupta",
+      "position": "B-Tech (CSE) Student at Aligarh College of Engineering and technology",
+      "college": "Aligarh College Of Engineering And Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/SumitGupta9627",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "name": "Sumbul",
+      "position": "I am currently 4th year student of Btech in Aligarh College Of Engineering and Technology.",
+      "college": "Aligarh College Of Engineering And Technology",
+      "city": "Aligarh",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/sumbulkhan344",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Uttar Pradesh"
+    }
+  ]
 }

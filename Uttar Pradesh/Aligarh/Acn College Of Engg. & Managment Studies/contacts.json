@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:22:43Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:53:21Z",
+  "clubs": [
+    {
+      "name": "ACN Inc.",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "acn.com\nhttps://acn.com › us-en › homepage\nACN Inc.\n\nLearn. Grow. Network. Repeat. Training, support, and motivation – you’ll get it all at ACN’s events"
+    }
+  ],
   "leads": []
 }
