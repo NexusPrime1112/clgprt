@@ -5,7 +5,16 @@
   "tier": "Tier 2/3",
   "discovery_done": true,
   "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:05:14Z",
-  "clubs": [],
+  "discovered_at": "2026-11-29T16:51:48Z",
+  "clubs": [
+    {
+      "name": "GOLFBUDDY Shot Mate Launch Monitor - amazon.com",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "amazon.com\nhttps://www.amazon.com › GOLFBUDDY-Shot-Mate-Launch-Monitor › dp\nGOLFBUDDY Shot Mate Launch Monitor - amazon.com\n\nPowered by advanced Doppler radar technology, Shot Mate gives you real-time feedback on key performance metrics so you can …Read more"
+    }
+  ],
   "leads": []
 }
