@@ -1,0 +1,89 @@
+{
+  "college": "East West College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:53:57Z",
+  "clubs": [
+    {
+      "name": "East - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › East\nEast - Wikipedia\n\nEast is the direction toward which the Earth rotates about its axis, and therefore the general direction from which the Sun appears to …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Mallamma Dhareppagol",
+      "position": "BE in Computer Science and Engineering \r\nEast West College of Engineering",
+      "college": "East West College Of Engineering",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/ammudhareppagol",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "C Pavitra",
+      "position": "currently perusing final year in electronics and communication engineering in east west college of engineering",
+      "college": "East West College Of Engineering",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/pavitra1415",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "East West College Of Engineering",
+      "position": "Official EWCE github account",
+      "college": "East West College Of Engineering",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "devteam.ewce@gmail.com",
+      "github_url": "https://github.com/East-West-College-of-Engineering",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Kavya K",
+      "position": "Graduated with a bachelor's degree in computer science from east west college of engineering. Proficient in web developm",
+      "college": "East West College Of Engineering",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "jaanugowda261@gmail.com",
+      "github_url": "https://github.com/kavya940",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "college": "East Point College Of Engineering & Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:53:41Z",
+  "clubs": [
+    {
+      "name": "East - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › East\nEast - Wikipedia\n\nEast is the direction toward which the Earth rotates about its axis, and therefore the general direction from which the Sun appears to …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Harshavardhan M",
+      "position": "Hello, I'm a Computer Science Student at East Point College of Engineering and Technology Bangalore.\r\nLooking forward fo",
+      "college": "East Point College Of Engineering & Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/harshavardhan-md",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "35",
+      "reach_summary": "GH Fol: 35",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "DhakshilReddy",
+      "position": "A College Student in East Point College of Engineering and Technology, Bangalore, India",
+      "college": "East Point College Of Engineering & Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "cdhakshil@gmail.com",
+      "github_url": "https://github.com/Dhakshil",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "4",
+      "reach_summary": "GH Fol: 4",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "K Prasanth",
+      "position": "Assistant Professor at East Point College of Engineering and Technology ",
+      "college": "East Point College Of Engineering & Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/prasanth536",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "0",
+      "reach_summary": "GH Fol: 0",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Mahesh.S",
+      "position": "Hi👋, I’m Mahesh, a data analyst graduating🎓  from East Point College of Engineering and Technology.",
+      "college": "East Point College Of Engineering & Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "1ep23is140@eastpoint.ac.in",
+      "github_url": "https://github.com/mahesh-0625",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "4",
+      "reach_summary": "GH Fol: 4",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}

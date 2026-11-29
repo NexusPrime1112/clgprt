@@ -1,0 +1,38 @@
+{
+  "college": "East West College Of Management (Mca)",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:54:11Z",
+  "clubs": [
+    {
+      "name": "East - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › East\nEast - Wikipedia\n\nEast is the direction toward which the Earth rotates about its axis, and therefore the general direction from which the Sun appears to …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Muhammed Nihal M",
+      "position": "BCA in Cloud computing & Ethical Hacking - East West College of Management, Bangalore Univercity",
+      "college": "East West College Of Management (Mca)",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/nihaldq",
+      "twitter_url": "https://x.com/nihalLM10",
+      "connections": null,
+      "followers": "3",
+      "reach_summary": "GH Fol: 3",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}

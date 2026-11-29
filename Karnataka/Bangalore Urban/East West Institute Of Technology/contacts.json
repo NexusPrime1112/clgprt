@@ -1,0 +1,89 @@
+{
+  "college": "East West Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "tier": "Tier 2/3",
+  "discovery_done": true,
+  "reach_enriched": false,
+  "discovered_at": "2026-11-29T16:54:28Z",
+  "clubs": [
+    {
+      "name": "East - Wikipedia",
+      "platform": "web",
+      "url": "https://www.bing.com/ck/a",
+      "email": "",
+      "followers": null,
+      "snippet": "wikipedia.org\nhttps://en.m.wikipedia.org › wiki › East\nEast - Wikipedia\n\nEast is the direction toward which the Earth rotates about its axis, and therefore the general direction from which the Sun appears to …"
+    }
+  ],
+  "leads": [
+    {
+      "name": "Abhishek Telgave",
+      "position": "Full Stack developer,\r\nEast West institute of Technology",
+      "college": "East West Institute Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/Abhishektelgave",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "4",
+      "reach_summary": "GH Fol: 4",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "SudoCone-dev217",
+      "position": "Student developer @ East West Institute of Technology | Building projects in AI/ML and Web Dev | Always learning.",
+      "college": "East West Institute Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "1EW25IS001@ewit.edu.in",
+      "github_url": "https://github.com/abhijeetandchoudhary-dev",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "7",
+      "reach_summary": "GH Fol: 7",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "Gagana C C",
+      "position": "BE CSE Student @ East West Institute of Technology | Aspiring Software Developer | Learning Java, Python & Web Developme",
+      "college": "East West Institute Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "gaganacc48@gmail.com",
+      "github_url": "https://github.com/Gagana-CC-17",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "3",
+      "reach_summary": "GH Fol: 3",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    },
+    {
+      "name": "SUHAS O",
+      "position": "I am an Computer Science Engineering student @ East west institute of technology.",
+      "college": "East West Institute Of Technology",
+      "city": "Bangalore Urban",
+      "platform": "github",
+      "linkedin_url": "",
+      "instagram_url": "",
+      "email": "",
+      "github_url": "https://github.com/123suhaso",
+      "twitter_url": "",
+      "connections": null,
+      "followers": "1",
+      "reach_summary": "GH Fol: 1",
+      "status": "DISCOVERED",
+      "state": "Karnataka"
+    }
+  ]
+}
