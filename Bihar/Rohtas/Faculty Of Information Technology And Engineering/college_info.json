@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44753821483",
+  "name": "Faculty Of Information Technology And Engineering",
+  "state": "Bihar",
+  "city": "Rohtas",
+  "address": "Village+Po-Jamuhar, Ps-Dehri",
+  "institution_type": "State Private University",
+  "university": "Gopal Narayan Singh University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering",
+    "Agricultural Engineering"
+  ]
+}

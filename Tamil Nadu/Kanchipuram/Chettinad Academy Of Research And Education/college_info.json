@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44764896704",
+  "name": "Chettinad Academy Of Research And Education",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Rajiv Gandhi Salai, Kelambakkam",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Chettinad Academy Of Research And Education (Care), Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence And Data Science",
+    "Cyber Security",
+    "Information Technology",
+    "Computer Science And Medical Engineering"
+  ]
+}

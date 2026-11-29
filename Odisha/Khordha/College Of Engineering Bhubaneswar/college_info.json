@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641874621",
+  "name": "College Of Engineering Bhubaneswar",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Plot No-1(A),Cni Complex,Patia Chandrasekharpur,Bhubaneswar Orissa-751024",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Soil Mechanics And Foundation Engineering",
+    "Computer Science & Engineering",
+    "Structural And Foundation Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641275560",
+  "name": "Anantrao Pawar College Of Engineering & Research",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No. 103 Parvati Ramana, Shahu College Road, Pune 411009",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Civil Environmental Engineering",
+    "Mechanical Engineering Design",
+    "Artificial Intelligence And Data Science",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Electronics And Communication (Vlsi Design)"
+  ]
+}

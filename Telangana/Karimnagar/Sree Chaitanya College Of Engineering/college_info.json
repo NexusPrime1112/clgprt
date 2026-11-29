@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639821781",
+  "name": "Sree Chaitanya College Of Engineering",
+  "state": "Telangana",
+  "city": "Karimnagar",
+  "address": "Lmd Colony, Thimmapoor Village, Thimmapoor Tehsildhar, Karimnagar Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Electronics And Communications Engineering",
+    "Computer Science And Design",
+    "Structural Engineering",
+    "Vlsi And Embedded Systems"
+  ]
+}

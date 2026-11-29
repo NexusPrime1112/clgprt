@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642606187",
+  "name": "Kangeyam Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruppur",
+  "address": "Ebet Knowledge Park Erode Road Nathakadaiyur Kangeyam",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Construction Engineerng And Management",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

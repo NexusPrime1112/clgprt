@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44643719922",
+  "name": "Swarnandhra College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Seetharampuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Vlsi System Design",
+    "Computer Aided Design And Computer Adided Manufacture",
+    "Power Electronics And Systems",
+    "Structural Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering And Business Systems",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Internet Of Things"
+  ]
+}

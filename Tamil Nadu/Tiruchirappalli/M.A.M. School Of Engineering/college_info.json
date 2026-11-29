@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44638878879",
+  "name": "M.A.M. School Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Trichy - Chennai Trunk Road,Siruganur,Tiruchirappalli",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Drives",
+    "Mechatronics",
+    "Computer Integrated Manufacturing",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

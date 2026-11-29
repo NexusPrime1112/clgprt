@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643127469",
+  "name": "Canara Engineering College",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Benjanapadavu, Bantwal Pin 574219 Dakshina Kannada Dist, Karnataka State",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design",
+    "Computer Science & Business System"
+  ]
+}

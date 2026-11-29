@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641996168",
+  "name": "Iimt Engineering College",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "\"O\", Pocket, Ganga Nagar, Mawana Road, Meerut",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

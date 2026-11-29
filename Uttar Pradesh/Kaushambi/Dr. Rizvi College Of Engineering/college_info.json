@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642215393",
+  "name": "Dr. Rizvi College Of Engineering",
+  "state": "Uttar Pradesh",
+  "city": "Kaushambi",
+  "address": "Dr. Rizvi Educational Complex, Karari, Kaushambi",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering"
+  ]
+}

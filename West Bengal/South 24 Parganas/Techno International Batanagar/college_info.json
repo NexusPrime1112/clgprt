@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640945171",
+  "name": "Techno International Batanagar",
+  "state": "West Bengal",
+  "city": "South 24 Parganas",
+  "address": "Putkhali, Ward No.- 30, Holding No.- B7-360/New",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Information Technology"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643655585",
+  "name": "Secab Institute Of Engineering & Technology, Bijapur",
+  "state": "Karnataka",
+  "city": "Bijapur",
+  "address": "424, Nauraspur, Bagalkot Road, Hudco Cross, Bijapur-586101",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Machine Design",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Networking And Engineering",
+    "Digital Electronics",
+    "Waste Water Management, Health And Safety Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643119135",
+  "name": "Infant Jesus College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "Kamarajar Nagar, Tirunelveli - Thoothukudi Highway (Nh-7A), Keelavallanadu Village, Ellanayakkan Patti Post, Srivaikundam Taluk, Thoothukudi District. Pin Code - 628851",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Mechanical Engineering",
+    "Cad Cam",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Agricultural Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

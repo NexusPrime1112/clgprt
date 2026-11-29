@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638630954",
+  "name": "Christ Knowledge City",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Christ Nagar,Kuzhoor,Airapuram Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Naval Architecture & Ship Building Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Block Chain"
+  ]
+}

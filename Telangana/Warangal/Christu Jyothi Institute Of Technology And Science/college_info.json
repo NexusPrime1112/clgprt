@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643584154",
+  "name": "Christu Jyothi Institute Of Technology And Science",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Colombo Nagar, Yeshwanthapuram, Jangaon- 506167 Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Power Systems",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

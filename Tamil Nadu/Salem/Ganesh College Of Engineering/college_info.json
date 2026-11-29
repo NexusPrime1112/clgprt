@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639981028",
+  "name": "Ganesh College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Attur Main Road, Mettupatti, Salem",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

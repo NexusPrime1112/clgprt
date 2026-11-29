@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44642439445",
+  "name": "Noida Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "19, Knowledge Park-Ii, Institutional Area, Greater Noida-201306",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Vlsi",
+    "Biotechnology",
+    "Artificial Intelligence",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Mathematics And Computing"
+  ]
+}

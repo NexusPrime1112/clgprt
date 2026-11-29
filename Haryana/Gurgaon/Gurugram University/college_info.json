@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44637295666",
+  "name": "Gurugram University",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Gurugram University,Sector-51",
+  "institution_type": "State Government University",
+  "university": "Gurugram University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering",
+    "Computer Applications",
+    "Electrical Engineering"
+  ]
+}

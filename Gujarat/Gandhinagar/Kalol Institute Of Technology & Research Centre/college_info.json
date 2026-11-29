@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643459460",
+  "name": "Kalol Institute Of Technology & Research Centre",
+  "state": "Gujarat",
+  "city": "Gandhinagar",
+  "address": "B/H Old Janpath Hotel,Ahmedabad-Mehsana National Highway, Kalol, Ta-Kalol,Dist-Gandhinagar.",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Engineering(Software Engineering)",
+    "Civil Engineering",
+    "Electronics And Communication (Communication System Engineering)",
+    "Computer Engineering",
+    "Machine Design",
+    "Electrical Engineering"
+  ]
+}

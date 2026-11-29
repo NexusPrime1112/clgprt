@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44639895511",
+  "name": "Don Bosco Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Mumbai Suburban",
+  "address": "Premier Automobiles Road, Kurla W - Mumbai - 400 070",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Mechanical Engineering"
+  ]
+}

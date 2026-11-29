@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638728341",
+  "name": "Homi Bhabha National Institute",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "Training School Complex 2Nd Floor Anushakthinagar Mumbai 400 094",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Homi Bhabha National Institute, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Metallurgical Engineering",
+    "Chemical Engineering",
+    "Computer Engineering",
+    "Civil Engineering",
+    "Electronic Engineering",
+    "Electrical Engineering",
+    "Instrumentation",
+    "Radiological Saftey Engineering",
+    "Exploration Geosciences",
+    "Electronics And Instrumentation Engineering",
+    "Material Science",
+    "Engineering Physics",
+    "Fusion Science And Technology"
+  ]
+}

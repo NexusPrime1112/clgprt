@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640885381",
+  "name": "Jayam College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Dharmapuri",
+  "address": "Hogenakkal Falls Main Road, Nallanur, Dharmapuri",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Engineering Design",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Applied Electronics",
+    "Power Electronics And Drives",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Information Technology",
+    "Thermal Engineering"
+  ]
+}

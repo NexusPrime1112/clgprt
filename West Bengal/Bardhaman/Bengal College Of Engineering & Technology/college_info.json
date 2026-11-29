@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642059355",
+  "name": "Bengal College Of Engineering & Technology",
+  "state": "West Bengal",
+  "city": "Bardhaman",
+  "address": "Bengal College Of Engineering & Technology Sahid Sukumar Banerjee Sarani Bidhan Nagar, Durgapur Pin-713212 Dist: Burdwan West Bengal",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

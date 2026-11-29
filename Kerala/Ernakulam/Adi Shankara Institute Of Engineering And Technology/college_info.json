@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642372700",
+  "name": "Adi Shankara Institute Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Sankar Nagar, Mattoor,Kalady, Ernakulam, Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Power Systems",
+    "Vlsi And Embedded Systems",
+    "Civil Engineering",
+    "Robotics And Automation",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Electronics And Biomedical Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

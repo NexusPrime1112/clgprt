@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641981624",
+  "name": "Rrase College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Vanjuvancherry, Padappai, Sriperumbadur, Kancheepuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Aided Design",
+    "Communication And Networking",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

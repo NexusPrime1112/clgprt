@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44644658510",
+  "name": "St Aloysius Deemed To Be University",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Post Box Number 720, St Aloysius College Road Light House Hill, Kodialbail, Mangaluru",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering",
+    "Information Science And Engineering",
+    "Master Of Computer Application",
+    "Bachelor Of Computer Application"
+  ]
+}

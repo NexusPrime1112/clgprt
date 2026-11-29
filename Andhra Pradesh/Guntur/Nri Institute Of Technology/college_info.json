@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642312009",
+  "name": "Nri Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Visadala (Po) Medikonduru(Md) Guntur-522438 Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Digital Electronics And Communication Systems",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

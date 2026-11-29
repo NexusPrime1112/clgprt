@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643066768",
+  "name": "Rvs College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Kumaran Kottam Campus, Kannampalayam Post, Coimbatore.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Thermal Engineering",
+    "Petrochemical Technology",
+    "Embedded Systems Technologies",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Chemical Engineering",
+    "Industrial Safety And Engineering",
+    "Applied Electronics",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642240825",
+  "name": "Shree Devi Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Airport Road, Kenjar Village Malavoor Panchayat Dakshina Kannada",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construcion Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

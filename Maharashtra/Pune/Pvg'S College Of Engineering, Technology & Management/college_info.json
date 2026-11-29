@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639926676",
+  "name": "Pvg'S College Of Engineering, Technology & Management",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No.44,Vidyanagari,Shivdarshan,Parvati,Pune",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Printing And Packaging Technology",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Computer Engineering",
+    "Electrical Power Systems",
+    "Printing Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

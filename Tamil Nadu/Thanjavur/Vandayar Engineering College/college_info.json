@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642784502",
+  "name": "Vandayar Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Pulavarnatham(Po), Mariammankovil(Via), Nagai Main Road, Thanjavur - 613501. Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Manufacturing Engineering",
+    "Vlsi Design",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

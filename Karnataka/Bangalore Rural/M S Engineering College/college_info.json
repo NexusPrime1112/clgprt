@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642720233",
+  "name": "M S Engineering College",
+  "state": "Karnataka",
+  "city": "Bangalore Rural",
+  "address": "Navarathna Agrahara, Sadahallipost, Near Bial, Bangalore",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Vlsi Design And Embedded Systems",
+    "Civil Engineering",
+    "Machine Design",
+    "Artificial Intelligence And Machine Learning",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

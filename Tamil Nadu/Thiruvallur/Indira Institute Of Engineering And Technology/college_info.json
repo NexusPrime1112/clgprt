@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643249909",
+  "name": "Indira Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "No 1 V.G.R Nagar V.G.R Gardens Pandur Thiruvallur",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Cad/Cam",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

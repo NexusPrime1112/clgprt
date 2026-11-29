@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643751285",
+  "name": "Shikshaa Institute Of Advanced Technologies",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "No. 96, Sirunkundram Post, Chengalpattu Taluk Kancheepuram Dist",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Embedded Systems Technologies",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Mba (Artificial Intelligence And Data Science)"
+  ]
+}

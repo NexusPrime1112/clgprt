@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643609519",
+  "name": "Bhilai Institute Of Technology,Raipur.",
+  "state": "Chhattisgarh",
+  "city": "Raipur",
+  "address": "On National Highway 43, 5 Km.Before Abhanpur,Village Kendri,New Raipur,Raipur.",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Computer Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Industrial Safety",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Mechanical Engineering (Industry Integrated)",
+    "Electrical Engineering"
+  ]
+}

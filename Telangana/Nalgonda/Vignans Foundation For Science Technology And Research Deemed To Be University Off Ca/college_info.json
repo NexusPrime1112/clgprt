@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643786969",
+  "name": "Vignans Foundation For Science Technology And Research Deemed To Be University Off Campus Hyderabad",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "Vignan Hills, Deshmukhi Village, Pillaipally Post, Pochampally Mandal, Yadadri Bhuvanagiri Dist",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Vignans Foundation For Science, Guntur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Communication Engineering",
+    "Bioinformatics",
+    "Vlsi",
+    "Electric Vehicle Technology",
+    "Embedded Systems",
+    "Biotechnology",
+    "Information Technology"
+  ]
+}

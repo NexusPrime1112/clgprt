@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643340253",
+  "name": "Shambhunath Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Allahabad",
+  "address": "Jhalwa, Near Iiit, Allahabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communication(Vlsi Design)",
+    "Mechanical Engineering (Prod)",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

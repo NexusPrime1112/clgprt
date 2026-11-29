@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642899536",
+  "name": "M.I.E.T. Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Trichy - Pudukkottai Road Gundur Tiruchirappalli - 620 007",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Manufacturing Engineering",
+    "Vlsi Design",
+    "Structural Engineering",
+    "Power Electronics And Drives",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Biomedical Engineering",
+    "Information Technology"
+  ]
+}

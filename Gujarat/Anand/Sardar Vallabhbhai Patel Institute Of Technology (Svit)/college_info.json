@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641771420",
+  "name": "Sardar Vallabhbhai Patel Institute Of Technology (Svit)",
+  "state": "Gujarat",
+  "city": "Anand",
+  "address": "At & Po. Rajupura, Vasad - 388 306, Gujarat, India",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Information Engineering",
+    "Electronics & Communication Engg",
+    "Civil(Structural Engineering)",
+    "Masters In Computer Applications",
+    "Computer Engineering(Software Engineering)",
+    "Computer Science And Design"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643041150",
+  "name": "Government College Of Engineering And Research",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Avasari (Khurd) Tal. Ambegaon, Dist. Pune",
+  "institution_type": "Government",
+  "university": "Savitribai Phule Pune University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Instrumentation And Control Engineering",
+    "Computer Engineering",
+    "Electric Vehicle Technology"
+  ]
+}

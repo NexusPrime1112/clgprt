@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643791902",
+  "name": "Fairfield Institute Of Management And Technology",
+  "state": "Delhi",
+  "city": "South West Delhi",
+  "address": "1037/1 Fimt Institutional Campus, Bijwasan Road Kapashera New Delhi",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Information Technology",
+    "Electronics & Communication Engg"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44756733913",
+  "name": "Dnyanvilas College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Pimpri-Chinchwad, Gat No.76, Dudulgaon",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Tele-Communication Engineering"
+  ]
+}

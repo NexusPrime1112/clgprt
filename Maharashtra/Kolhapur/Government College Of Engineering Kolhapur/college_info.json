@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44637315378",
+  "name": "Government College Of Engineering Kolhapur",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Old Pune Bangalore Road Vidyanagar",
+  "institution_type": "Government",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Mechanical And Automation Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Electrical Engineering"
+  ]
+}

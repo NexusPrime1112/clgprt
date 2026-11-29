@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643647687",
+  "name": "Darbhanga College Of Engineering",
+  "state": "Bihar",
+  "city": "Darbhanga",
+  "address": "Mabbi Po Lalsahpur Via Ptc Darbhanga",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Power Systems",
+    "Fire Technology And Safety",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643094611",
+  "name": "Jss Academy Of Technical Education",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Jssate Campusuttarahalli-Kengeri Road Bangalore 560060Karnataka",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Robotics And Automation",
+    "Data Science"
+  ]
+}

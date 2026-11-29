@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641873900",
+  "name": "Bharat Ratna Indira Gandhi College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "Gat No 58/3, Pune- Solapur National Highway No. 9, Near Solapur University, Kegaon, Solapur.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Biomedical Engineering",
+    "Civil Engineering",
+    "Water Resource Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643187432",
+  "name": "Vaagdevi College Of Engineering",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Bollikunta (Village) Sangem (Mandal) Warangal (Dist.) - 506 005",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Mechanical Engineering",
+    "Power Electronics",
+    "Computer Science And Engineering",
+    "Vlsi System Design",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Power Systems Control And Automation Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence",
+    "Cyber Security"
+  ]
+}

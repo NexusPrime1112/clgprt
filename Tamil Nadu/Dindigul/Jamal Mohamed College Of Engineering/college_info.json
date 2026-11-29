@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44640726557",
+  "name": "Jamal Mohamed College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Nh-45, Morepatti, Vadamadurai Via Vedasandur Taluk, Dindigul-624802",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Mechanical Engineering"
+  ]
+}

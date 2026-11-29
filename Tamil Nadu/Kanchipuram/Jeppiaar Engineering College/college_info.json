@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639606779",
+  "name": "Jeppiaar Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Jeppiaar Nagar Old Mammallapuram Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electrical And Electronics Engineering",
+    "Aero Space Engineering",
+    "Vlsi Design",
+    "Software Engineering"
+  ]
+}

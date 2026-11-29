@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643683663",
+  "name": "Vishwakarma Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "666, Upper Indiranagar, Bibwewadi",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Engineering (Software Engineering)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

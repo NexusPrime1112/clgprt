@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638534706",
+  "name": "College Of Engineering Muttathara",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "St:Sebastian Church Road,Vallakadavu. P. O,Thiruvananthapuram",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering"
+  ]
+}

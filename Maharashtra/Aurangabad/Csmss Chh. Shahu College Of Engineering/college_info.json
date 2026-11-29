@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44639325044",
+  "name": "Csmss Chh. Shahu College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "Kanchanwadi, Paithan Road, Aurangabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Artificial Intelligence & Data Science",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics And Computer Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Automation And Robotics",
+    "Civil Engineering (Computer Aided Structural Engg)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Electronics And Communication (Vlsi Design)",
+    "Electronics And Communication (Advanced Communication Technology)"
+  ]
+}

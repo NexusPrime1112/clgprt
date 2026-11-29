@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642328871",
+  "name": "Nri Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Pothavarappadu Village, Via Nunna, Agiripalli Mandal 521212, Krishna Dist, A.P",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Vlsi Design And Embedded Systems",
+    "Electric Vehicle Technology"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643089802",
+  "name": "Sri Jayachamarajendra College Of Engineering",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Jss Technical Institutions Campus Manasagangothri Po",
+  "institution_type": "Govt aided",
+  "university": "Jss Science & Technology University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Industrial And Production Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Instrumentation Engineering",
+    "Computer Science And Engineering",
+    "Environmental Engineering",
+    "Polymer Science And Technology",
+    "Civil Engineering",
+    "Industrial Structures",
+    "Maintenance Engineering",
+    "Computer Engineering",
+    "Biomedical Signal Processing And Instrumentation",
+    "Energy Systems And Management",
+    "Masters In Computer Applications",
+    "Automotive Electronics"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44644942944",
+  "name": "Rajkiya Engineering College Gonda",
+  "state": "Uttar Pradesh",
+  "city": "Gonda",
+  "address": "Rajkiya Engineering College, Utraula Road, Gonda-271002 (U.P.)",
+  "institution_type": "Government",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44642445786",
+  "name": "Dr. Ambedkar Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Outer Ring Road, Near Jnana Bharathi Campus, Mallathahalli, Bangalore-560056 Karnataka",
+  "institution_type": "Govt aided",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Industrial Engineering And Management",
+    "Electronics And Instrumentation Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Science And Engineering",
+    "Masters In Computer Applications",
+    "Vlsi Design And Embedded Systems",
+    "Civil Engineering",
+    "Power Electronics",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Aeronautical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Business Systems",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Communication Engineering (Vlsi Design & Technology)"
+  ]
+}

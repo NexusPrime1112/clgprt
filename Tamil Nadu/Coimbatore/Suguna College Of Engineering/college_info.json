@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640267275",
+  "name": "Suguna College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Nehru Nagar (West), Kalapatti Road, Civil Aerodrome (Po)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Mechatronics",
+    "Computer Science & Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agricultural Engineering",
+    "Information Technology"
+  ]
+}

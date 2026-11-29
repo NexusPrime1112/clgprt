@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641342920",
+  "name": "Surabhi College Of Engineering And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Sukhi Sewaniya,Village Gadmuda,Bhopal-Sanchi Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Sciences"
+  ]
+}

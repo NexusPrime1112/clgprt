@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642246965",
+  "name": "Babu Banarsi Das Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "7Th K.M. From Ghaziabad On N.H. 58, Delhi-Meerut Road, Duhai, Ghaziabad (U.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641822963",
+  "name": "Sardar Patel College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "Munshi Nagar, Andheri(W),",
+  "institution_type": "Govt aided",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics And Power Systems",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Construction Management",
+    "Machine Design"
+  ]
+}

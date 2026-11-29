@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643126565",
+  "name": "Mes College Of Engineering, Kuttipuram",
+  "state": "Kerala",
+  "city": "Malappuram",
+  "address": "Thrikkanapuram P.O Malapuaram Dist Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Instrumentation & Control",
+    "Construction Engineerng And Management",
+    "Communication Engineering And Signal Processing",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

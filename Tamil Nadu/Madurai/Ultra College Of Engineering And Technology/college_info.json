@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643307032",
+  "name": "Ultra College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "69/1, Ultra Nagar, Kodikulam I Bit, Madurai - Chennai Highway, Madurai - 625 104, Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642581044",
+  "name": "Chhattisgarh Institute Of Technology (Cgit), Jagdalpur, Bastar, Chhattisgarh",
+  "state": "Chhattisgarh",
+  "city": "Bastar",
+  "address": "Dharampura, Jagdalpur, Bastar, Chhattisgarh",
+  "institution_type": "Government",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

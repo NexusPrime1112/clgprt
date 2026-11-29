@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642416105",
+  "name": "Vaish College Of Engineering",
+  "state": "Haryana",
+  "city": "Rohtak",
+  "address": "Behind Railway Station, Rohtak",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence (Ai)"
+  ]
+}

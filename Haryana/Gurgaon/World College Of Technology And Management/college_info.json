@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641920837",
+  "name": "World College Of Technology And Management",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Farukhnagar (Kherakhurrampur) Gurgaon (Haryana) - 122506",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Design",
+    "Mechanical And Automation Engineering",
+    "Artificial Intelligence And Data Science",
+    "Civil Engineering (Computer Aided Structural Engg)",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics And Artificial Intelligence"
+  ]
+}

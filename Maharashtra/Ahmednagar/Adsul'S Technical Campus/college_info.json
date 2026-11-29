@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641386224",
+  "name": "Adsul'S Technical Campus",
+  "state": "Maharashtra",
+  "city": "Ahmednagar",
+  "address": "At-Chas, Chas-Nimblak Bypass Road, Ahmednagar",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Civil (Structural Engineering)"
+  ]
+}

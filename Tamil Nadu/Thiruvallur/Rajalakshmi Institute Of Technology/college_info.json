@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642767141",
+  "name": "Rajalakshmi Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Bangalore Highway Road Kuthambakkam Chennai - 600 124",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer And Communication Engineering",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication (Vlsi Design)",
+    "Biotechnology",
+    "Data Sciences"
+  ]
+}

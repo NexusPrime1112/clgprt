@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642345586",
+  "name": "V.S.M. College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "V.S.M. College Of Engineering Ramachandrapuram East Godavari District.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Technology"
+  ]
+}

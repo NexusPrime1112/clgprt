@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642161758",
+  "name": "University College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Nagarjuna Nagar,Guntur-522510",
+  "institution_type": "Government",
+  "university": "Acharya Nagarjuna University, Guntur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems Engineering",
+    "Machine Design",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Digital Image Processing",
+    "Communication Engineering And Signal Processing",
+    "Biotechnology",
+    "Civil Engineering",
+    "Cyber Security",
+    "Data Sciences",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

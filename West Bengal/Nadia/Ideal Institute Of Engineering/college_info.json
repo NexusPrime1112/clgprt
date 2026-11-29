@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638409012",
+  "name": "Ideal Institute Of Engineering",
+  "state": "West Bengal",
+  "city": "Nadia",
+  "address": "Kalyani Shilpanchal, P.O. + P.S.- Kalyani, District - Nadia, West Bengal, Pin Code- 741235",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

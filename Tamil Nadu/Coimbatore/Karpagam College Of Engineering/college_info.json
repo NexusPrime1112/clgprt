@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639372667",
+  "name": "Karpagam College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sf No : 758, 759, 760 Othakkal Mandapam Coimbatore - 641 032",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

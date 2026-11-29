@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643470529",
+  "name": "K.S.Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "#14,Raguvanahalli, Kanakapura Main Road,Bangalore - 560 062.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer And Communication Engineering"
+  ]
+}

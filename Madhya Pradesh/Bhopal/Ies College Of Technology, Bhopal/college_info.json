@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642888614",
+  "name": "Ies College Of Technology, Bhopal",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Ies Campus Kalkheda Ratibad Main Road, Bhopal (M.P.) Pin-462044",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Power Systems",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

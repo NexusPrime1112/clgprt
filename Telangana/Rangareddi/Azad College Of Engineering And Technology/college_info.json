@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642986938",
+  "name": "Azad College Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Moinabad Ranga Reddy",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

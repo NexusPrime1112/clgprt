@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643079598",
+  "name": "Dhanalakshmi Srinivasan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Nh-47, Palakkad Main Road Navakkarai Post Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Biomedical Engineering",
+    "Food Technology",
+    "Artificial Intelligence And Data Science",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

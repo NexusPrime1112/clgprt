@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44643213801",
+  "name": "Driems University",
+  "state": "Odisha",
+  "city": "Cuttack",
+  "address": "At- Kairapari, Po- Kotsahi (Tangi), Dist- Cuttack, Pin - 754022",
+  "institution_type": "State Private University",
+  "university": "Driems University, Odisha",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Power System",
+    "Electrical And Computer Engineering",
+    "Mechanical System Design",
+    "Structural Engineering",
+    "Civil Engineering (Construction Technology)",
+    "Electronics And Computer Engineering",
+    "Mechanical And Automation Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Information Technology",
+    "Data Sciences",
+    "Civil Engineering (Transportation Engineering)",
+    "Electrical Energy Systems",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

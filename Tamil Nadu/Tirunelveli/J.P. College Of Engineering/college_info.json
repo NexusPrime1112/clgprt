@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643303697",
+  "name": "J.P. College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "College Road Ayikudy Tenkasi Tirunelveli Dist Tamilnadu Pin - 627852",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

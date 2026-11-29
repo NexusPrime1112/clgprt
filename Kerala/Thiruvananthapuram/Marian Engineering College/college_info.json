@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642819595",
+  "name": "Marian Engineering College",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Menamkulam Kazhakuttom",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Geotechnical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Computer Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643300667",
+  "name": "Adhiparasakthi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "G.B. Nagar Kalavai Arcot Taluk Vellore District Tamilnadu Pin - 632 506.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

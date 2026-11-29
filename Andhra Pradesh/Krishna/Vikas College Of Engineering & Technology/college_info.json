@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641901918",
+  "name": "Vikas College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Nunna Village & Post, Vijayawada Rural Mandal, Krishna Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Internet Of Things (Iot)",
+    "Cyber Security",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642283242",
+  "name": "Radharaman Engineering College",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Fatehpur Dobra, Ratibad, Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Systems",
+    "Mechanical Engineering",
+    "Construction Technology And Management",
+    "Civil Engineering"
+  ]
+}

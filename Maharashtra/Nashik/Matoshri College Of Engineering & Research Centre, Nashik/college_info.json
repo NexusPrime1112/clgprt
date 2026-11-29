@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641295172",
+  "name": "Matoshri College Of Engineering & Research Centre, Nashik",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "Eklahare, Near Odha Gaon, Aurangabad Highway,",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Data Science",
+    "Computer Engineering",
+    "Heat Power Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Information Technology",
+    "Geotechnical Engineering",
+    "Electrical Power Systems",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Engineering"
+  ]
+}

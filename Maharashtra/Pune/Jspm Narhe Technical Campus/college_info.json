@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639815993",
+  "name": "Jspm Narhe Technical Campus",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No.12/2/2, 14/9, Narhe",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi And Embedded Systems",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Design Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

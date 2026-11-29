@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639728594",
+  "name": "Sawai Madhopur College Of Engineering And Technology",
+  "state": "Rajasthan",
+  "city": "Sawai Madhopur",
+  "address": "Vill-Thingla",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering"
+  ]
+}

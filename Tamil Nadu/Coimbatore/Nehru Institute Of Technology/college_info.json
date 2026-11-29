@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642470308",
+  "name": "Nehru Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Jawahar Gardens Kaliapuram Thirumalayampalayam Coimbatore-641105",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Agricultural Engineering",
+    "Food Technology",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer And Communication Engineering"
+  ]
+}

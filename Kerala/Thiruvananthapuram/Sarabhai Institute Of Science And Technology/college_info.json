@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642398550",
+  "name": "Sarabhai Institute Of Science And Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Pb.No.2,Vellanad.P.O, Vellanad,Thiruvananthapuram-695 543, Kerala.",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Geotechnical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer And Information Science",
+    "Software Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Signal Processing",
+    "Opto Electronics And Communication"
+  ]
+}

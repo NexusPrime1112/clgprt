@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643642747",
+  "name": "St Martin'S Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "St. Martin'S Engineering College Dhulapally Village Qutabullapur Mandal R.R.Dist Secunderabad 500 014 Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Information Technology"
+  ]
+}

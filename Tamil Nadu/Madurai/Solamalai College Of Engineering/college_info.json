@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643390657",
+  "name": "Solamalai College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Raja College Of Engineering And Technology, S.V. Raja Nagar, Veerapanjan, Maduraii- 625 020",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Soil Mechanics And Foundation Engineering",
+    "Embedded Systems",
+    "Computer Science And Business System",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642741424",
+  "name": "St. Peter'S College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "College Road Avadi Chennai-600054 Avadi Taluk, Tiruvallur District Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business System"
+  ]
+}

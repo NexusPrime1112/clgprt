@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641738024",
+  "name": "St. Wilfred'S Institute Of Engineering & Technology",
+  "state": "Rajasthan",
+  "city": "Ajmer",
+  "address": "Gegal, Jaipur Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering"
+  ]
+}

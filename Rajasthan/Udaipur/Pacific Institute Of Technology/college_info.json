@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643124616",
+  "name": "Pacific Institute Of Technology",
+  "state": "Rajasthan",
+  "city": "Udaipur",
+  "address": "Pb.12,Pratap Nagar Ext.,Airport Road,Udaipur-313003",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering"
+  ]
+}

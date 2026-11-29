@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44643005697",
+  "name": "Madan Mohan Malaviya University Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Gorakhpur",
+  "address": "Madan Mohan Malaviya Engineering College Deoria Road Gorakhpur-273010",
+  "institution_type": "Government",
+  "university": "None",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Environmental Engineering",
+    "M.Tech (Chemical Engineering)",
+    "Computer Integrated Manufacturing",
+    "Power Electronics And Drives",
+    "M.Tech (Vlsi)",
+    "Structural Engineering",
+    "Seismic Design And Earthquake Engineering",
+    "Masters In Computer Applications",
+    "Information Technology",
+    "M.Tech (Communication System)",
+    "Civil Engineering",
+    "Control And Instrumentation",
+    "Energy Technology And Management",
+    "Chemical Engineering",
+    "Electronics & Communication (Iot)"
+  ]
+}

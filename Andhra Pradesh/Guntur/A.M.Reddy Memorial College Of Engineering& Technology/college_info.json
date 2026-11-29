@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641596942",
+  "name": "A.M.Reddy Memorial College Of Engineering& Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Petlurivaripalem Narasaraopet Guntur(D.T) A.P",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Transportation Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Cyber Security",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering",
+    "Vlsi"
+  ]
+}

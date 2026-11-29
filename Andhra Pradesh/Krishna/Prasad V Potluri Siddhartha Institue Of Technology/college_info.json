@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643129518",
+  "name": "Prasad V Potluri Siddhartha Institue Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Devabhaktuni Ramalingeswara Rao Road Kanuru Penamaluru Mandal Vijayawada",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Machine Design",
+    "Microwave And Communication Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

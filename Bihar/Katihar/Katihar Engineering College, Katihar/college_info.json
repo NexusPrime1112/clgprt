@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638206102",
+  "name": "Katihar Engineering College, Katihar",
+  "state": "Bihar",
+  "city": "Katihar",
+  "address": "Katihar Engineering College, Katihar Near Ply Mil Chawk, Hajipur Katihar 854109",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Mechanical And Smart Manufacturing",
+    "Electronics And Communication (Vlsi Design)",
+    "Manufacturing Engineering"
+  ]
+}

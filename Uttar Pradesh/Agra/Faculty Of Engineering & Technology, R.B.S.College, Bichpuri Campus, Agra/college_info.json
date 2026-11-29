@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643237062",
+  "name": "Faculty Of Engineering & Technology, R.B.S.College, Bichpuri Campus, Agra.",
+  "state": "Uttar Pradesh",
+  "city": "Agra",
+  "address": "Bichpuri Campus, Bichpuri, Agra.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Biotechnology",
+    "Food Technology",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641879420",
+  "name": "Maharaja Agrasen Institute Of Technology",
+  "state": "Delhi",
+  "city": "West Delhi",
+  "address": "Agrasen Chowk, Psp Area, Plot No. - 1, Sector - 22, Rohini",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

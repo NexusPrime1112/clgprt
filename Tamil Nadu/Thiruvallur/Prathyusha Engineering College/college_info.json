@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642470896",
+  "name": "Prathyusha Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Poonamallee - Tiruvallur High Road Aranvoyalkuppam Tiruvallur - 602 025",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business System",
+    "Mechanical Engineering"
+  ]
+}

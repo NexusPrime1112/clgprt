@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44640195682",
+  "name": "Parul Institute Of Engineering & Technology",
+  "state": "Gujarat",
+  "city": "Vadodara",
+  "address": "P.O. Limda, Tal.Waghodia, Dist. Vadodara-391760, Gujarat State",
+  "institution_type": "Private-Self Financing",
+  "university": "Parul University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Information Technology",
+    "Computer Engineering",
+    "Transportation Engineering",
+    "Structural Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Power Systems",
+    "Internal Combustion And Automobiles",
+    "Aeronautical Engineering"
+  ]
+}

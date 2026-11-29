@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643519432",
+  "name": "Birla Vishvakarma Mahavidyalaya",
+  "state": "Gujarat",
+  "city": "Anand",
+  "address": "(Engineering College) P.B. No. : 20 Vallabh Vidyanagar - 388 120 Gujarat, India",
+  "institution_type": "Govt aided",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics Engineering",
+    "Computer Engineering",
+    "Production Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Civil(Construction Engineering And Management)",
+    "Environmental Engineering",
+    "Civil Engineering (Transportation Engineering)",
+    "Computer Engineering(Software Engineering)",
+    "Civil(Structural Engineering)",
+    "Infrastructure Engineering And Technology",
+    "Automation And Robotics"
+  ]
+}

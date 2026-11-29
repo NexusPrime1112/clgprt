@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643576085",
+  "name": "Adarsha College Of Engineering",
+  "state": "Odisha",
+  "city": "Angul",
+  "address": "At-Saradhapur, Po-Kumurisingha,Via/Dist-Angul, Pin-759122 Orissa",
+  "institution_type": "Private-Self Financing",
+  "university": "Directorate Of Technical Education & Training, Odisha",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Power Systems Engineering",
+    "Production Engineering",
+    "Electrical And Electronics Engineering",
+    "Environmental Science And Engineering",
+    "Metallurgical Engineering"
+  ]
+}

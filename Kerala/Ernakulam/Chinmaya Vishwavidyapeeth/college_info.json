@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44637281589",
+  "name": "Chinmaya Vishwavidyapeeth",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Cvv-Ist, Periyappuram, Onakkoor Village, Onakkoor P.O.,",
+  "institution_type": "Private-Self Financing",
+  "university": "Chinmaya Vishwavidyapeeth",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642372089",
+  "name": "Sree Narayana Guru College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "Chalakode-P.O Korom Payyanur-670307 Kannur District Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Civil Engineering (Computer Aided Structural Engg)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

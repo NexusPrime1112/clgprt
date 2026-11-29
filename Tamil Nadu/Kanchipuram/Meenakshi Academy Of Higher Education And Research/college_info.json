@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44794061744",
+  "name": "Meenakshi Academy Of Higher Education And Research",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Meenakshi Institute Of Engineering And Technology 55, Narayanaswamy Nagar, Thandalam, Sriperumbudhur - 602105",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Meenakshi Academy Of Higher Education And Research, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641947159",
+  "name": "Viva Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "At:- Shirgaon, Post:- Virar (East), Tal:- Vasai, Dist:- Thane.",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electrical And Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Civil Engineering",
+    "Manufacturing Systems Engineering",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

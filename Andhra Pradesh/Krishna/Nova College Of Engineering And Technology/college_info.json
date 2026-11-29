@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643507040",
+  "name": "Nova College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Ibrahimpatnam, Vijayawada-521456",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Vlsi And Embedded Systems",
+    "Structural Engineering",
+    "Machine Design",
+    "Mining Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Business Systems"
+  ]
+}

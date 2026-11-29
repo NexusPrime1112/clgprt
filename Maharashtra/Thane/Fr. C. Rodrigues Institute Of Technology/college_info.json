@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641914120",
+  "name": "Fr. C. Rodrigues Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Fr. Agnel Technical Education Complex, Sector 9 A, Near Noor Md. Masjid.",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Computer Science & Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Machine Design",
+    "Power Electronics And Drives"
+  ]
+}

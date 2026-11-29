@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641717669",
+  "name": "S. B. Patil College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "A/P-Vangali, Tal-Indapur, Dist-Pune 413106",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638902800",
+  "name": "Vivekananda Institute Of Professional Studies- Technical Campus",
+  "state": "Delhi",
+  "city": "North Delhi",
+  "address": "Au Block (Outer Ring Road), Pitampura, Delhi- 110088",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Industrial Iot",
+    "Computer Science And Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Applied Mathematics",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

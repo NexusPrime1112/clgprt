@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643644273",
+  "name": "Chalapathi Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "A.R. Nagar, Mothadaka, Guntur",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Machine Learning",
+    "Vlsi And Embedded Systems"
+  ]
+}

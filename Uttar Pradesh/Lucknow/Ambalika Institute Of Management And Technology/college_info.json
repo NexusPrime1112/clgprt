@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642018511",
+  "name": "Ambalika Institute Of Management And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Gram Tikra, Maurawan Road,Mohanlalganj . Lucknow",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Information Technology And Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

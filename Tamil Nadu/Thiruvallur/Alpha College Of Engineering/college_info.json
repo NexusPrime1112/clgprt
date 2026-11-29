@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639791056",
+  "name": "Alpha College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "No.34, Udayavar Koil Street, Thirumazhisai, Chennai - 600124.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Robotics And Automation",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

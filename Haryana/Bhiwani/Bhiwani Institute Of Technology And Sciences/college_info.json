@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642702392",
+  "name": "Bhiwani Institute Of Technology And Sciences",
+  "state": "Haryana",
+  "city": "Bhiwani",
+  "address": "10 Km Stone, Bhiwani-Rohtak-Delhi Road, Sarsa - Ghogra, Tehsil And District Bhiwani",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Manufacturing And Automation",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering"
+  ]
+}

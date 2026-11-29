@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640887759",
+  "name": "Sai Rajeswari Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Ysr District",
+  "address": "Balaji Nagar, Tallamapuram Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Vlsi System Design",
+    "Power Electronics",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

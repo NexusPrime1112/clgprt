@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44643313448",
+  "name": "Dhanalakshmi Srinivasan College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Ecr, Poonjeri, Mamallapuram, Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Communication Systems",
+    "Information Technology",
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Power Electronics And Drives",
+    "Biomedical Engineering",
+    "Agricultural Engineering",
+    "Food Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Environmental Science And Technology",
+    "Electrical And Computer Engineering",
+    "Robotics And Artificial Intelligence",
+    "Industrial Safety And Engineering",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

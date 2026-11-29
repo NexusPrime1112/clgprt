@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44756657875",
+  "name": "Hindusthan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Chennimalai Road, Ingur, Perundurai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai-600025",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

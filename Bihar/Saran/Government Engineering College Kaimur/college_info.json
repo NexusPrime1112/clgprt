@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638919526",
+  "name": "Government Engineering College Kaimur",
+  "state": "Bihar",
+  "city": "Saran",
+  "address": "Government Engineering College, Jaitpur Kalan Bhagwanpur, Kaimur-821102 (Bhabua) Bihar",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Networks)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642584979",
+  "name": "Sardar Raja College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Raja Nagar, Alangulam, Tirunelveli Dist, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Power Systems Engineering",
+    "Structural Engineering",
+    "Master Of Computer Applications",
+    "Manufacturing Engineering",
+    "Communication And Networking",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642428415",
+  "name": "Naraina College Of Engineerring & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Kanpur Nagar",
+  "address": "1423/1, Ratanpur, Panki, Kanpur-208020 (Up) India",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Masters In Computer Applications",
+    "Computer Networking And Engineering",
+    "Mechanical-Manufacturing Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

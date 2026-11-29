@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643023229",
+  "name": "Sri Muthukumaran Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Chikkarayapuram Near Mangadu Chennai-600 069.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Computer Aided Design",
+    "Engineering Design",
+    "Embedded Systems",
+    "Applied Electronics",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Power Systems",
+    "Mechatronics",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Biomedical Engineering",
+    "Pharmaceutical Technology"
+  ]
+}

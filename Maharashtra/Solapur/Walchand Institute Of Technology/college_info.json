@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642990706",
+  "name": "Walchand Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "Seth Walchanand Hirachand Marg Post Box No. 634 Ashok Chowk",
+  "institution_type": "Private-Self Financing",
+  "university": "Solapur University, Solapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Mechanical And Automation Engineering",
+    "Civil Engineering",
+    "Design Engineering",
+    "Structural Engineering",
+    "Electronics Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

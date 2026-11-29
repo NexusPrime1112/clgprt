@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44639866750",
+  "name": "Gayatri Vidya Parishad College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Madhurawada, Visakhapatnam Pin: 530 048",
+  "institution_type": "Private-Self Financing",
+  "university": "Andhra University, Visakhapatnam",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Masters In Computer Applications",
+    "Vlsi Design And Embedded Systems",
+    "Mechanical Engineering (Robotics)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence",
+    "Electric Vehicle Technology",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

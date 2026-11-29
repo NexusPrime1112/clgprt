@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641846542",
+  "name": "Raajdhani Engineering College",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Near Mancheswar Rly.Station Mancheswar Bhubaneswar Khordha 751017 Orissa",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Communication Systems",
+    "Power Systems Engineering",
+    "Masters In Computer Applications",
+    "Production Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Iot)"
+  ]
+}

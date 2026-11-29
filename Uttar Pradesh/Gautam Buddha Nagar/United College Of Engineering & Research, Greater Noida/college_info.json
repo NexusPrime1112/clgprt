@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643315366",
+  "name": "United College Of Engineering & Research, Greater Noida",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "50, Knowledge Park Iii, Greater Noida",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

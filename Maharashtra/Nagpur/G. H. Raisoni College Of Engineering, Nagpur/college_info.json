@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44641545554",
+  "name": "G. H. Raisoni College Of Engineering, Nagpur.",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Crpf Gate No.3, Digdoh Hills, Midc Area, Hingna Road, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electrical Engineering",
+    "Electronics Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Aided Design And Manufacture",
+    "Vlsi",
+    "Integrated Power Systems",
+    "Transportation Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Communication Engineering",
+    "Artificial Intelligence",
+    "Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

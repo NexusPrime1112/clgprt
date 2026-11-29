@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642755724",
+  "name": "Mother Teresa Institute Of Science And Technology",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Sanketika Nagar, Kothuru Village, Sathupally Mandal, Pin: 507303, Khammam District, Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Electrical Drives",
+    "Structural Engineering",
+    "Advanced Manufacturing Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

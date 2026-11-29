@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643383544",
+  "name": "Sahyadri College Of Engineering & Management",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "'Sahyadri Campus' N.H-48, Adyar, Mangalore",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Robotics And Automation",
+    "Computer Science And Engineering"
+  ]
+}

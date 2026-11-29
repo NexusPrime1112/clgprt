@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642401260",
+  "name": "Maulana Azad College Of Engineering And Technology",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "Neoraganj Ghorna Neora Patna",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

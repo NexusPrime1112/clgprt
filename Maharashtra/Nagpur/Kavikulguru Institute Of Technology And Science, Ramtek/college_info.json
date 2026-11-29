@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642452996",
+  "name": "Kavikulguru Institute Of Technology And Science, Ramtek",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "K.K. Nagar, Mouda Road Ramtek, Dist- Nagpur -441106 (Maharastra)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Heat Power Engineering",
+    "Electronics & Communication Engg",
+    "Computer Technology",
+    "Information Technology",
+    "Structural Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Computer Science"
+  ]
+}

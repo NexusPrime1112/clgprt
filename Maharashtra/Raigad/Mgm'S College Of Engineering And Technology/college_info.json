@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642495938",
+  "name": "Mgm'S College Of Engineering And Technology",
+  "state": "Maharashtra",
+  "city": "Raigad",
+  "address": "At Junction Nh-4,Sion Panvel Expressway, Sector-18,Kamothe,Navi Mumbai.",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Chemical Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Electrical Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Automation And Robotics"
+  ]
+}

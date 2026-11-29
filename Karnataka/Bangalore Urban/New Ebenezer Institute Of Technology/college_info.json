@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44791173023",
+  "name": "New Ebenezer Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Survey No 19 Ebenezer Nagar Hennur Bagalur Main Road Kothanur Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Information Science And Engineering",
+    "Electronics And Communication Engineering"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642326135",
+  "name": "Jai Narain College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "New Chouksey Nagar, Berasia Road,Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

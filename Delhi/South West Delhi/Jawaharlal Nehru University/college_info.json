@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638959800",
+  "name": "Jawaharlal Nehru University",
+  "state": "Delhi",
+  "city": "South West Delhi",
+  "address": "Jawaharlal Nehru University, New Mehrauli Road, Delhi - 110067",
+  "institution_type": "Central University",
+  "university": "Jawaharlal Nehru University, New Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Material Science And Technology"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641431923",
+  "name": "Govt. Engineering College, Hassan",
+  "state": "Karnataka",
+  "city": "Hassan",
+  "address": "Dairy Circle, B M Road, Hassan",
+  "institution_type": "Government",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638633492",
+  "name": "Holy Grace Academy Of Engineering",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Kuruvilassery Po,",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Civil And Environmental Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

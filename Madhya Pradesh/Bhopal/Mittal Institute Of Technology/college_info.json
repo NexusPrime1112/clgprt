@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642443432",
+  "name": "Mittal Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Opposite Bhopal Memorial Hospital, Nabi Bagh, Karond",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Digital Communication",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Power Electronics",
+    "Computer Integrated Manufacturing",
+    "Mechanical Engineering (Thermal Engineering)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Civil Engineering (Structural Engineering)"
+  ]
+}

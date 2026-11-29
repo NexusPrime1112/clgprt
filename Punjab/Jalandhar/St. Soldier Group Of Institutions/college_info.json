@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638843988",
+  "name": "St. Soldier Group Of Institutions",
+  "state": "Punjab",
+  "city": "Jalandhar",
+  "address": "Behind N.I.T(R.E.C.), Amritsar By-Pass, G.T. Road, Jalandhar",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643577546",
+  "name": "Shri Dadaji Institute Of Technology And Science",
+  "state": "Madhya Pradesh",
+  "city": "Khandwa",
+  "address": "At Rehmapur, Indore Road, Khandwa-450001",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Industrial Engineering And Management",
+    "Computer Applications",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Data Science"
+  ]
+}

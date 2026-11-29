@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643176203",
+  "name": "Saintgits College Of Engineering",
+  "state": "Kerala",
+  "city": "Kottayam",
+  "address": "Kottukulam Hills Pathamuttom P O Kottayam Kerala Pin 686 532",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Computer Science And Systems Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Power Systems",
+    "Machine Design",
+    "Vlsi And Embedded Systems",
+    "Geomechanics And Structures",
+    "Masters In Computer Applications",
+    "Chemical Engineering",
+    "Robotics And Automation",
+    "Food Technology",
+    "Electronics And Computer Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Marine Engineering"
+  ]
+}

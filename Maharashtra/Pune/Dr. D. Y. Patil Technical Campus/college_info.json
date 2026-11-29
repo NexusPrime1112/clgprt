@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44637273423",
+  "name": "Dr. D. Y. Patil Technical Campus",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No.32/1/A/7, Varale,Talegaon,Pune",
+  "institution_type": "Private-Self Financing",
+  "university": "Savitribai Phule Pune University, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Computer Engineering",
+    "Computer Science",
+    "Artificial Intelligence And Data Science",
+    "Computer Engineering"
+  ]
+}

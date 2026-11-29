@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642930469",
+  "name": "Yadavrao Tasgaonkar College Of Engineering And Management",
+  "state": "Maharashtra",
+  "city": "Raigad",
+  "address": "Dr. N. Y. Tasgaonkar Technical Education Complex, Chandhai, Neral-Kadav Road, Post-Nasrapur, Tal-Karjat, Dist-Raigad, Pin-410201.",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Product Design And Development",
+    "Signal Processing",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Civil Engineering",
+    "Water Resource Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security"
+  ]
+}

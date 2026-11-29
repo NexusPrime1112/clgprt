@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642659248",
+  "name": "Shantilal Shah Engineering College",
+  "state": "Gujarat",
+  "city": "Bhavnagar",
+  "address": "Sidsar Po:Vartej Bhavnagar",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Instrumentation And Control Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Civil(Water Resource Engineering)",
+    "Electronics And Communication(Communication System Engineering)"
+  ]
+}

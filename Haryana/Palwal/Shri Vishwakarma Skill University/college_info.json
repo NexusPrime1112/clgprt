@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44637286498",
+  "name": "Shri Vishwakarma Skill University",
+  "state": "Haryana",
+  "city": "Palwal",
+  "address": "Village Dudhola, Palwal",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical And Smart Manufacturing",
+    "Robotics And Automation",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering (Manufacturing Engineering)",
+    "Mechatronics Engineering"
+  ]
+}

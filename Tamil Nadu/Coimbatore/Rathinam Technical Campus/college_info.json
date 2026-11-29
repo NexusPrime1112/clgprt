@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44639596415",
+  "name": "Rathinam Technical Campus",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Rathinam Techzone Campus, Pollachi Road,Eachanari",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Bio Metrics & Cyber Security",
+    "Artificial Intelligence And Data Science",
+    "Bio Technology",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Medical Electronics",
+    "Mechatronics Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

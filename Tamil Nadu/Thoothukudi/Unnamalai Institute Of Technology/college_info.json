@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642996040",
+  "name": "Unnamalai Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "Suba Nagar, Ayyaneri Post, Kovilpatti, Thoothukudi District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

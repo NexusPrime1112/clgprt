@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44639856711",
+  "name": "Government College Of Engineering Kannur",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "Parassinikadavu P.O Kannur Kerala",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Drives",
+    "Advanced Manufacturing And Mechanical Systems Design",
+    "Computer Aided Structural Engineering",
+    "Signal Processing And Embedded Systems",
+    "Energy Engineering",
+    "Power Systems",
+    "Geotechnical And Geoenvironmental Energy",
+    "Internet Of Things",
+    "Artificial Intelligence And Data Science",
+    "Industrial Systems Engineering",
+    "Robotics And Artificial Intelligence"
+  ]
+}

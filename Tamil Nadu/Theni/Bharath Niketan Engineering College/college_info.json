@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641718355",
+  "name": "Bharath Niketan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Theni",
+  "address": "Shri Gowri Nagar, Thimmarasanaickanoor, Aundipatti, Theni (Dt). Tamilnadu.625536",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Industrial Safety",
+    "Masters In Computer Applications",
+    "Software Engineering",
+    "Communication Systems",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agricultural Engineering"
+  ]
+}

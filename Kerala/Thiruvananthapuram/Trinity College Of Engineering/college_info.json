@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640001690",
+  "name": "Trinity College Of Engineering",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Trinity Hill Poovada Naruvamoodu.P.O. Trivandrum Pin 695020",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

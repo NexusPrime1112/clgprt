@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638549295",
+  "name": "Shree Ramchandra College Of Enginnering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gut No-351/353, At Post Lonikand, Tal Haveli, Dist Pune.",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering Design",
+    "Artificial Intelligence And Data Science"
+  ]
+}

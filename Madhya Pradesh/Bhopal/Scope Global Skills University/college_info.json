@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643220909",
+  "name": "Scope Global Skills University",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Scope Campus, Nh-12, Near Misrod, Vill-Bhaironpur, Hoshangabad Road Bhopal-462026",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Thermal Engineering",
+    "Digital Communications",
+    "Power Systems"
+  ]
+}

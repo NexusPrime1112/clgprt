@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44638698956",
+  "name": "Hindustan Institute Of Technology And Science",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "No.1, Rajiv Gandhi Salai(Omr), Padur(Via) Kelambakkam, Chennai 603103",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Aerospace Engineering",
+    "Mechanical Engineering",
+    "Mechatronics",
+    "Automobile Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Robotics And Mechatronics",
+    "Defence Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Biomedical Engineering",
+    "Robotics And Artificial Intelligence",
+    "Artificial Intelligence"
+  ]
+}

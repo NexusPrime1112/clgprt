@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643641608",
+  "name": "Gaya College Of Engineering",
+  "state": "Bihar",
+  "city": "Gaya",
+  "address": "Shrikrishn Nagar Via Buniyad Ganj Khijar Sarai Gaya",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Cyber Security",
+    "Electronics And Communication (Vlsi Design)",
+    "Civil Engineering (Structural Engineering)",
+    "Mechanical Engineering (Manufacturing Technology)"
+  ]
+}

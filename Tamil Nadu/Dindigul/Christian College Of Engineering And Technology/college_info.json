@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641697309",
+  "name": "Christian College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Christian College Of Engineering And Technology, Near Check Post, Oddanchatram - 624 619, Dindigul District, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Manufacturing Engineering",
+    "Construction Engineerng And Management",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Power Electronics And Drives",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

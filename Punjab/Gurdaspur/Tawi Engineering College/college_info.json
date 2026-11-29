@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640496911",
+  "name": "Tawi Engineering College",
+  "state": "Punjab",
+  "city": "Gurdaspur",
+  "address": "Shahpur Kandi, Teh. Dhar Kalan.",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering"
+  ]
+}

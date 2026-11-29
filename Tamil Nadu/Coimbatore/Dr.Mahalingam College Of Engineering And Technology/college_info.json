@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642528838",
+  "name": "Dr.Mahalingam College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Mackkinaickenpatti (Post), Udumalai Road, Pollachi 642003",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Aided Design And Manufacture",
+    "Masters In Computer Applications",
+    "Communication Systems",
+    "Structural Engineering",
+    "Embedded Systems Technologies",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

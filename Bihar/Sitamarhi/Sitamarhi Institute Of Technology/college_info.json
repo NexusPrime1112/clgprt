@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638903370",
+  "name": "Sitamarhi Institute Of Technology",
+  "state": "Bihar",
+  "city": "Sitamarhi",
+  "address": "Sitamarhi Institute Of Technology, Dumra, Village: Gosainpur, Po: Rasulpur, Sitamarhi 843302",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Civil Engineering With Computer Application"
+  ]
+}

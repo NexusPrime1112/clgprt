@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643347706",
+  "name": "Maharana Pratap College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Gwalior",
+  "address": "Putlighar Road, Near Jiwaji University, Morar, Gwalior",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Instrumentation And Control Engineering"
+  ]
+}

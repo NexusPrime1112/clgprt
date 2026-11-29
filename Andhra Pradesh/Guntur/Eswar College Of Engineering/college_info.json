@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642711167",
+  "name": "Eswar College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Eswar College Of Engineering Kesanupally(V), Narasaraopet(M), Guntur(Dist)-522601, Andhra Pradesh, India",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics And Electrical Drives",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Automobile Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Digital Electronics And Communication Systems",
+    "Electrical And Electronics Engineering",
+    "Cad/Cam",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)"
+  ]
+}

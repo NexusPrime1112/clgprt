@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638932600",
+  "name": "Parul Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Vadodara",
+  "address": "P.O.Limda, Tal. Waghodia, Dist. Vadodara-391760 Gujarat State",
+  "institution_type": "Private-Self Financing",
+  "university": "Parul University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Production Engineering",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Automobile Engineering"
+  ]
+}

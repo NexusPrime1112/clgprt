@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638667366",
+  "name": "Bikaner Technical University",
+  "state": "Rajasthan",
+  "city": "Bikaner",
+  "address": "Bikaner Technical University, Ucet Campus, Riico Karni Industrial Area, Pugal Road, Bikaner, Rajasthan 334004",
+  "institution_type": "State Government University",
+  "university": "Bikaner Technical University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Geotechnical Engineering",
+    "Machine Design",
+    "Data Science",
+    "Material Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Smart Agritech",
+    "Computer Science And Engineering",
+    "Ceramic Engineering And Technology",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641979457",
+  "name": "Shri Ram Institute Of Sc & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Near Iti, Madhotal, Jabalpur, M.P. 482002",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Energy Technology",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Digital Communication",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Data Sciences"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638318675",
+  "name": "Saraswathy College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Nh45 Main Road, Olakkur",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

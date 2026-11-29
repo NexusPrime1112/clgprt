@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641418194",
+  "name": "Lyallpur Khalsa College Technical Campus",
+  "state": "Punjab",
+  "city": "Jalandhar",
+  "address": "Cantt Road Jalandhar",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638655226",
+  "name": "Dpg Degree College",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Behind Marble Market, Sector -34",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

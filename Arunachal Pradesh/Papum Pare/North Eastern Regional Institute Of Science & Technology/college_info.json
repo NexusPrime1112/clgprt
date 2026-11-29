@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641468197",
+  "name": "North Eastern Regional Institute Of Science & Technology",
+  "state": "Arunachal Pradesh",
+  "city": "Papum Pare",
+  "address": "Nerist; P.O.Nirjuli Arunachal Pradesh Pin:791109",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Environmental Science And Engineering",
+    "Agricultural Engineering",
+    "Electronics And Communications Engineering",
+    "Power Systems Engineering",
+    "Farm Machinery",
+    "Thermal And Fluid Engineering",
+    "Soil And Water Conservation Engineering",
+    "Geotechnical Engineering",
+    "Computer Integrated Manufacturing"
+  ]
+}

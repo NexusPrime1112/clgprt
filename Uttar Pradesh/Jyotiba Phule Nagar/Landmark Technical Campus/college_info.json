@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639397506",
+  "name": "Landmark Technical Campus",
+  "state": "Uttar Pradesh",
+  "city": "Jyotiba Phule Nagar",
+  "address": "Village Didauli Delhi Moradabad Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering"
+  ]
+}

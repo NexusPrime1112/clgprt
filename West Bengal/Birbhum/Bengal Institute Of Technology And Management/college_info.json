@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642416798",
+  "name": "Bengal Institute Of Technology And Management",
+  "state": "West Bengal",
+  "city": "Birbhum",
+  "address": "Sriniketan Bypass P.O.-Doranda Dist- Birbhum West Bengal Pin-731236",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

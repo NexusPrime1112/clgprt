@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641325535",
+  "name": "Guru Gobind Singh Indraprastha University",
+  "state": "Delhi",
+  "city": "South West Delhi",
+  "address": "Sector 16C, Dwarka",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Engineering Physics",
+    "Computer Science And Engineering",
+    "Environmental Engineering And Management",
+    "Information Technology",
+    "Master Of Science In Software Engineering",
+    "Chemical Engineering",
+    "Masters In Computer Applications",
+    "Biotechnology",
+    "Food Processing Technology",
+    "Industrial Biotechnology"
+  ]
+}

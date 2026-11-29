@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643420065",
+  "name": "P.E.S. College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "University Road, Near Panchakki, Nagsenvana,",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Power Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Computer Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication (Vlsi Design)",
+    "Advanced Manufacturing And Mechanical Systems Design"
+  ]
+}

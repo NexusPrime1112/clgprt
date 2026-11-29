@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641787060",
+  "name": "Delhi Institute Of Technology & Management",
+  "state": "Haryana",
+  "city": "Sonepat",
+  "address": "Nh-1 Village - Baraut, Gannaur, Sonipat (Hr)",
+  "institution_type": "Private-Self Financing",
+  "university": "Haryana State Board Of Technical Education, Panchkula",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Electrical Engineering"
+  ]
+}

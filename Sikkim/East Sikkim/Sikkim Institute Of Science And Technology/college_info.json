@@ -1,0 +1,14 @@
+{
+  "aicte_id": "1-44638800819",
+  "name": "Sikkim Institute Of Science And Technology",
+  "state": "Sikkim",
+  "city": "East Sikkim",
+  "address": "Chisopani, South Sikkim",
+  "institution_type": "Government",
+  "university": "Sikkim University, Gangtok",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639972771",
+  "name": "Faculty Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Sonepat",
+  "address": "Bhagat Phool Singh Mahila Vishwavidyalaya, Khanpur Kalan",
+  "institution_type": "Government",
+  "university": "Directorate Of Technical Education",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Fashion Technology",
+    "Information Technology",
+    "Network Security And Management"
+  ]
+}

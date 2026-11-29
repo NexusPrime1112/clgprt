@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642556137",
+  "name": "Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Faizabad",
+  "address": "Dr. Ram Manohar Lohia Avadh University, Faizabad Uttar Pradesh 224001",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Civil (Structural Engineering)",
+    "Geotechnical Engineering",
+    "Environmental Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Transportation Engineering",
+    "Water Resource Engineering",
+    "Remote Sensing",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

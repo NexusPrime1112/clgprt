@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638138956",
+  "name": "State Institute Of Engg. And Technology Nilokheri",
+  "state": "Haryana",
+  "city": "Karnal",
+  "address": "Nilokheri",
+  "institution_type": "Government",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Robotics And Artificial Intelligence",
+    "Advanced Manufacturing Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643678619",
+  "name": "Geetanjali Institute Of Technical Studies",
+  "state": "Rajasthan",
+  "city": "Udaipur",
+  "address": "Airport Road Dabok, Taluka Mavli",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Digital Communications",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Industrial Engineering And Management",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

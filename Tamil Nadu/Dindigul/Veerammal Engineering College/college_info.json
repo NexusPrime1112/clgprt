@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641038261",
+  "name": "Veerammal Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Pvp Nagar K.Singrakkottai Dindigul District-624 708 Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil (Structural Engineering)",
+    "Power Electronics And Drives",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Applied Electronics",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology"
+  ]
+}

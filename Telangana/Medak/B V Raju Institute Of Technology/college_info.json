@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643602926",
+  "name": "B V Raju Institute Of Technology",
+  "state": "Telangana",
+  "city": "Medak",
+  "address": "Vishnupur, Narsapur, Medak District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Engineering Design",
+    "Biomedical Engineering",
+    "Chemical Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Vlsi Design",
+    "Embedded Systems",
+    "Mechanical Engineering",
+    "Electrical Power Systems",
+    "Civil Engineering",
+    "Pharmaceutical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Business System",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science",
+    "Electric Vehicle Technology",
+    "Data Sciences"
+  ]
+}

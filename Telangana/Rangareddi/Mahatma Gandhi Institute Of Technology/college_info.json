@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641871390",
+  "name": "Mahatma Gandhi Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Kokapet (Village & Gram Panchayat), Rajendra Nagar (Mandal) Chaitanya Bharathi P.O., Gandipet, R.R. District Hyderabad-500075",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Metallurgical And Materials Engineering",
+    "Mechatronics",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Digital Electronics And Communication Engineering",
+    "Power Electronics And Electrical Drives",
+    "Computer Aided Structural Engineering",
+    "Computer Science And Business System",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence"
+  ]
+}

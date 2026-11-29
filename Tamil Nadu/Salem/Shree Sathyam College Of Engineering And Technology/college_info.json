@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640393021",
+  "name": "Shree Sathyam College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Manjakkalpatti Kuppanur. Post Sankari.Taluk Salem. District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Vlsi Design",
+    "Biomedical Engineering",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643297957",
+  "name": "As-Salam College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Thirumangalakudi - Aduthurai Thiruvidaimaruthur - 612 102 Thanjavur District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Manufacturing Engineering",
+    "Communication Systems",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Science And Technology"
+  ]
+}

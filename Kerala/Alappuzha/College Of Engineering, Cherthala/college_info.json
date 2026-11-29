@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642638827",
+  "name": "College Of Engineering, Cherthala",
+  "state": "Kerala",
+  "city": "Alappuzha",
+  "address": "College Of Engineering, Pallippuram, Cherthala, Alappuzha Dist",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

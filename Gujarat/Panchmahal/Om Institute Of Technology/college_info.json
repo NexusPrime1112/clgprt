@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640045394",
+  "name": "Om Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Panchmahal",
+  "address": "At- Vantavachhoda, Post- Shahera, Dist-Phanchmahal",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg"
+  ]
+}

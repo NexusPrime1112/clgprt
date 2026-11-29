@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643076657",
+  "name": "B.A.College Of Engineering & Technology",
+  "state": "Jharkhand",
+  "city": "Purbi Singhbhum",
+  "address": "Village : Ghutia, Taluk : Ghatshila, Barakhursi, Via - Mahulia District : East Singhbhum",
+  "institution_type": "Private-Self Financing",
+  "university": "Jharkhand University Of Technology, Ranchi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Safety And Fire Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

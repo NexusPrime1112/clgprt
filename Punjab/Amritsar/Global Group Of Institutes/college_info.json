@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643658528",
+  "name": "Global Group Of Institutes",
+  "state": "Punjab",
+  "city": "Amritsar",
+  "address": "11Th Km Stone, Sohian Khurd Amritsar-Batala Road Amritsar",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

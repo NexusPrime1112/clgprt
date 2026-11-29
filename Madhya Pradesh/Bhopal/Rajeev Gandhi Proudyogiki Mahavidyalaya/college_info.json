@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643143113",
+  "name": "Rajeev Gandhi Proudyogiki Mahavidyalaya",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Village Salaiya,Via Danish Kunj,Kolar Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Advanced Production Systems",
+    "Construction Technology And Management",
+    "Electrical Engineering",
+    "Digital Communication"
+  ]
+}

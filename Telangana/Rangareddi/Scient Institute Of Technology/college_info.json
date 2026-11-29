@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642459237",
+  "name": "Scient Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Ibrahimpatnam (V&M) Rangareddy District A.P. Pin: 501506",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643656305",
+  "name": "Sarvajanik College Of Engineering And Technology",
+  "state": "Gujarat",
+  "city": "Surat",
+  "address": "Dr. R.K. Desai Marg, Opp. Mission Hospital, Athwalines, Surat - 395001.",
+  "institution_type": "Private-Self Financing",
+  "university": "Sarvajanik University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Environmental Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Town And Country Planning",
+    "Mechanical Engineering",
+    "Civil(Structural Engineering)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

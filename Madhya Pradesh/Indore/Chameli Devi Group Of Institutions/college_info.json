@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639072894",
+  "name": "Chameli Devi Group Of Institutions",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Gram Umri Kheda ,Near Toll Naka , Khandwa Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

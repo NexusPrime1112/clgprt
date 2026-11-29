@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643100707",
+  "name": "Nalanda Institute Of Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Bhudhist Villa, Nebad Bhuasani Temple Square, Similipatna, Chandaka, Bhubanesawr, Orissa.",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Technology",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

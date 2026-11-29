@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643235560",
+  "name": "Future Institute Of Engineering And Management",
+  "state": "West Bengal",
+  "city": "South 24 Parganas",
+  "address": "Sonarpur Station Road, Dist.-South 24 Prgs, Kolkata",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643086815",
+  "name": "G K M College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "G K M Nagar Alappakkam - Mappedu Road New Perugalathur Chennai -600063.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Energy Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Marine Engineering",
+    "Mechanical Engineering",
+    "Embedded Systems Technologies",
+    "Communication Systems",
+    "Software Engineering",
+    "Construction Engineerng And Management",
+    "Biomedical Engineering",
+    "Bio Metrics & Cyber Security",
+    "Automobile Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

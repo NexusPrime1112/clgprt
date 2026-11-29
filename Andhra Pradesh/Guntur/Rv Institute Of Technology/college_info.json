@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643372966",
+  "name": "Rv Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Chebrolu Engineering College Near Power Station Chebrolu(P.O & Mandel) Guntur(Dt)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Power Systems",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

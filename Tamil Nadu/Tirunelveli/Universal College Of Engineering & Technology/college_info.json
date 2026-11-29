@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640299262",
+  "name": "Universal College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Anbagam Campus, Kadambankulam Villakku, Radhapuram Road, Vallioor",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construction Engineerng And Management",
+    "Thermal Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Business Systems",
+    "Artificial Intelligence And Data Science"
+  ]
+}

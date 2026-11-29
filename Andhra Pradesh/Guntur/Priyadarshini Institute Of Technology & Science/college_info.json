@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641861076",
+  "name": "Priyadarshini Institute Of Technology & Science",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Chintalapudi, Duggirala Mandal, Near Tenali, Guntur Dist - Andhra Pradesh - 522 306",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Embedded Systems",
+    "Electric Power System",
+    "Artificial Intelligence And Data Science"
+  ]
+}

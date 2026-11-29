@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641779345",
+  "name": "Nutan Maharashtra Institute Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "\"Vishnupuri, Talegaon Station, Tal : Maval, Dist : Pune - 410507",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Electronics And Computer Engineering"
+  ]
+}

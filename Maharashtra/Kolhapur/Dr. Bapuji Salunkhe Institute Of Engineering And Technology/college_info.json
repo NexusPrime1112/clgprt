@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640960130",
+  "name": "Dr. Bapuji Salunkhe Institute Of Engineering And Technology",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "2130, E Ward, Tarabai Park",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Computer Engineering"
+  ]
+}

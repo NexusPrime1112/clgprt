@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44641525184",
+  "name": "College Of Engineering, Pathanapuram",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Elikattoor P.O., Piravanthoor Kollam - 689 696",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

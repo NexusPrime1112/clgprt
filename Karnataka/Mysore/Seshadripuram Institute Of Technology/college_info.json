@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643819811",
+  "name": "Seshadripuram Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Plot No. 4,5,6A, 6B And 7B Kadakola Industrial Area, Kadakola Village, Jaipura Hobli, Mysuru Taluk, Mysuru - 571311",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Communication Engineering"
+  ]
+}

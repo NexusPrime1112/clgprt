@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44638943547",
+  "name": "Karpagam Academy Of Higher Education",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Pollachi Main Road, Eachanari Post, Coimbatore",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Biomedical Engineering",
+    "Biotechnology",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering",
+    "Power Systems Engineering",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Food Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Cad/ Cam Robotics",
+    "Vlsi Design",
+    "Computer Science And Business Systems"
+  ]
+}

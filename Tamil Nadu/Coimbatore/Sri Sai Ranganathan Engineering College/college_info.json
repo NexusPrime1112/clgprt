@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642286847",
+  "name": "Sri Sai Ranganathan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Viraliyur (Po),Thondamuthur (Via), Coimbatore-641 109, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

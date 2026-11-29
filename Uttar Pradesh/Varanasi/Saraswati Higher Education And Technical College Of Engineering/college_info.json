@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642669347",
+  "name": "Saraswati Higher Education And Technical College Of Engineering",
+  "state": "Uttar Pradesh",
+  "city": "Varanasi",
+  "address": "Nh-56 Airport Road Nr Gas Plant Babatpur Varanasi",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

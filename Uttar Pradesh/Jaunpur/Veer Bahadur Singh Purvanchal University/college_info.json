@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643204492",
+  "name": "Veer Bahadur Singh Purvanchal University",
+  "state": "Uttar Pradesh",
+  "city": "Jaunpur",
+  "address": "Vbs Purvanchal University Campus, Shahganj Road, Jaunpur",
+  "institution_type": "State Government University",
+  "university": "Veer Bahadur Singh Purvanchal University, Jaunpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Renewable Energy",
+    "Electronics Engineering",
+    "Electrical And Computer Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Sciences",
+    "Internet Of Things (Iot)"
+  ]
+}

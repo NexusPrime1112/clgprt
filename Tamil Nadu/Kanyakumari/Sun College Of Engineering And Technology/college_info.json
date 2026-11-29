@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44640694176",
+  "name": "Sun College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Udaya Nagar, Ammandivilai & Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Medical Electronics",
+    "Marine Engineering",
+    "Artificial Intelligence And Data Science",
+    "Food Technology",
+    "Petrochemical Technology",
+    "Pharmaceutical Technology",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Chemical Engineering",
+    "Automobile Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Chemical And Electro Chemical Engineering",
+    "Biotechnology And Biochemical Engineering"
+  ]
+}

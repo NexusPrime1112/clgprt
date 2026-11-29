@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642253225",
+  "name": "Abdulkalam Institute Of Technological Sciences",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Abdulkalam Institute Of Technological Sciences, Vepalagadda,Kothagudem, Khammam Dt Andrapradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Power Systems",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mining Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643258921",
+  "name": "Bm College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Village- Gokanya, Po- Kasturbagram Khandawa Road, Indore",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Vlsi",
+    "Electrical And Electronics Engineering",
+    "Thermal Engineering"
+  ]
+}

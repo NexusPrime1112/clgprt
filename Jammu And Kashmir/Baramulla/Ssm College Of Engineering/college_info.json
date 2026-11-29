@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641730970",
+  "name": "Ssm College Of Engineering",
+  "state": "Jammu And Kashmir",
+  "city": "Baramulla",
+  "address": "Divar,Parihaspora,Pattan,Baramulla Kashmir 193121",
+  "institution_type": "Private-Self Financing",
+  "university": "Kashmir University, Jammu And Kashmir",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Electrical Engineering",
+    "Computer Engineering",
+    "Artificial Intelligence (Ai)"
+  ]
+}

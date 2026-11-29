@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643158916",
+  "name": "Acharya College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Ysr District",
+  "address": "D-Agraharam Village Rekalakunta, Bramhamgari Matam Mandal, Near Badvel, On Badvel-Mydukur Highway Kadapa 516501",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi And Embedded Systems",
+    "Electrical Power Systems",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

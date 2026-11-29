@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638721654",
+  "name": "Ludhiana Group Of Colleges",
+  "state": "Punjab",
+  "city": "Ludhiana",
+  "address": "Chowk Chowkimann, Vill.Mann",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Master Of Computer Applications"
+  ]
+}

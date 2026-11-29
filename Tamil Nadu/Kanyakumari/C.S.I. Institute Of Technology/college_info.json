@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642706069",
+  "name": "C.S.I. Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Thovalai & Po, Kanyakumari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Manufacturing Engineering",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Computer Science & Engineering",
+    "Communication And Networking",
+    "Applied Electronics",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

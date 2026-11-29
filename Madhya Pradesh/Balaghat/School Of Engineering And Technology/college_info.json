@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640140753",
+  "name": "School Of Engineering And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Balaghat",
+  "address": "Village Dongariya(Waraseoni Road), Post Chillod,Th Lalburra,Dist Balaghat(Mp)",
+  "institution_type": "Private-Self Financing",
+  "university": "Sardar Patel University Balaghat",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology"
+  ]
+}

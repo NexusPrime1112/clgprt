@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640397182",
+  "name": "Salem College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Salem-Attur Main Road , Nh-68 Mettupatty-Perumapalayam",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Biotechnology"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642905985",
+  "name": "Pydah College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Patavala, Tallarevu Mandal, East Godavbari District.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Artificial Intelligence",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

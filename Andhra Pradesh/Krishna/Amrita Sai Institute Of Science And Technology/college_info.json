@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44642939020",
+  "name": "Amrita Sai Institute Of Science And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Amrita Sai Nagar, Paritala Post, Kanchikacherla Mandal, Krishna Dist, A.P. - 521180, India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Digital Electronics And Communication Systems",
+    "Electronics And Communications Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Electronics",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science Engineering (Big Data Analytics)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

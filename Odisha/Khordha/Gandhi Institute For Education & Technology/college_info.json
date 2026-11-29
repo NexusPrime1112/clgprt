@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643496353",
+  "name": "Gandhi Institute For Education & Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "At : Baniatangi Po : Bajpur Dist : Khurda Orissa Pin : 752060",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Computer Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical System Design",
+    "Structural Engineering",
+    "Power Electronics And Drives",
+    "Masters In Computer Applications"
+  ]
+}

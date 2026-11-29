@@ -1,0 +1,14 @@
+{
+  "aicte_id": "1-44638292338",
+  "name": "Department Of Computer Science",
+  "state": "Punjab",
+  "city": "Patiala",
+  "address": "Punjabi University Patiala",
+  "institution_type": "Government",
+  "university": "Punjabi University, Patiala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Artificial Intelligence And Data Science"
+  ]
+}

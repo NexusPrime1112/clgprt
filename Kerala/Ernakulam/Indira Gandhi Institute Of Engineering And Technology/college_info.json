@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642806048",
+  "name": "Indira Gandhi Institute Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Nellikuzhi P.O, Kothamangalam, Ernakulam Dist. Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Structural Engineering And Construction Management",
+    "Communication Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

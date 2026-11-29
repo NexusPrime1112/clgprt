@@ -1,0 +1,14 @@
+{
+  "aicte_id": "1-44641083258",
+  "name": "Electronic Science Department",
+  "state": "Haryana",
+  "city": "Kurukshetra",
+  "address": "Electronic Science Department, Kurukshetra University, Kurukshetra",
+  "institution_type": "Government",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi And Microelectronics",
+    "Nano Science And Technology"
+  ]
+}

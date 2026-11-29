@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638814923",
+  "name": "M.Dasan Institute Of Technology",
+  "state": "Kerala",
+  "city": "Kozhikode",
+  "address": "Ulliyeri Ulliyeri P.O Kozhikode Dist. Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Machine Learning",
+    "Construction Engineering And Management"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642255497",
+  "name": "Karpagam Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Karpagam Institute Of Technology S.F.No:247,248. L&T Bypass Road Seerapalayam Village Bodipalayam Post Coimbatore - 641 105 Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

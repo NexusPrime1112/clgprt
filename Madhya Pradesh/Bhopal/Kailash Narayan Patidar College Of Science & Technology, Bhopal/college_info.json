@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642574637",
+  "name": "Kailash Narayan Patidar College Of Science & Technology, Bhopal",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Nh-12,Hoshangabad Road,Misrod,Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Digital Communication",
+    "Electrical Engineering",
+    "Thermal Engineering",
+    "Cyber Security"
+  ]
+}

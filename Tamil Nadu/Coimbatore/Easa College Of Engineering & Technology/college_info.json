@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641555490",
+  "name": "Easa College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Nh-47, Palakkad Main Road, Navakkarai(Po), Coimbatore-641105",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Manufacturing Engineering",
+    "Construction Engineerng And Management",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Biomedical Engineering"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639388510",
+  "name": "Annai Mira College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Arappakkam Village, Arcot Road, Walaja Taluk, Vellore Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

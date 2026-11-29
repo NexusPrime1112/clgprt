@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643205511",
+  "name": "Srinath University",
+  "state": "Jharkhand",
+  "city": "Seraikela-Kharsawan",
+  "address": "Dindli",
+  "institution_type": "State Private University",
+  "university": "Srinath University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Data Sciences"
+  ]
+}

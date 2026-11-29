@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641357631",
+  "name": "Arjun College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "310/1B, Chettiyakkapalayam, Kinathukadavu, Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Information Technology",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

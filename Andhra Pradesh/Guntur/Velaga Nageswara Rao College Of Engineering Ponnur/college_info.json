@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642285573",
+  "name": "Velaga Nageswara Rao College Of Engineering Ponnur",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Opp. Teachers Colony G.B.C Road Ponnur Guntur(Dist) Andhra Pradesh 522124",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Structural Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Power Electronics And Drives",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

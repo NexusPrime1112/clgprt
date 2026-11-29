@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641594856",
+  "name": "Pt. L R College Of Technology- Technical Campus",
+  "state": "Haryana",
+  "city": "Faridabad",
+  "address": "Vill. Kabul Pur Bangar, Sohna-Samay Pur Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Department Of Technical Education, Panchkula",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Information Technology",
+    "Civil (Structural Engineering)"
+  ]
+}

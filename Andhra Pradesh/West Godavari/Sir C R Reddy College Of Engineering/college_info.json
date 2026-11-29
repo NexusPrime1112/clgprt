@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641715593",
+  "name": "Sir C R Reddy College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Vatluru Eluru West Godavari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Technology",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Power Systems And Automation",
+    "Mechanical Engineering",
+    "Machine Design",
+    "Information Technology",
+    "Vlsi",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

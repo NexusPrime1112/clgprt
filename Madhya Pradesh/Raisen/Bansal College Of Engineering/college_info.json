@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641688385",
+  "name": "Bansal College Of Engineering",
+  "state": "Madhya Pradesh",
+  "city": "Raisen",
+  "address": "N.H. No. 12, Hoshangabad Road Near Nahar Spinning Mills, Bishenkheda, Obedullaganj",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

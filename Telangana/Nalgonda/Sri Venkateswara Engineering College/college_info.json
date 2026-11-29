@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643040346",
+  "name": "Sri Venkateswara Engineering College",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "Nh-9, Amarvadi Nagar,",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kukatpally",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Power Electronics",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

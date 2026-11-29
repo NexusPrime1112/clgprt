@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643368209",
+  "name": "Lord Jegannath College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Psn Nagar Ramanathichanputhur Marungoor Kanyakumaridistrict",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Electrical And Electronics Engineering",
+    "Aeronautical Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Manufacturing Engineering",
+    "Master Of Computer Applications",
+    "Civil Engineering",
+    "Applied Electronics",
+    "Robotics And Automation",
+    "Communication Systems",
+    "Agricultural Engineering"
+  ]
+}

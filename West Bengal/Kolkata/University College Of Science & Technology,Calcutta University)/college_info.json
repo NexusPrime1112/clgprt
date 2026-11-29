@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44641938803",
+  "name": "University College Of Science & Technology,Calcutta University)",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "92,Apc Road",
+  "institution_type": "Government",
+  "university": "University Of Calcutta, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Instrumentation",
+    "Computer Engineering And Application",
+    "Instrumentation And Control Engineering",
+    "Electrical Engineering",
+    "Chemical Engineering",
+    "Polymer Science And Technology",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Ceramics Engineering",
+    "Oil Technology",
+    "Instrumentation Engineering",
+    "Radio Physics And Electronics",
+    "Petrochem And Petroleum Refinery Engineering",
+    "Pharmaceuticals And Fine Chemical Technology",
+    "Vlsi Design",
+    "Optics And Optoelectronics",
+    "Electronics And Communication Engineering"
+  ]
+}

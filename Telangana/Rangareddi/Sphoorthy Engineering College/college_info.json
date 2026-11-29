@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643700516",
+  "name": "Sphoorthy Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Nadargul (V) Near Vanasthalipuram, Saroornagar (M), R.R(Dist) - 501 510",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering",
+    "Civil Engineering"
+  ]
+}

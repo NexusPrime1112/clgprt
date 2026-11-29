@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643085918",
+  "name": "Hindustan College Of Science & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Mathura",
+  "address": "Nh#2, Agra Delhi Highway, Farah, Mathura",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

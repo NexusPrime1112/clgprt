@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642355580",
+  "name": "Chhotubhai Gopalbhai Patel Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Surat",
+  "address": "Maliba Campus, Gopal Vidynagar, Bardoli-Mahuva Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Uka Tarsadia University, Bardoli",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics Engineering",
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Automobile Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Thermal Systems And Design",
+    "Information Technology",
+    "Automobile Technology",
+    "Artificial Intelligence And Data Science",
+    "Mechatronics Engineering",
+    "Cyber Security"
+  ]
+}

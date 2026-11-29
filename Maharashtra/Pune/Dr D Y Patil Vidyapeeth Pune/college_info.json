@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638195707",
+  "name": "Dr D Y Patil Vidyapeeth Pune",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Sant Tukaram Nagar, Pimpri",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Biotechnology (Integrated)",
+    "Medical Biotechnolgy",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Sceince And Engineering",
+    "Computer Science And Engineering"
+  ]
+}

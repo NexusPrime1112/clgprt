@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642823309",
+  "name": "Prof. Ram Meghe Institute Of Technology And Research",
+  "state": "Maharashtra",
+  "city": "Amravati",
+  "address": "Anjangaon Bari Road, Badnera",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Environmental Engineering",
+    "Structural Engineering",
+    "Cad Cam",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Iot)"
+  ]
+}

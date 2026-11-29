@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641391931",
+  "name": "Surya Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Perundurai Road, Manal Medu, Mettukadai, Kathirampatti Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

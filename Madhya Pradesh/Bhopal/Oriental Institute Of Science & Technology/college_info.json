@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642388414",
+  "name": "Oriental Institute Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Thakral Nagar, Raisen Road, Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Vlsi",
+    "Electrical And Electronics Engineering",
+    "Power Systems",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Machine Design",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Construction Technology And Management",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

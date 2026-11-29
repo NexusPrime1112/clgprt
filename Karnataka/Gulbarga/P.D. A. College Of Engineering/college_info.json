@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44640537445",
+  "name": "P.D. A. College Of Engineering",
+  "state": "Karnataka",
+  "city": "Gulbarga",
+  "address": "Aiwan-E-Shahi Area Station Road Gulbarga-585102",
+  "institution_type": "Govt aided",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Material Science And Technology",
+    "Computer Networking",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Industrial And Production Engineering",
+    "Computer Science And Engineering",
+    "Environmental Engineering",
+    "Power Electronics",
+    "Thermal Power Engineering",
+    "Information Science And Engineering",
+    "Structural Engineering",
+    "Production Engineering",
+    "Communication Systems",
+    "Electronics And Instrumentation Engineering",
+    "Ceramics And Cement Technology",
+    "Biomedical Electronics",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design"
+  ]
+}

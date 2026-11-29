@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638610091",
+  "name": "Amrita Vishwa Vidyapeetham Chennai Campus",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "337/1A, Vengal Village Thiruvallur Taluk",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer And Communication Engineering",
+    "Robotics And Artificial Intelligence",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

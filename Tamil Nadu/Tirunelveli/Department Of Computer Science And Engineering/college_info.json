@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44642608949",
+  "name": "Department Of Computer Science And Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Manonmaniam Sundaranar Uviversity",
+  "institution_type": "Government",
+  "university": "Manonmaniam Sundaranar University, Tirunelveli",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Computer Science & Engineering",
+    "Applied Electronics"
+  ]
+}

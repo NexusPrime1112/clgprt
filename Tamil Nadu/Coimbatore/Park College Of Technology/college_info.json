@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642567704",
+  "name": "Park College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Prema Ravi Nagar, Karumathampatty, Coimbatore - 641659",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Aerospace Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Environmental Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

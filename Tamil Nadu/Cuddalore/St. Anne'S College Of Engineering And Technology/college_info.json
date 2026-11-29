@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641684508",
+  "name": "St. Anne'S College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Cuddalore",
+  "address": "Anguchettypalayam Siruvathur Post Panruti Taluk Cuddalore District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

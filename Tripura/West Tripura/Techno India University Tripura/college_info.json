@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643788221",
+  "name": "Techno India University Tripura",
+  "state": "Tripura",
+  "city": "West Tripura",
+  "address": "Vill- Maheshkhola, Po- Anandanagar, Ps- Amtali",
+  "institution_type": "Private-Self Financing",
+  "university": "Techno India University Tripura",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Biotechnology"
+  ]
+}

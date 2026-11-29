@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640286680",
+  "name": "P.S.V.College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Krishnagiri",
+  "address": "Mittapalli, Balinayanapalli (Post), Elathagiri (S.O), Krishnagiri (District) Pin Code: 635 108.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Embedded Systems",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

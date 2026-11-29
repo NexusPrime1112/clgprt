@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643207738",
+  "name": "Eaglewood Polytechnic Institute",
+  "state": "Maharashtra",
+  "city": "Beed",
+  "address": "A/P Phulepimpalgaon, Tal. Majalgaon",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Engineering",
+    "Electrical Engineering"
+  ]
+}

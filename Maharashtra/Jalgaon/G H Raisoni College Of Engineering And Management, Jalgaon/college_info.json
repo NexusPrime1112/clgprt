@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641724135",
+  "name": "G H Raisoni College Of Engineering And Management, Jalgaon",
+  "state": "Maharashtra",
+  "city": "Jalgaon",
+  "address": "Gat No.57/1,Shirsoli Road, Mohadi, Jalgaon",
+  "institution_type": "Private-Self Financing",
+  "university": "Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Civil (Structural Engineering)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642691500",
+  "name": "Chettinad College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Karur",
+  "address": "Nh 67, Karur To Trichy Highway,Puliyur Cf, Karur - 639 114, Tamilnadu, India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

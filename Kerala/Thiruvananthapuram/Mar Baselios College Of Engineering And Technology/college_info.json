@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642390663",
+  "name": "Mar Baselios College Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Bethany Hills Nalanchira Thiruvananthapuram Pin Code-695015",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Power Control And Drives",
+    "Machine Design",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electrical And Computer Engineering",
+    "Transportation Engineering",
+    "Iot And Sensor Systems",
+    "Environmental Science And Engineering"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44913267905",
+  "name": "Amrita Vishwa Vidyapeetham Haridwar Campus",
+  "state": "Uttarakhand",
+  "city": "Haridwar",
+  "address": "Village Missarpur, Pargana Jwalapur, Haridwar - 249408. Uttarakhand, India.",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electronics And Computer Engineering"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641689110",
+  "name": "Bansal Institute Of Engineering And Tecnology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Nh-24, Behind Sewa Hospital, Sitapur Road, Lucknow",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Biotechnology",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

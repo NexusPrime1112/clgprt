@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642167934",
+  "name": "Rns Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Channasandra Uttarahalli -Kengeri Main Road Subramanyapura Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "\" Computer Science And Engineering (Data Science)\"",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

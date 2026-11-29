@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44637296746",
+  "name": "Dayananda Sagar University",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Innovation Campus, Kudlu Gate, Hosur Road, Bengaluru",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Technology",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Aero Space Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computr Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering(Data Science)",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Design Engineering",
+    "Computer Science & Engineering",
+    "Robotics And Artificial Intelligence",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Medical Engineering"
+  ]
+}

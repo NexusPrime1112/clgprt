@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640486535",
+  "name": "Musaliar College Of Engineering",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Kadakom. P.O Chirayinkeezhu Thiruvananthapuram Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Food Technology",
+    "Biomedical Engineering"
+  ]
+}

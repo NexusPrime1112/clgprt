@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641977871",
+  "name": "A.R.J College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvarur",
+  "address": "Thirumakkottai Main Road Edayarnatham Village",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

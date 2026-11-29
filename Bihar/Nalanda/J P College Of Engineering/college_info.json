@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44753536273",
+  "name": "J P College Of Engineering",
+  "state": "Bihar",
+  "city": "Nalanda",
+  "address": "At-Biyabani, Po-Maghra, Ps-Deepnagar, Near Golapur Airport",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Machine Learning",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Information Technology"
+  ]
+}

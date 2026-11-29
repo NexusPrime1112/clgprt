@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638283854",
+  "name": "Christ The King Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Cecilia Gardens,Chikkarampalayam Village",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

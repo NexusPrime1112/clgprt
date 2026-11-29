@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643560283",
+  "name": "St. Joseph'S College Of Engineering & Technology, Palai",
+  "state": "Kerala",
+  "city": "Kottayam",
+  "address": "Choondacherry P.O.,Plassanal Via,Kottayam Dist.Kerala State",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Advanced Manufacturing And Production Management",
+    "Vlsi And Embedded Systems",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

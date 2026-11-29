@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642080038",
+  "name": "Adhiparasakthi Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Melmaruvathur, Cheyyur Taluk, Kancheepuram District, Tamilnadu, India",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Thermal Engineering",
+    "Vlsi Design",
+    "Power Electronics And Drives",
+    "Construction Engineering And Management",
+    "Chemical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Agricultural Engineering",
+    "Computer Science And Design"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641751471",
+  "name": "Mahaguru Institute Of Technology",
+  "state": "Kerala",
+  "city": "Alappuzha",
+  "address": "Kattachira Pallickal Po Mavelikara",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Structural Engineering And Construction Management",
+    "Signal Processing",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

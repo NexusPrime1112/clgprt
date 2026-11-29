@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641734616",
+  "name": "Coimbatore Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Vellimalaipattinam, Narasipuram Post, Thondamuthur Via, Coimbatore - 641 109",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechatronics",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

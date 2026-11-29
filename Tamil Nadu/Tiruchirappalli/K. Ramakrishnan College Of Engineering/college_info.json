@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642619039",
+  "name": "K. Ramakrishnan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Kariyamanickam Road, Samayapuram,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Communication Systems",
+    "Engineering Design",
+    "Power Systems Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )"
+  ]
+}

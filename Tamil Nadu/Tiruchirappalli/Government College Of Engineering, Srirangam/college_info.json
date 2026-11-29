@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640703868",
+  "name": "Government College Of Engineering, Srirangam",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Sethurappatti Vllage, Srirangam Taluk Tiruchirappalli",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechatronics Engineering"
+  ]
+}

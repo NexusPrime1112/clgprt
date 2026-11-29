@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642438596",
+  "name": "Baderia Global Institute Of Engineering & Management",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Patan By-Pass Square, Gram-Raighawa, Jabalpur, Dist- Jabalpur(M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded Systems",
+    "Computer Science And Engineering",
+    "Computer Science",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Data Science)",
+    "Structural Engineering",
+    "Data Sciences"
+  ]
+}

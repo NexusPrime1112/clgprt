@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641725581",
+  "name": "Shrinathji Institute For Technical Education",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "Ghat Road,Delhi-Roorkee Bypass Nh-58 Meerut Up 250103",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering"
+  ]
+}

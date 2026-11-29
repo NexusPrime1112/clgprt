@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643578215",
+  "name": "Mahavir Institute Of Engineering And Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Mahavir Nagar, Bhubaneswar, Paniora, Po-Palashpur, Dist-Khurda Pin-752054, Orissa",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Applied Electronics And Instrumentation Engineering",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Systems Engineering",
+    "Computer Engineering",
+    "Masters In Computer Applications"
+  ]
+}

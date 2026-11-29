@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643474407",
+  "name": "Arul Tharum Vpmm College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "V.P.M Nagar, Krishnankovil",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Power Electronics And Drives",
+    "Vlsi Design",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

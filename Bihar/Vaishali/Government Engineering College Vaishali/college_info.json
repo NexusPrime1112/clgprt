@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44638690506",
+  "name": "Government Engineering College Vaishali",
+  "state": "Bihar",
+  "city": "Vaishali",
+  "address": "Government Engineering College Vaishali, Shyampur Mansurpur, Post- Chaksikandar, Dist- Vaishali, Pin-844115",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Electronics And Communication (Advanced Communication Technology)",
+    "Electrical Power System",
+    "Civil (Structural Engineering)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Mechanical Engineering (Energy System And Management)",
+    "Food Technology And Management"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44642762198",
+  "name": "Pravara Rural Engineering College",
+  "state": "Maharashtra",
+  "city": "Ahmednagar",
+  "address": "A/P-Loni, Tal:Rahata, Dist:Ahmednagar",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Civil Engineering",
+    "Electronics And Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Design Engineering",
+    "Environmental Engineering",
+    "Vlsi And Embedded Systems",
+    "Chemical Engineering",
+    "Data Sciences",
+    "Automation And Robotics",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638136880",
+  "name": "Ashoka Institute Of Technology And Management",
+  "state": "Uttar Pradesh",
+  "city": "Varanasi",
+  "address": "Aktha,Sarnath,Varanasi.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

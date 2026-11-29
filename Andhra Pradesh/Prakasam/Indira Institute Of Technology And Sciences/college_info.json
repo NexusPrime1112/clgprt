@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643530419",
+  "name": "Indira Institute Of Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "Darimadugu Vi, Markapur, Prakasam Dt.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

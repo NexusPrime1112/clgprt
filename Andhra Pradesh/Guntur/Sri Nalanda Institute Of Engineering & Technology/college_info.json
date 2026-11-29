@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44641920114",
+  "name": "Sri Nalanda Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Siddharth Nagar, Kantepudi (V), Sattenapalli (M), Guntur District - 522 438, Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Highway Engineering",
+    "Transportation Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Power Electronics",
+    "Power Systems",
+    "Digital Electronics And Communication Systems",
+    "Embedded Systems",
+    "Masters In Computer Applications",
+    "Cad/Cam",
+    "Vlsi",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Data Science",
+    "Cyber Security",
+    "Internet Of Things(Iot)"
+  ]
+}

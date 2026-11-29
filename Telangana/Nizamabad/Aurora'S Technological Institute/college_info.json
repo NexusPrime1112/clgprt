@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44640944640",
+  "name": "Aurora'S Technological Institute",
+  "state": "Telangana",
+  "city": "Nizamabad",
+  "address": "1-8-557, Chikkadpally, Hyderabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kukatpally",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

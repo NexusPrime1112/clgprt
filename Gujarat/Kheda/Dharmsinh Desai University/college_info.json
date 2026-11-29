@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638383804",
+  "name": "Dharmsinh Desai University",
+  "state": "Gujarat",
+  "city": "Kheda",
+  "address": "College Road",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Instrumentation And Control Engineering",
+    "Mechanical Engineering",
+    "Master Of Computer Applications",
+    "Civil(Structural Engineering)",
+    "Geotechnical Engineering"
+  ]
+}

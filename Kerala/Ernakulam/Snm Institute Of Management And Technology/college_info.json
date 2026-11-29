@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643185912",
+  "name": "Snm Institute Of Management And Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Maliankara, Moothakunnam P.O Ernakulam Dt, Kerala-683 516",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Instrumentation And Control Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

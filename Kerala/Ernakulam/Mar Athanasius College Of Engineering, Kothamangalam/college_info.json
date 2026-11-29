@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643561177",
+  "name": "Mar Athanasius College Of Engineering, Kothamangalam",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Kothamangalam College P.O",
+  "institution_type": "Govt aided",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Computer Aided Structural Engineering",
+    "Power Electronics",
+    "Vlsi And Embedded Systems",
+    "Structural Engineering And Construction Management",
+    "Thermal Power Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

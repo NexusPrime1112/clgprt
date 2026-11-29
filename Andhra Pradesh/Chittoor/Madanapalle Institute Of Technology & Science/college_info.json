@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642479593",
+  "name": "Madanapalle Institute Of Technology & Science",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "10Th Km., Angallu (V), Nh - 205, Kurabalakota (M), Madanapalle - Anantapur Road,",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering",
+    "Vlsi Design And Embedded Systems"
+  ]
+}

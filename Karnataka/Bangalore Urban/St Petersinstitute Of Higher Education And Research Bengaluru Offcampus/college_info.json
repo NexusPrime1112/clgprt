@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44794431664",
+  "name": "St Petersinstitute Of Higher Education And Research Bengaluru Offcampus",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Near Heelalige Railway Staion, Hosur Main Road Chandapura",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "St. Peters Institute Of Higher Education And Research, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Communication Engineering",
+    "Information Technology",
+    "Cyber Security",
+    "Biomedical Engineering"
+  ]
+}

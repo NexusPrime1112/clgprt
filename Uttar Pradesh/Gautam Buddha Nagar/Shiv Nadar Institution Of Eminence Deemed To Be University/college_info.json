@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641935552",
+  "name": "Shiv Nadar Institution Of Eminence Deemed To Be University",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "Nh 91 Tehsil Dadri",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Computer Engineering",
+    "Mechanical Engineering"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44642455783",
+  "name": "Muthayammal Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Kakkaveri, Rasipuram (Tk), Namakkal (Dt). Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Vlsi Design",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Cad/Cam",
+    "Power Systems",
+    "Civil Engineering",
+    "Biotechnology",
+    "Biomedical Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Data Science",
+    "Mechatronics Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

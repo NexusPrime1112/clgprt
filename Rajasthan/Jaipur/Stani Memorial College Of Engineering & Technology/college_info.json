@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642596419",
+  "name": "Stani Memorial College Of Engineering & Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Smcet, Phagi, Jaipur ,Rajasthan",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering"
+  ]
+}

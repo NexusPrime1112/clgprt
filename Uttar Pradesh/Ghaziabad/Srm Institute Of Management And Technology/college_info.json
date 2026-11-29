@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44638692412",
+  "name": "Srm Institute Of Management And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Village Sikri Kalan, Delhi Meerut Road, Modinagar, Ghaziabad",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communication Engineering",
+    "Automobile Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering With Specialization In Cloud Computing",
+    "Computer Science And Engineering (Cyber Security)",
+    "Ece (Data Science)",
+    "Mechanical Engineering (Ai And Ml)"
+  ]
+}

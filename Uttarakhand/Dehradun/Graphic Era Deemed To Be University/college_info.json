@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44638942553",
+  "name": "Graphic Era Deemed To Be University",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "566/6 Bell Road, Clement Town Dehradun",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Master Of Computer Applications",
+    "Electronics & Communication Engg",
+    "Biotechnology",
+    "Electrical And Computer Engineering",
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Mba(Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Cyber Security)",
+    "Aerospace Engineering",
+    "Biomedical Engineering",
+    "Electric Vehicle Technology",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Bachelor Of Computer Application"
+  ]
+}

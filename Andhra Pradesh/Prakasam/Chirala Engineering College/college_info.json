@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44640007288",
+  "name": "Chirala Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "Ramapuram Beach Road Akkayyapalem Village Vetapalem Mandal Prakasam District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Electronics",
+    "Vlsi And Embedded Systems",
+    "Computer Science & Engineering",
+    "Mechanical Cad/Cam",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643648915",
+  "name": "Shekhawati Institute Of Engg. And Technology",
+  "state": "Rajasthan",
+  "city": "Sikar",
+  "address": "Behind Circuit House, Fatehpur Road Sikar Rajasthan",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Agriculture Engineering",
+    "Computer Science & Engineering",
+    "Power Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

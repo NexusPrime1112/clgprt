@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641411935",
+  "name": "Assam Engineering College",
+  "state": "Assam",
+  "city": "Kamrup Metropolitan",
+  "address": "P.O.:- Jalukbari Dist:- Kamrup(Metro) Assam",
+  "institution_type": "Government",
+  "university": "Assam Science And Technology University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Industrial And Production Engineering",
+    "Instrumentation Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Master Of Computer Applications"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643753572",
+  "name": "Einstein Academy Of Technology And Management",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "At-Baniatangi, Bhubaneswar, P.O-Bajapur, Dist:Khurda, Orissa, Pin - 752060",
+  "institution_type": "Private-Self Financing",
+  "university": "State Council For Technical Education & Vocational Training",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical System Design",
+    "Structural Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

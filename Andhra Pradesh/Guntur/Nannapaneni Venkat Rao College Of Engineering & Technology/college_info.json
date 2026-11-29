@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642327362",
+  "name": "Nannapaneni Venkat Rao College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Tenali, Guntur Dt.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Digital Electronics And Communication Systems",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

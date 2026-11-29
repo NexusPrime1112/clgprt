@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643408402",
+  "name": "Yadavrao Tasgaonkar Institute Of Engneering And Technology",
+  "state": "Maharashtra",
+  "city": "Raigad",
+  "address": "Village,Chandhi,Near Bhivpuri Road Station,Karjat,Raigad,Pin 410201",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering Design",
+    "Electrical Power Systems",
+    "Data Sciences",
+    "Artificial Intelligence And Machine Learning",
+    "Information Technology"
+  ]
+}

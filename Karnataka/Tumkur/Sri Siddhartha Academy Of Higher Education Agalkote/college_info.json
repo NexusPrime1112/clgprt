@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44639540771",
+  "name": "Sri Siddhartha Academy Of Higher Education Agalkote",
+  "state": "Karnataka",
+  "city": "Tumkur",
+  "address": "Maralur Tumkur",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Applications In Industrial Drives",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Digital Electronics",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Science And Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Biomedical Engineering",
+    "Masters In Computer Applications",
+    "Vlsi And Embedded Systems",
+    "Thermal Power Engineering",
+    "Product Design And Manufacturing",
+    "Computer Aided Design Of Structures",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643385739",
+  "name": "K M M Institute Of Technology & Science",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "Ramireddipalle Narasingapuram Bpo Tirupati Rural - 517102",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Digital Systems And Computer Electronics",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

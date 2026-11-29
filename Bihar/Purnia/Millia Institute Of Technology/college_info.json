@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639394828",
+  "name": "Millia Institute Of Technology",
+  "state": "Bihar",
+  "city": "Purnia",
+  "address": "Rambagh, Purnea",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications"
+  ]
+}

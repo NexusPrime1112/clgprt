@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642992810",
+  "name": "Mandava Institute Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Vidyanagar, Jaggayyapeta, Krishna Dt - 521175, Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Embedded System And Vlsi Design",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

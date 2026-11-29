@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641852932",
+  "name": "Eklavya University",
+  "state": "Madhya Pradesh",
+  "city": "Damoh",
+  "address": "Ojaswini Nagar, Vill. Hathna, Sagar Road, Damoh",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Digital Communication",
+    "Artificial Intelligence",
+    "Structural Engineering",
+    "Construction Engineering And Management",
+    "Transportation Engineering",
+    "Data Sciences"
+  ]
+}

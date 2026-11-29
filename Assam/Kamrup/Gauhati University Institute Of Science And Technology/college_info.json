@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641364412",
+  "name": "Gauhati University Institute Of Science And Technology",
+  "state": "Assam",
+  "city": "Kamrup",
+  "address": "Institute Of Science And Technology, Gauhati University, Guwahati-781014, Assam",
+  "institution_type": "Govt aided",
+  "university": "Gauhati University, Guwahati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi Design And Signal Processing",
+    "Bioprocess Technology",
+    "Signal Processing And Communications",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Biotechnology",
+    "Robotics"
+  ]
+}

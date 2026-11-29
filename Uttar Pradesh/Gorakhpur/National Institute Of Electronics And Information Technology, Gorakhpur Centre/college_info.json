@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642588984",
+  "name": "National Institute Of Electronics And Information Technology, Gorakhpur Centre",
+  "state": "Uttar Pradesh",
+  "city": "Gorakhpur",
+  "address": "M.M.M. Engineering College Campus, Gorakhpur - 273010",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics Design And Technology",
+    "Vlsi And Embedded Systems Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering"
+  ]
+}

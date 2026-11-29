@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641505359",
+  "name": "Sri Shanmugha College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Pullipalayam, Morur(Po) Sankari Taluk, Salem District, Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering (Cyber Security)",
+    "Industrial Safety And Engineering"
+  ]
+}

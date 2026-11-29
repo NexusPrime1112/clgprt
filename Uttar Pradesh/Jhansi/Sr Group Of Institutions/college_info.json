@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638860943",
+  "name": "Sr Group Of Institutions",
+  "state": "Uttar Pradesh",
+  "city": "Jhansi",
+  "address": "16 Km. Gwalior Road, Ambabai, Jhansi",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Technology"
+  ]
+}

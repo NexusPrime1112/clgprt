@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643065276",
+  "name": "Iimt College Of Engineering",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "Plot No A-20, Kp-Iii, Greater Noida",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering (Artificial Intelligence)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

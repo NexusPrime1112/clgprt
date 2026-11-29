@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642165347",
+  "name": "The Technological Institute Of Textile & Sciences",
+  "state": "Haryana",
+  "city": "Bhiwani",
+  "address": "Po Birla Colony Bhiwani 127021 (Haryana)",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Textile Technology",
+    "Fashion And Apparel Engineering",
+    "Textile Chemistry",
+    "Artificial Intelligence And Data Science",
+    "Composite Science & Engineering"
+  ]
+}

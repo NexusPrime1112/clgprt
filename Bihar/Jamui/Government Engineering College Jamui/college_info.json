@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638216890",
+  "name": "Government Engineering College Jamui",
+  "state": "Bihar",
+  "city": "Jamui",
+  "address": "Government Engineering College Jamui, Village: Amrath, Ps: Jamui Sadar, Dist: Jamui, Bihar, 811313",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

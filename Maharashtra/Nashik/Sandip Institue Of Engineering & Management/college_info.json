@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638387669",
+  "name": "Sandip Institue Of Engineering & Management",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "Trimbak Road, Mahiravani",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

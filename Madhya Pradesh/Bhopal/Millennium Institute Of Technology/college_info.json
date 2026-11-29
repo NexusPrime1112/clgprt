@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642214706",
+  "name": "Millennium Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Nathu Barkhera Road, Near Neelbad, Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Thermal Engineering",
+    "Machine Design",
+    "Construction Technology And Management",
+    "Artificial Intelligence And Data Science",
+    "Aircraft Maintenance Engineering"
+  ]
+}

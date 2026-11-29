@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642838885",
+  "name": "Finolex Academy Of Management And Technology",
+  "state": "Maharashtra",
+  "city": "Ratnagiri",
+  "address": "P-60, P-60/1 Midc,Mirjole Ratnagiri,Maharashtra",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electronics And Telecommunication Engineering",
+    "Machine Design",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

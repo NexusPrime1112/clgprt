@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642370723",
+  "name": "Sir C.V.Raman Institute Of Technology & Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Anantapur",
+  "address": "Behind Bharath Petrol Bunk, Anantapur Road, Tadpatri.",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Electronics And Communication Systems",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Computer Science & Engineering",
+    "Power Electronics",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

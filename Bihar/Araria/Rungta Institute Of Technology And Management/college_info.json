@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44753817843",
+  "name": "Rungta Institute Of Technology And Management",
+  "state": "Bihar",
+  "city": "Araria",
+  "address": "Near Block Office Forbesganj, Araria, Bihar, Pin-854318",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

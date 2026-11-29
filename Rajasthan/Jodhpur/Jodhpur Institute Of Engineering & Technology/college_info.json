@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641552654",
+  "name": "Jodhpur Institute Of Engineering & Technology",
+  "state": "Rajasthan",
+  "city": "Jodhpur",
+  "address": "Jiet Universe, N.H. -65, Pali Road, Mogra, Luni",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Rajasthan",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Data Sciences",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

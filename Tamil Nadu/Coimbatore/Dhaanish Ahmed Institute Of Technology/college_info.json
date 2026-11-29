@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641554121",
+  "name": "Dhaanish Ahmed Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Pichanur Village",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Food Technology",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering",
+    "Information Technology"
+  ]
+}

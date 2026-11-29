@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642318080",
+  "name": "G.Pulla Reddy Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Kurnool",
+  "address": "Nandyal Road, Kurnool (Ap)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi And Embedded Systems",
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Automation And Robotics",
+    "Advanced Manufacturing Technology"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638531225",
+  "name": "Shree Siddheshwar Women'S College Of Engineering Solapur.",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "T.P.S. Ii F. Plot No. 74 Bhavani Peth Rupa Bhavani Mandir Road Solapur.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Telecommunication Engg.",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Electronics And Computer Engineering"
+  ]
+}

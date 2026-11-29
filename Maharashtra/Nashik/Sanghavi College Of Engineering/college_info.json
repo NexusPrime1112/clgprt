@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641558258",
+  "name": "Sanghavi College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "Gut No.166, Varvandi, Taluka: Dindori Dist.: Nashik",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639477924",
+  "name": "Delhi Technical Campus",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "28/1, Knowledge Park Iii, Greater Noida, Uttar Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Technology",
+    "Computer Science And Applied Mathematics",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641883873",
+  "name": "Puran Murti Campus",
+  "state": "Haryana",
+  "city": "Sonepat",
+  "address": "Kami,Distt.-Sonepat,State-Haryana,131001",
+  "institution_type": "Private-Self Financing",
+  "university": "Deenbandhu Chhotu Ram University Of Science And Technology, Murthal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Aeronautical Engineering",
+    "Aircraft Maintenance Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Artificial Intelligence And Machine Learning",
+    "Aerospace Engineering",
+    "Aero Space Engineering"
+  ]
+}

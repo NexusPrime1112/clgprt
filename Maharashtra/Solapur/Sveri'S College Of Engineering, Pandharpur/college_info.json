@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642330861",
+  "name": "Sveri'S College Of Engineering, Pandharpur",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "P.B No 54 Gopalpur-Ranjani Road, Gopalpur Tal.Pandharpur Dist.Solapur 413304.",
+  "institution_type": "Private-Self Financing",
+  "university": "Solapur University, Solapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Design Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Electrical Engineering",
+    "Masters Of Computer Applications",
+    "Electronics And Computer Engineering"
+  ]
+}

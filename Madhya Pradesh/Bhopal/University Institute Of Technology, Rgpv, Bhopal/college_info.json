@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641235582",
+  "name": "University Institute Of Technology, Rgpv, Bhopal",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Narsinghgarh Bypass Road, Gandhi Nagar Bhopal",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Heat Power Engineering",
+    "Power Systems",
+    "Computer Science And Engineering",
+    "Digital Communications",
+    "Electronics & Communication Engg",
+    "Automobile Engineering",
+    "Petrochemical Technology"
+  ]
+}

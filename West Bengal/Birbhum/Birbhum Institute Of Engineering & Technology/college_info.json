@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642800970",
+  "name": "Birbhum Institute Of Engineering & Technology",
+  "state": "West Bengal",
+  "city": "Birbhum",
+  "address": "P.O.- Suri, Dist.- Birbhum: Pin Code -731101",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Manufacturing Technology",
+    "Heat Power Engineering"
+  ]
+}

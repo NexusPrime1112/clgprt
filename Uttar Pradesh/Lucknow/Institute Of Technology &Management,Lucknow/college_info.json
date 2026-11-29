@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642570954",
+  "name": "Institute Of Technology &Management,Lucknow",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "N.H.-24,Mampur Bana,Bakshi Ka Talab,Sitapur Road,Lucknow",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Agricultural Engineering",
+    "Biotechnology",
+    "Automobile Engineering"
+  ]
+}

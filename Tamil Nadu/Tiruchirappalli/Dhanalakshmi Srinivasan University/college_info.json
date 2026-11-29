@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44637340802",
+  "name": "Dhanalakshmi Srinivasan University",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Nh45, Trichy Chennai Trunk Road, Near Toll Plaza,",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Agriculture Engineering",
+    "Biotechnology",
+    "Artificial Intelligence And Machine Learning",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Mechanical Engineering",
+    "Computer Science Engineering (Big Data Analytics)",
+    "Internet Of Things"
+  ]
+}

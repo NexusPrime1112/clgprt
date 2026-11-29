@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643668880",
+  "name": "International School Of Technology And Sciences For Women",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "East Gona Gudem (Vil), Raja Nagaram(Man), East Godavari (Dist).",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi",
+    "Computer Science And Engineering",
+    "Agriculture Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence",
+    "Data Sciences",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

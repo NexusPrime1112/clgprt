@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638717699",
+  "name": "Budge Budge Institute Of Technology",
+  "state": "West Bengal",
+  "city": "South 24 Parganas",
+  "address": "Nischintapur Budge Budge",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Power Systems",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

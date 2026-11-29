@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642903954",
+  "name": "Shri Vishnu Engineering College For Women",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Vishnupur, Bhimavaram",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Vlsi Design",
+    "Power Electronics",
+    "Software Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

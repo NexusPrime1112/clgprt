@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643007487",
+  "name": "A P S College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "26 Km Kanakapura Road Bangalore 82",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

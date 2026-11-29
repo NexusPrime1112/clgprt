@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643666951",
+  "name": "Acharya Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Soldevanahalli, Hesaraghatta Main Road, Chikkabanavara Post,",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Biotechnology",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechatronics",
+    "Aeronautical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

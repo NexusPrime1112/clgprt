@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642382491",
+  "name": "Ponjesly College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Near Parvathipuram, Alamparai, Veturnimadam Post, Nagercoil 629 003. Kanyakumari Dist., Tamil Nadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Thermal Engineering",
+    "Power Electronics And Drives",
+    "Applied Electronics",
+    "Mechanical Engineering",
+    "Communication And Networking",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

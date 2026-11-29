@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643582147",
+  "name": "College Of Engineering Perumon",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "College Of Engineering Perumon Perinad P O Perumon Kollam 691601 Kerala",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Engineering"
+  ]
+}

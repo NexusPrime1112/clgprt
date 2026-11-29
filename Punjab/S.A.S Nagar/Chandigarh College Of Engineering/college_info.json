@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642517550",
+  "name": "Chandigarh College Of Engineering",
+  "state": "Punjab",
+  "city": "S.A.S Nagar",
+  "address": "Landran Sirhind Highway Jhanjeri Sas Nagar, Mohali, Punjab",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Electrical Engineering",
+    "Block Chain",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642392777",
+  "name": "Saveetha Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Saveetha Nagar, Thandalam Post, Sriperumpudur Taluk, Kanchipuram District, Tamilnadu-602105",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

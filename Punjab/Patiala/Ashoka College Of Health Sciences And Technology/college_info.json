@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44644933877",
+  "name": "Ashoka College Of Health Sciences And Technology",
+  "state": "Punjab",
+  "city": "Patiala",
+  "address": "Patiala Sangrur Road Chuharpur Kalan",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharaja Ranjit Singh Punjab Technical University, Bathinda",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

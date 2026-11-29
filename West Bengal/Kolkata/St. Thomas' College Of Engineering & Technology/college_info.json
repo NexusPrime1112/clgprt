@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642291239",
+  "name": "St. Thomas' College Of Engineering & Technology",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "4, Diamond Harbour Road, Kolkata,West Bengal, Pin - 700023",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Internet Of Things",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

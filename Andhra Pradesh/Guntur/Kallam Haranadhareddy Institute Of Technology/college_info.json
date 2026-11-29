@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44638511947",
+  "name": "Kallam Haranadhareddy Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Behind Kallam Spinning Mills Limited N.H.5,Chowdavaram",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering(Artificial Intelligence And Data Science)"
+  ]
+}

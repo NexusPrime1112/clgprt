@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640541877",
+  "name": "Psn Institute Of Technology & Science",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Melathediyoor, Palayamkottai Taluk, Tirunelveli",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Industrial Engineering And Management",
+    "Computer Science And Engineering",
+    "Mechatronics",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

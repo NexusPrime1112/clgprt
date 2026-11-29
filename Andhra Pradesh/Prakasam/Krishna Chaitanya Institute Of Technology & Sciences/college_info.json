@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643393162",
+  "name": "Krishna Chaitanya Institute Of Technology & Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "Devarajugattu Village, Peddaraveedu Mandal, Prakasam District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44643158111",
+  "name": "Ips Academy, Institute Of Engineering & Science, Indore (Mp)",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Institute Of Engineering & Sicence, Ips Academy, Rajendra Nagar A.B. Road Indore 452012",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Digital Communication Engineering",
+    "Industrial Sefty & Engineering",
+    "Fire Technology And Safety",
+    "Data Science",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Power Electronics",
+    "Construction Planning And Management",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Iot)",
+    "Robotics",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science & Engineering"
+  ]
+}

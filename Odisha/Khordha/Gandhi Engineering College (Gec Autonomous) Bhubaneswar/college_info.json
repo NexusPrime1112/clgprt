@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641886431",
+  "name": "Gandhi Engineering College (Gec Autonomous) Bhubaneswar",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "At: Badaraghunathpur, Po: Madanpur Off Nh 5 On Gahira Square",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Computer Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Science",
+    "Civil Engineering",
+    "Electric Vehicle Technology",
+    "Structural Engineering",
+    "Artificial Intelligence And Robotics",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

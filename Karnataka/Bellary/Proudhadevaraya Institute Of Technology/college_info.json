@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642990035",
+  "name": "Proudhadevaraya Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bellary",
+  "address": "Shah Bhavarlal Babulal Nahar Campus T.B.Dam Road, Beside Tsp Limited, Hospet - 583225 Bellary District",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Digital Electronics And Communication Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640480329",
+  "name": "Eranad Knowledgecity Technical Campus",
+  "state": "Kerala",
+  "city": "Malappuram",
+  "address": "Cherukulam Elankur.P.O Manjer (Via)",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Safety And Fire Engineering",
+    "Computer Science And Business Systems",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

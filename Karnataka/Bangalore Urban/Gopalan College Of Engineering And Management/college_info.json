@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638808971",
+  "name": "Gopalan College Of Engineering And Management",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Sonnenahalli, Hoodi Village, Itpl Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Aeronautical Engineering",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

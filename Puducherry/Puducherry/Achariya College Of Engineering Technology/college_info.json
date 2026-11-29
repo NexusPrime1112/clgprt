@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638381422",
+  "name": "Achariya College Of Engineering Technology",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "Uruvaiyaru, Achariyapuram Villianoor Puducherry- Puducherry- 605 110",
+  "institution_type": "Private-Self Financing",
+  "university": "Pondicherry University, Pondicherry",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Robotics And Automation",
+    "Information Technology"
+  ]
+}

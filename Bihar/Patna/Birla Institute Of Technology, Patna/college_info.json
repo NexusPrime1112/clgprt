@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640567866",
+  "name": "Birla Institute Of Technology, Patna",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "Po B V College Near Jpn International Airport Patna",
+  "institution_type": "Private-Self Financing",
+  "university": "Birla Institute Of Technology, Ranchi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering (Sandwich)",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Wireless Communications",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

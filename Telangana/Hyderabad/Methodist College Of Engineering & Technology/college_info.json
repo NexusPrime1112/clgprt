@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642714597",
+  "name": "Methodist College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "# 4-1-1001, 4-1-1-45, 878-B4, 3-2, King Koti Road, Abids, Hyderabad - 500001",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Embedded System And Vlsi Design",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Cad/Cam Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

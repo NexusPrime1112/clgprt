@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643305591",
+  "name": "Moradabad Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Moradabad",
+  "address": "Ram Ganga Vihar Phase - 2 Moradabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

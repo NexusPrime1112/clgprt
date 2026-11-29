@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642818228",
+  "name": "Pallavan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Thimmasamudram",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Master Of Computer Applications",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Applied Electronics",
+    "Manufacturing Engineering"
+  ]
+}

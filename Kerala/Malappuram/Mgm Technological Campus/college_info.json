@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640924864",
+  "name": "Mgm Technological Campus",
+  "state": "Kerala",
+  "city": "Malappuram",
+  "address": "Valiyaparambu, Edayur P.O, Valanchery (Via) Malapuram Dist. Pincode 676552",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construction Engineerng And Management",
+    "Vlsi Design",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641908416",
+  "name": "Aryan Institute Of Engineering & Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "At: Barakuda Po: Panchagaon Dist: Khurda Bhubaneswar Pin-752050 Orissa",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Power Systems Engineering"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643006499",
+  "name": "Omega Institute Of Science And Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Sy.No.7, Edulabad Village, Ghatkesar Mandal, Ranga Reddy District-501301",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Applications",
+    "Computer Science And Engineering",
+    "Computer Science And Information Technology",
+    "Computer Engineering (Software Engineering)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641975664",
+  "name": "Gandhi Institute Of Excellent Technocrats",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Princes Avenue, Ghangapatna, Bhubaneswar, Po:Kantabada, Via:Janla, Dist:Khurda",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Artificial Intelligence And Machine Learning",
+    "Construction Technology And Management",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Industrial Engineering"
+  ]
+}

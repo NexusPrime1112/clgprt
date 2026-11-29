@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640006543",
+  "name": "Bgs Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Mandya",
+  "address": "B.G.Nagara , Nagamangala Taluk Mandya District 571448",
+  "institution_type": "Private-Self Financing",
+  "university": "Adichunchanagiri University, B G Nagara",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Infrastructure Management",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Nano Technology",
+    "Robotics And Artificial Intelligence",
+    "Electrical And Electronics Engineering"
+  ]
+}

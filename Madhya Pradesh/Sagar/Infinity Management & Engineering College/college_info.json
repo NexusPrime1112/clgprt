@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640700660",
+  "name": "Infinity Management & Engineering College",
+  "state": "Madhya Pradesh",
+  "city": "Sagar",
+  "address": "University Road,Patharia Jat",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Industrial Engineering And Management",
+    "Vlsi Design",
+    "Electrical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

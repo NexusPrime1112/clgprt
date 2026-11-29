@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643398520",
+  "name": "Seshadri Rao Gudlavalleru Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Seshadri Rao Knowledge Village, Gudlavalleru-521356, Krishna District, Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Machine Design",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Power Electronics And Electrical Drives",
+    "Artificial Intelligence And Data Science",
+    "Internet Of Things",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )"
+  ]
+}

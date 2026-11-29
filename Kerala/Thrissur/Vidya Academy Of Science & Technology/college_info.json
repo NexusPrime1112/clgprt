@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640989369",
+  "name": "Vidya Academy Of Science & Technology",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Kurumal Thalakkottukara P O Thrissur Pin Code- 680501 Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Embedded Systems",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

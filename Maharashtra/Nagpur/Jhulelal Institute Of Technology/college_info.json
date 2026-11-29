@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643510539",
+  "name": "Jhulelal Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Off Koradi Road, Lonara, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Vlsi",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)"
+  ]
+}

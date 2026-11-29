@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638413035",
+  "name": "Manav Rachna University",
+  "state": "Haryana",
+  "city": "Faridabad",
+  "address": "Sector 43, Surajkund Badkhal Road, Faridabad",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electronics And Communication Engineering",
+    "Electronics & Communication Engg (Embedded System And Vlsi)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

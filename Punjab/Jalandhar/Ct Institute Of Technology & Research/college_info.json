@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641154913",
+  "name": "Ct Institute Of Technology & Research",
+  "state": "Punjab",
+  "city": "Jalandhar",
+  "address": "Greater Kailash, G.T Road , Maqsudan, Jalandhar 144008 Punjab India",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics & Communication Engg"
+  ]
+}

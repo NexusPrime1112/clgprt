@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641659076",
+  "name": "Vidyavardhini'S College Of Engineering And Technology",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "K T Marg Vasai Road West",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Data Science",
+    "Structural Engineering"
+  ]
+}

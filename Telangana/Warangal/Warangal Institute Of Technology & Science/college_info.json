@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641793470",
+  "name": "Warangal Institute Of Technology & Science",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Gudepadu - Parakal Road Oorugonda (V) Athmakur Tashil Warangal Andhra Pradesh 506 342",
+  "institution_type": "Private-Self Financing",
+  "university": "Kakatiya University, Warangal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Software Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Cad/Cam",
+    "Digital Communication",
+    "Structural Engineering And Construction",
+    "Power Electronics"
+  ]
+}

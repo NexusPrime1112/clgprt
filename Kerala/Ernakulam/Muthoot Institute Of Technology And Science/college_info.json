@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640749712",
+  "name": "Muthoot Institute Of Technology And Science",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Varikoli P.O. Puthencruz Pin 682308 Ernakulam District",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

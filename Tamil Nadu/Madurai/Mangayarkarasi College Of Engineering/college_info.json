@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640270227",
+  "name": "Mangayarkarasi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "7-1-139, 1St Street, Mangayarkarasi Nagar, Paravai, Madurai - 625402.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

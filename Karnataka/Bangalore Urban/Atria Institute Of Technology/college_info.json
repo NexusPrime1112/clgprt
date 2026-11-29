@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640184904",
+  "name": "Atria Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Askb Campus, Ag'S Colony, 1St Main, Anandnagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics And Automation"
+  ]
+}

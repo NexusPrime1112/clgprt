@@ -1,0 +1,14 @@
+{
+  "aicte_id": "1-44638950114",
+  "name": "Bharati Vidyapeeth Deemed To Be Unviersity",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Bharati Vidyapeeth Bhavan, Lal Bahadur Shshtri Marg, Pune 411030",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Bharati Vidyapeeth University, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Bachelor Of Computer Applications"
+  ]
+}

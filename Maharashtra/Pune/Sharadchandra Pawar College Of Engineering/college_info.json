@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643440597",
+  "name": "Sharadchandra Pawar College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "At. Dumbarwadi , Post. Khamundi, Tal- Junnar, Dist- Pune 412409",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Vlsi And Embedded Systems",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

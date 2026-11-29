@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642804518",
+  "name": "Kashi Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Varanasi",
+  "address": "Ms 23, Varanasi Allahabad Highway, Mirzamurad, Varanasi",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Biotechnology"
+  ]
+}

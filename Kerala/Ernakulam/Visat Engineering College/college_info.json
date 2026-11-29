@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640078158",
+  "name": "Visat Engineering College",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Nelloorupara,Elanji, Mutholapuram P. O, Ernakulam Dist. Kerala. Pin-686665",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

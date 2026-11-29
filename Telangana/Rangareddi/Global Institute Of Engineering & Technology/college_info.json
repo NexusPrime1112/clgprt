@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643111284",
+  "name": "Global Institute Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Survey No. 179/195 Beside Moinabad Police Station, Chilkur(V), Moinabad(M), Rr Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44641860113",
+  "name": "Amal Jyothi College Of Engineering",
+  "state": "Kerala",
+  "city": "Kottayam",
+  "address": "Koovappally P.O Kottayam District Kerala - 686 518",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering (Automobile)",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Structural Engineering And Construction Management",
+    "Metallurgical And Materials Engineering",
+    "Chemical Engineering",
+    "Energy Systems",
+    "Food Technology",
+    "Environmental Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electric Vehicle Technology",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

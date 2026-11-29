@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643697715",
+  "name": "Sree Rama Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "Opp.Lic Training Centre, Karakambadi Road, Venkatapuram (V), Renigunta(M), Mangalam (Bo) Tirupati, Chittoor(Dt)-517507",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded Systems",
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Vlsi Design",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

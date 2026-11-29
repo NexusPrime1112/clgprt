@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643710500",
+  "name": "Kakinada Institute Of Technology And Science",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Tirupathi Village Peddapuram Mandal East Godawari Dist., Andrapradesh-533433",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded System And Vlsi",
+    "Cad/Cam",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

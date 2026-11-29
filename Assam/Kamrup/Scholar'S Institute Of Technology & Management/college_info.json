@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638631559",
+  "name": "Scholar'S Institute Of Technology & Management",
+  "state": "Assam",
+  "city": "Kamrup",
+  "address": "Vill Gog, Po: Garchuk",
+  "institution_type": "Private-Self Financing",
+  "university": "Assam Science And Technology University, Guwahati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering"
+  ]
+}

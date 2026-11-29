@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44638457557",
+  "name": "M. S. Ramaiah University Of Applied Sciences",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "University House, Gnanagangothri Campus, New Bel Road, Msr Road, Bangalore - 560054",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aerospace Engineering",
+    "Automotive Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Construction Engineerng And Management",
+    "Environmental Engineering And Management",
+    "Transportation Engineering",
+    "Power Electronics And Drives",
+    "Manufacturing Technologies And Engineering Management",
+    "Robotic Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Science And Engineering",
+    "Advanced Machinery Design",
+    "Structural Engineering",
+    "Vlsi And Nanotechnology",
+    "Information Science And Engineering",
+    "Mathematics And Computing",
+    "Robotics"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642302285",
+  "name": "G H Patel College Of Engineering & Technology",
+  "state": "Gujarat",
+  "city": "Anand",
+  "address": "Bakrol Road Vallabh Vidyanagar - 388 120 Ta & Dist = Anand Gujarat",
+  "institution_type": "Private-Self Financing",
+  "university": "The Charutar Vidya Mandal (Cvm) University,Vallabh Vidyanagar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechatronics",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Electronics And Communication(Communication System Engineering)",
+    "Information Technology",
+    "Industrial Engineering",
+    "Embedded Systems",
+    "Computer Science And Design",
+    "Computer Science & Engineering (Iot)",
+    "Information And Communication Technology"
+  ]
+}

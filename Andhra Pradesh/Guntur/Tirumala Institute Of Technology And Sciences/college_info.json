@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642063526",
+  "name": "Tirumala Institute Of Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Satulur Village, Nadendla Mandal, Palanadu District, Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Vlsi Design",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

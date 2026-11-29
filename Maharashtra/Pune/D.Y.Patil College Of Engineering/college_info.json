@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642931541",
+  "name": "D.Y.Patil College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Sector-29,Nigdi-Pradhikaran,Akurdi, Pune-411044",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Computer Science",
+    "Mechanical Engineering Design",
+    "Robotics And Automation",
+    "Construction Management",
+    "Vlsi And Embedded Systems",
+    "Environmental Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

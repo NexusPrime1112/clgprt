@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44640461032",
+  "name": "Nitra Technical Campus",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Sector-23 Raj Nagar",
+  "institution_type": "Govt aided",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Textile Technology",
+    "B. Tech - Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

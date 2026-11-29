@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44640168593",
+  "name": "Cochin University Of Science And Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Cochin University Of Science And Technology,Cochin University P.O., Kochi-682022",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics",
+    "Safety And Fire Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Marine Engineering",
+    "Mechanical Engineering",
+    "Construction Engineern And Management",
+    "Process Control",
+    "Production Engineering",
+    "Atmospheric Science",
+    "Geotechnical Engineering",
+    "Mechanical Engineering (Thermal Engineering)",
+    "Electronics And Communications Engineering",
+    "Wireless Technology",
+    "Industrial Safety",
+    "Structural Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

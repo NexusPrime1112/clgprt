@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643096693",
+  "name": "G.H.Raisoni College Of Engineering & Management",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gat No.1200, Domkhel Road, Wagholi, Pune - 412 207",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical (Cadme)",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Heat Power Engineering",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Electrical Engineering",
+    "Power Systems",
+    "Control Systems",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

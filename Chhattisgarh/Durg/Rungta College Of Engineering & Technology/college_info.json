@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641600407",
+  "name": "Rungta College Of Engineering & Technology",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Rungta Educational Campus, Kohka Road, Kurud, Bhilai,(Cg)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rungta International Skills University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Mining Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Civil (Structural Engineering)"
+  ]
+}

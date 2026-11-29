@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640160399",
+  "name": "Dhirajlal Gandhi College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Sikkanampatty, Opposite To Airport, Omalur Tk. Salem Dt",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Communication Systems",
+    "Cad/Cam",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Agricultural Engineering",
+    "Information Technology",
+    "Robotics And Automation"
+  ]
+}

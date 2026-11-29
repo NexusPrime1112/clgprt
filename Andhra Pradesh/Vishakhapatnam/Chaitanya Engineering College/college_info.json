@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643146534",
+  "name": "Chaitanya Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Kommadi, Madhurawada, Visakhapatnam-530041 Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Digital Electronics And Communication Systems",
+    "Electrical And Electronics Engineering",
+    "Machine Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

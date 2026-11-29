@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642924735",
+  "name": "Ideal Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Ideal College Road Main Road Vidyutnagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641620532",
+  "name": "National Institute Of Technical Teachers' Training And Research",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Shanti Marg, Shamla Hills,",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Machine Learning",
+    "Mechanical And Smart Manufacturing",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Civil And Infrastructure Engineering",
+    "Computer Science Engineering (Big Data Analytics)",
+    "Vlsi And Microelectronics",
+    "Green Technology",
+    "Computer Aided Design Manufacture And Automation",
+    "Transportation Engineering And Management"
+  ]
+}

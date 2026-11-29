@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641149280",
+  "name": "V.S.B. College Of Engineering Technical Campus",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "S.F No.91/2A, 91/2B, 252, 253/1 Solavampalayam Village, Kinathukadavu, Pollachi Taluk, Coimbatore District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Agricultural Engineering",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering"
+  ]
+}

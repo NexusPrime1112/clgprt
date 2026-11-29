@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642446889",
+  "name": "Cmr Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "# 132, Kundalahalli Village It Park Road Bangalore - 560 037",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

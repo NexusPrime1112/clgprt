@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643230639",
+  "name": "Government Engineering College Bhuj",
+  "state": "Gujarat",
+  "city": "Kutch",
+  "address": "New Raval Vadi Relocation Site, Near Sahayog Nagar",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Environmental Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Mechanical(I.C. Engine And Automobile Engineering)",
+    "Chemical Engineering"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639883539",
+  "name": "Sal College Of Engineering",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "Opp. Science City, Village Bhadaj, Sola Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechatronics",
+    "Computer Engineering",
+    "Information Technology",
+    "Machine Design",
+    "Chemical Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

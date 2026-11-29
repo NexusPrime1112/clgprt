@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643045957",
+  "name": "Global Institute Of Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Its-1, It Park, Epip, Sitapura",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Data Sciences",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

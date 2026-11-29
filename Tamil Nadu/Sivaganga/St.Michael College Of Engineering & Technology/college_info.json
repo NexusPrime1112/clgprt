@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643279978",
+  "name": "St.Michael College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Sivaganga",
+  "address": "St.Santhiagaper Nagar, Kalayarkoil, Sivaganga District.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Chemical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Biomedical Engineering"
+  ]
+}

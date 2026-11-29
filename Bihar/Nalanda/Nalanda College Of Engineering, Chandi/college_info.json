@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643138119",
+  "name": "Nalanda College Of Engineering, Chandi",
+  "state": "Bihar",
+  "city": "Nalanda",
+  "address": "Nalanda College Of Engineering, Chandi, Nalanda",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Power Systems",
+    "Aeronautical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering"
+  ]
+}

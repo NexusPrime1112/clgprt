@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642077012",
+  "name": "Isl Engineering College",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "International Airport Road, Chandrayan Gutta, Bandlaguda, Hyderabad.",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Software Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

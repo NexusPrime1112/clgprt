@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640416485",
+  "name": "Hardayal Technical Campus",
+  "state": "Uttar Pradesh",
+  "city": "Mathura",
+  "address": "24 Miles Stone, Agra Delhi National Highway (Nh2), Farah, Mathura",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering"
+  ]
+}

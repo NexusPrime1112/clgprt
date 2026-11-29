@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643788713",
+  "name": "Dr Vrk Institute Of Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "D.No. 10-4-42, Beside Sarojini Devi Eye Hospital, Mehdipatnam.",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology",
+    "Electronics And Communication Engineering"
+  ]
+}

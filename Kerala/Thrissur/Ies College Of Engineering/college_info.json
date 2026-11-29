@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641457333",
+  "name": "Ies College Of Engineering",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "P.O. Chittilappilly",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

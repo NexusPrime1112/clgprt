@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642420552",
+  "name": "Abr College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "China Irlapadu, Kandukur Road,Kanigiri, Prakasam Dt, Pin 523230.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Mining Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

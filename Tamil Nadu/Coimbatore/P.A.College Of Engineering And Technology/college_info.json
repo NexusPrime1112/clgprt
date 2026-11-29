@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643084712",
+  "name": "P.A.College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Palladam Road Pollachi Coimbatore - 642002",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics And Drives",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640744751",
+  "name": "G Madegowda Institute Of Technology (Gmit)",
+  "state": "Karnataka",
+  "city": "Mandya",
+  "address": "Bharathinagara (K M Doddy) Maddur Tq",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Electronics And Communication Systems",
+    "Production Design And Manufacturing",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design"
+  ]
+}

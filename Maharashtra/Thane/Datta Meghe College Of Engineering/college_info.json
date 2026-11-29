@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642409495",
+  "name": "Datta Meghe College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Plot No.98.P.B.15,Sector3,Cidco Colony,Airoli,Navi Mumbai,400708",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Tele-Communication Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Chemical Engineering",
+    "Civil And Infrastructure Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

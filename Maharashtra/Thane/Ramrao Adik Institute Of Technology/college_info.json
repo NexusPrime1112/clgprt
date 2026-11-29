@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641798502",
+  "name": "Ramrao Adik Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Dr D. Y. Patil, Vidyanagar, Sector 7, Nerul",
+  "institution_type": "Private-Self Financing",
+  "university": "Padmashree Dr. D.Y.Patil Vidyapeeth, Navi Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Business System",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Computer Engineering",
+    "Electrical And Instrumentation Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Instrumentation Engineering",
+    "Electronics And Computer Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Cyber Security",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Nano Science And Technology"
+  ]
+}

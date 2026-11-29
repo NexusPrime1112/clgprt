@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641074871",
+  "name": "A V S College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Attur Main Road , Near Avs College Of Arts & Science, Chinnagoundapuram, Salem - 636 106.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Applied Electronics",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Agricultural Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641187333",
+  "name": "Itm University - Gwalior (School Of Engineering & Technology)",
+  "state": "Madhya Pradesh",
+  "city": "Gwalior",
+  "address": "Itm University Campus, Nh-75, Jhansi Road,",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Communication Systems",
+    "Production And Industrial Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Applications",
+    "Vlsi Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electrical Engineering",
+    "Construction Technology And Management"
+  ]
+}

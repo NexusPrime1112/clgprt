@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44638759039",
+  "name": "Hi Tech Polytechnic College",
+  "state": "Bihar",
+  "city": "West Champaran",
+  "address": "Vill Senuaria Nh-28B Bettiah,Motihari Road West Champaran Bihar",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Civil Engineering"
+  ]
+}

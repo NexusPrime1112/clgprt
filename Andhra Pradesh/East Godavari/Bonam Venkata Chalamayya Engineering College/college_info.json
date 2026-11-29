@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643121617",
+  "name": "Bonam Venkata Chalamayya Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "(Via) Amalapuram, Allavaram Mandal, East Godavari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Power Electronics",
+    "Embedded Systems",
+    "Advanced Manufacturing Systems",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology"
+  ]
+}

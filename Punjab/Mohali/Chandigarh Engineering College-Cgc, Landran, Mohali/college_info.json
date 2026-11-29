@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643320194",
+  "name": "Chandigarh Engineering College-Cgc, Landran, Mohali",
+  "state": "Punjab",
+  "city": "Mohali",
+  "address": "V.P.O.Landran Tehsil- Kharar Distt. Mohali",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

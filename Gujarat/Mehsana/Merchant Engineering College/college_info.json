@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643718446",
+  "name": "Merchant Engineering College",
+  "state": "Gujarat",
+  "city": "Mehsana",
+  "address": "Mehsana - Visnagar Highway, At & Po. Basna, Ta. Visnagar, Dist.Mehsna North Gujarat Pin. 384315",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Engineering(Software Engineering)",
+    "Automobile Engineering",
+    "Power Systems",
+    "Production Engineering",
+    "Civil Engineering",
+    "Advanced Manufacturing Technology",
+    "Mechanical Engineering (Thermal Engg)",
+    "Cad/Cam",
+    "Mechanical(I.C. Engine And Automobile Engineering)",
+    "Civil(Structural Engineering)"
+  ]
+}

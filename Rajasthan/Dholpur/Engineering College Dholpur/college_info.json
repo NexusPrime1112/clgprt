@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638448056",
+  "name": "Engineering College Dholpur",
+  "state": "Rajasthan",
+  "city": "Dholpur",
+  "address": "Village & Tehsil -Surajpura",
+  "institution_type": "Government",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering"
+  ]
+}

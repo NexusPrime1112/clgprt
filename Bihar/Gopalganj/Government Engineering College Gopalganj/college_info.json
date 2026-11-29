@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638689423",
+  "name": "Government Engineering College Gopalganj",
+  "state": "Bihar",
+  "city": "Gopalganj",
+  "address": "Government Engineering College Gopalganj, At- Tola Sipaya, Ps- Bishmbharpur, Kuchaikot, Dist- Gopalganj",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Aeronautical Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

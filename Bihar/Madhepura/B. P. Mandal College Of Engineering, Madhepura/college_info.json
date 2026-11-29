@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638361027",
+  "name": "B. P. Mandal College Of Engineering, Madhepura",
+  "state": "Bihar",
+  "city": "Madhepura",
+  "address": "B.P. Mandal College Of Engineering, Madhepura At- Majrahat Ps- Singheshwar, Dist- Madhepura, Pin- 852128, Bihar",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "3-D Animation And Graphics",
+    "Civil Engineering With Computer Application",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

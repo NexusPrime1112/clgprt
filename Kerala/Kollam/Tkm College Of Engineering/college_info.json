@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44641742078",
+  "name": "Tkm College Of Engineering",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Tkm College Of Engineering Karicode Kilikolloor Kollam- 691005 Kerala",
+  "institution_type": "Govt aided",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Chemical Engineering",
+    "Computer Science And Engineering",
+    "Master Of Computer Applications",
+    "Structural Engineering And Construction Management",
+    "Industrial Refrigeration And Cryogenics",
+    "Industrial Instrumentation And Control",
+    "Communication Systems",
+    "Transportation Engineering",
+    "Industrial Safety And Engineering",
+    "Artificial Intelligence",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electric Vehicle Technology"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642448949",
+  "name": "Cmr Technical Campus",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Kandlakoya Village Medchal Mandal Ranga Reddy District Hyderabad- 501401 Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641949799",
+  "name": "Kopal Institute Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Gram Kalkheda,Tehsil -Huzur,District Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Power Systems"
+  ]
+}

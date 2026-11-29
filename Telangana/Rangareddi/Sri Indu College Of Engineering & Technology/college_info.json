@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643621413",
+  "name": "Sri Indu College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Sheriguda(V), Ibrahimpatnam(M), Ranga Reddy Dist - 501 510.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Embedded Systems",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Information Technology",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

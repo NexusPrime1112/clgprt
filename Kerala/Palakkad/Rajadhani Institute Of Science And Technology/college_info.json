@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638275246",
+  "name": "Rajadhani Institute Of Science And Technology",
+  "state": "Kerala",
+  "city": "Palakkad",
+  "address": "Kannampariyaram Post Mankara",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642565881",
+  "name": "Podhigai College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Salem Main Road, Adiyur Post,Tirupattur Taluk - 635 601. Vellore Dist Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643335159",
+  "name": "Csi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Nilgiris",
+  "address": "Csi College Of Engineering Ketti Valley The Nilgiris-643 215. Tamilnadu,South India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

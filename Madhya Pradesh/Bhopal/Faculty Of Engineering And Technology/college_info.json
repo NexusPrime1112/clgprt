@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640549517",
+  "name": "Faculty Of Engineering And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Village- Agariya Chopda, Bhopal Road, Raisen",
+  "institution_type": "Private-Self Financing",
+  "university": "Sam Global University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Advanced Production Systems",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Construction Technology And Management",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

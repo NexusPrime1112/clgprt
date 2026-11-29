@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643634971",
+  "name": "Poornima College Of Engineering",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Isi-6, Riico Institutional Area Sitapura, Goner Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "\"Computer Science And Engineering (Artificial Intelligence )\"",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

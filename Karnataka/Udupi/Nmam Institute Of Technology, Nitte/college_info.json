@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44643077312",
+  "name": "Nmam Institute Of Technology, Nitte",
+  "state": "Karnataka",
+  "city": "Udupi",
+  "address": "Nmam Institute Of Technology Nitte, Nitte Post & Village - 574110 Karkala Taluk Udupi District Karnataka State",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Nitte University, Mangalore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Biotechnology",
+    "Construction Technology",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Vlsi And Embedded Systems Design",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer And Communication Engineering",
+    "Robotics And Artificial Intelligence",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Cyber Security",
+    "Electric Vehicle Technology",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Mechatronics"
+  ]
+}

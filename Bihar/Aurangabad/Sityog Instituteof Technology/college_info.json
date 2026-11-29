@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44640353439",
+  "name": "Sityog Instituteof Technology",
+  "state": "Bihar",
+  "city": "Aurangabad",
+  "address": "Growth Center Jasoiya More Aurangabad Bihar",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering"
+  ]
+}

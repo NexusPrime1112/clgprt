@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640666934",
+  "name": "Ideal Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Gut No. 40, Pimplaj Road, Village -Posheri, Taluka -Wada, Dist-Thana.",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science"
+  ]
+}

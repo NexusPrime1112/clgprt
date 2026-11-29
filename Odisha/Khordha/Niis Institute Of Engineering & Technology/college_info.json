@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643339592",
+  "name": "Niis Institute Of Engineering & Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "At-Chhatabar P.O.-Chhatabar Via-Janla(Bhubaneswar) Dist-Khurda",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

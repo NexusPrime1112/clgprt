@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640825251",
+  "name": "Swaminarayan College Of Engineering & Technology(Degree)",
+  "state": "Gujarat",
+  "city": "Gandhinagar",
+  "address": "Opp. Kalol G.I.D.C. Mehsana Highway",
+  "institution_type": "Private-Self Financing",
+  "university": "Swaminarayan University Kalol",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Automobile Engineering",
+    "Computer Engineering",
+    "Cad/Cam",
+    "Computer Engineering(Software Engineering)",
+    "Information Technology",
+    "Civil (Structural Engineering)"
+  ]
+}

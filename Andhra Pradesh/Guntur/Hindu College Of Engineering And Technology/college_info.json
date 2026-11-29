@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640115748",
+  "name": "Hindu College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Amaravathi Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

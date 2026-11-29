@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641959049",
+  "name": "Swami Vivekanand Institute Of Technology, Sagar",
+  "state": "Madhya Pradesh",
+  "city": "Sagar",
+  "address": "Behind Dr.H.S.Gour University, N.H.-26, Narshingpur Road, Sironja, Sagar (M.P.) 470228",
+  "institution_type": "Private-Self Financing",
+  "university": "Swami Vivekanand University, Sironja, Sagar (M.P.)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

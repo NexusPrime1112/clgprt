@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640665145",
+  "name": "Goel Institute Of Technology & Management",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Near Indira Canal, Faizabad Road, Lucknow-227105",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

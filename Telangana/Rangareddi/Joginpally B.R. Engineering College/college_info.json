@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642769499",
+  "name": "Joginpally B.R. Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Survey No.220/221, Yenkapally Village, Himayatnagar Post, Moinabad Mandal, Ranga Reddy District. Hyderabad....",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Embedded Systems",
+    "Power Electronics And Electrical Drives",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642924118",
+  "name": "Vidya Vikas Pratishthan Institute Of Engineering & Technology,Solapur",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "Soregaon-Dongaon Road,Soregaon,Solapur-413004",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Design Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

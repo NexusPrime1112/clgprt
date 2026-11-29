@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643277118",
+  "name": "Aravali College Of Engineering & Management",
+  "state": "Haryana",
+  "city": "Faridabad",
+  "address": "Jasana- Tigaon Road,Village Jasana,Faridabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Ymca University Of Science And Technology, Faridabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

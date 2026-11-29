@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642753205",
+  "name": "Mam Women'S Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Village Kesanupalli Taluk Narasaraopet District Guntur State Andhra Pradesh Pin Code 522 601",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Vlsi And Embedded Systems",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence & Machine Learning)",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

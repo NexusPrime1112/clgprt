@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643631153",
+  "name": "Jims Engineering Management Technical Campus",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "48/4,Knowledge Park-Iii, Greater Noida Pin-201306",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

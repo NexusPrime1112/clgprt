@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643381172",
+  "name": "Institute Of Technology Roorkee (Itr)",
+  "state": "Uttarakhand",
+  "city": "Haridwar",
+  "address": "09 Mile Stone, Roorkee-Dehradun Highway, Village- Kishanpur Roorkee-247667, Distt- Haridwar (Uk)",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering"
+  ]
+}

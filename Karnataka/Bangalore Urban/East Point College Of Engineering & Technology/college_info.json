@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643685457",
+  "name": "East Point College Of Engineering & Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Jnana Prabha, Bidarahalli, Virgonagar Post, Bangalore.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Product Design And Manufacturing",
+    "Construcion Technology",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

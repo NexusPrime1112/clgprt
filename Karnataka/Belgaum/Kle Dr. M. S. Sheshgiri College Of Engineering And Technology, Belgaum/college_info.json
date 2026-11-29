@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641727644",
+  "name": "Kle Dr. M. S. Sheshgiri College Of Engineering And Technology, Belgaum",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "Udyambagh, Belgaum",
+  "institution_type": "Private-Self Financing",
+  "university": "Kle Technological University, Hubballi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Chemical Engineering",
+    "Biomedical Engineering",
+    "Structural Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

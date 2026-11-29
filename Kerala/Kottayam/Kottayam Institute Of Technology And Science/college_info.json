@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640104244",
+  "name": "Kottayam Institute Of Technology And Science",
+  "state": "Kerala",
+  "city": "Kottayam",
+  "address": "Changallam East Village, Kottayam",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Applied Electronics",
+    "Power Electronics And Power Systems",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Automobile Engineering",
+    "Biomedical And Robotic Engineering"
+  ]
+}

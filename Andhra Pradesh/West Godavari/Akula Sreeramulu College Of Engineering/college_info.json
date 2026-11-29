@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643754456",
+  "name": "Akula Sreeramulu College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Nh-5, Tetali-534218, Tanuku, W.G.Dist, A.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Cad Cam"
+  ]
+}

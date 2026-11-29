@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44753529533",
+  "name": "Assam Skill University",
+  "state": "Assam",
+  "city": "Darrang",
+  "address": "Mangaldai",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electric Vehicle Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Tele-Communication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communication (Vlsi System Design)"
+  ]
+}

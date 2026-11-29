@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642889356",
+  "name": "Dr. C. V. Raman University",
+  "state": "Chhattisgarh",
+  "city": "Bilaspur",
+  "address": "Kargi Road,Block - Kota, Bilaspur, Chhattishgarh",
+  "institution_type": "State Private University",
+  "university": "Dr. C.V. Raman University, Bilaspur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Software Engineering",
+    "Vlsi",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Digital Communication",
+    "Power Systems",
+    "Electrical Engineering",
+    "Production Engineering",
+    "Computer Science & Engineering"
+  ]
+}

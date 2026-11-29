@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639906087",
+  "name": "K J College Of Engineering & Management Research",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Survey No. 25&27 , Pisoli, Near Bapdeo Ghat,Post- Yewalewadi Tal : Haveli Dist : Pune -411048",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Design Engineering",
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Networks",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

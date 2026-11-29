@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642817337",
+  "name": "Ballari Institute Of Technology & Management",
+  "state": "Karnataka",
+  "city": "Bellary",
+  "address": "Formerly Bellary Engineering College, \"Jnana Gangotri\" Campus, #873/2 Of Kolagal Village, Bellary-Hospet Road, Allipur",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

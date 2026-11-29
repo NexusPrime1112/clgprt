@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643395419",
+  "name": "Sree Visvesvaraya Institute Of Technology And Science",
+  "state": "Telangana",
+  "city": "Mahabubnagar",
+  "address": "( V ) Chowderpally, ( M ) Devarkadra, ( D ) Mahabubnagar, A.P. - 509 204",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638125083",
+  "name": "Dattakala Group Of Institutions",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gat No. 541/2, 527 Off.Pune-Solapur Highway No. 9, A/P-Swami-Chincholi, Tahsil - Daund, Dist-Pune Pin-413130",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Computer Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Machine Design",
+    "Master Of Computer Applications",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Internet Of Things(Iot)"
+  ]
+}

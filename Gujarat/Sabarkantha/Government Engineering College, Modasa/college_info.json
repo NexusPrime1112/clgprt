@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641952602",
+  "name": "Government Engineering College, Modasa",
+  "state": "Gujarat",
+  "city": "Sabarkantha",
+  "address": "Shamlaji Road Modasa - 383315 Dist. Sabarkantha Gujarat India",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Engineering",
+    "Automobile Engineering",
+    "Civil Engineering (Transportation Engineering)",
+    "Computer Engineering(Software Engineering)"
+  ]
+}

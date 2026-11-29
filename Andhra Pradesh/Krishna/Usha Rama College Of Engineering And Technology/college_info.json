@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639620784",
+  "name": "Usha Rama College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Nh-5, Telaprolu, Unguturu Mandal, Krishna District,Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Vlsi And Embedded Systems",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44640812685",
+  "name": "Chhattisgarh Institute Of Technology Raigarh",
+  "state": "Chhattisgarh",
+  "city": "Raigarh",
+  "address": "Chakradharnagar Raigarh",
+  "institution_type": "Government",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Data Science)",
+    "Mechanical Engineering (Automobile)",
+    "Electronics And Communication Engineering (Vlsi Design & Technology)"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642873041",
+  "name": "St. Joseph'S College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Jeppiaar Nagar Old Mamallapuram Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Biotechnology",
+    "Chemical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Mechatronics Engineering",
+    "Computer Science And Business Systems"
+  ]
+}

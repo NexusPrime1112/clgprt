@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643594174",
+  "name": "Daripally Anantha Ramulu College Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Dare Campus, Kuravi Road, Khammam Town",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Networks)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

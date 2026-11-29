@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640563172",
+  "name": "Dr N.G.P.Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Dr N.G.P.Nagar, Kalapatti Road Coimbatore Pin :641 048",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Biomedical Engineering",
+    "Embedded Systems Technologies",
+    "Power Electronics And Drives",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

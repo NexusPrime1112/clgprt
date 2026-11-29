@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638859693",
+  "name": "Barak Valley Engineering College",
+  "state": "Assam",
+  "city": "Karimganj",
+  "address": "Office Of The Principal Barak Valley Engineering College, Nirala, District-Karimganj, State-Assam, Pin-788701, Po- Marjatkandi",
+  "institution_type": "Government",
+  "university": "Assam Science And Technology University, Guwahati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

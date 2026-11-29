@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638803128",
+  "name": "Dr. Jivraj Mehta Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Anand",
+  "address": "Nh 8, Near Sankara Eye Hospital,",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering (Thermal Engg)",
+    "Computer Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Technology"
+  ]
+}

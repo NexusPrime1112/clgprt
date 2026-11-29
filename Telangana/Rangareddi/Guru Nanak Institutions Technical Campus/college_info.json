@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44640129078",
+  "name": "Guru Nanak Institutions Technical Campus",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Manchal Mandal, Khanapur Village",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Thermal Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

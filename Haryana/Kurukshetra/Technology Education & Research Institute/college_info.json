@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641890685",
+  "name": "Technology Education & Research Institute",
+  "state": "Haryana",
+  "city": "Kurukshetra",
+  "address": "9Th Milestone, Kaithal Road, Vpo Barna, Kurukshetra",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

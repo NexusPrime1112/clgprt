@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639614010",
+  "name": "Baba Farid College Of Engineering & Technology",
+  "state": "Punjab",
+  "city": "Bathinda",
+  "address": "Village Deon, Muktsar Road, Bathinda",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharaja Ranjit Singh Punjab Technical University, Bathinda",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Computer Engineering",
+    "Electrical And Computer Engineering",
+    "Mechanical And Automation Engineering"
+  ]
+}

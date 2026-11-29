@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643542802",
+  "name": "Arunachala College Of Engineering For Women",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "'Thanka Gardens' Manavilai, Vellichanthai, Nagercoill, Kanyakumari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Communication Systems",
+    "Applied Electronics",
+    "Computer Science & Engineering",
+    "Construction Engineerng And Management",
+    "Power Electronics And Drives",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

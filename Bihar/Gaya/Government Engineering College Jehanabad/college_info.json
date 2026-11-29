@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638172872",
+  "name": "Government Engineering College Jehanabad",
+  "state": "Bihar",
+  "city": "Gaya",
+  "address": "At Walipur, Ps + Post Hulasganj Jehanabad Bihar 804407",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Communication Engineering"
+  ]
+}

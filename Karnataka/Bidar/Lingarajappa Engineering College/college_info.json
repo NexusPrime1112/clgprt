@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638780204",
+  "name": "Lingarajappa Engineering College",
+  "state": "Karnataka",
+  "city": "Bidar",
+  "address": "Survey No. 25/1, Gornalli ,Bidar,Karnataka",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

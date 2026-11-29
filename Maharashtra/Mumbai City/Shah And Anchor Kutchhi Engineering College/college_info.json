@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642940930",
+  "name": "Shah And Anchor Kutchhi Engineering College",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "W.T. Patil Marg, Met Chowk, Chembur, Mumbai-88",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Computer Science",
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence And Data Science",
+    "Cyber Security",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

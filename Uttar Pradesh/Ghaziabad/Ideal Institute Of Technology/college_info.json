@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44645381587",
+  "name": "Ideal Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Sadarpur- Sikroad,Behind Govindpuram,Post Box No. 62,Ghaziabad 201003 Up",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Sciences"
+  ]
+}

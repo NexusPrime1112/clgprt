@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640317978",
+  "name": "Govt. College Of Engineering & Technology, Jammu",
+  "state": "Jammu And Kashmir",
+  "city": "Jammu",
+  "address": "Chak Bhalwal, Jammu",
+  "institution_type": "Government",
+  "university": "Jammu University , Jammu Tawi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Sceince And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering"
+  ]
+}

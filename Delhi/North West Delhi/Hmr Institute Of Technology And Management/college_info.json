@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643691768",
+  "name": "Hmr Institute Of Technology And Management",
+  "state": "Delhi",
+  "city": "North West Delhi",
+  "address": "Plot No.370&364 Hamidpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

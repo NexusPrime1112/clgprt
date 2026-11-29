@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44757534833",
+  "name": "Imperial College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Ghotsai, Tal. Kalyan",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics And Tele-Communication Engineering"
+  ]
+}

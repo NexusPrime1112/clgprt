@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643593085",
+  "name": "Gokaraju Rangaraju Institute Of Engineering & Technology(E&T)",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Bachupally Kukatpally 500090",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Business System",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

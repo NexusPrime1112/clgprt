@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642934677",
+  "name": "Tripura Institute Of Technology",
+  "state": "Tripura",
+  "city": "West Tripura",
+  "address": "Tripura Institute Of Technology, Po Narsingath Aerodrome,",
+  "institution_type": "Government",
+  "university": "Tripura University, Agartala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Vlsi And Embedded Systems",
+    "Data Science",
+    "Thermal Engineering",
+    "Power & Energy Systems"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643050263",
+  "name": "M.Kumarasamy College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Karur",
+  "address": "M Kumarasamy College Of Engineering, Thalavapalayam, Karur - 639113",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Communication Systems",
+    "Power Systems",
+    "Manufacturing Engineering",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

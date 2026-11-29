@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638719074",
+  "name": "Jaipur Institute Of Engineering And Management",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Nh-8 Jaipur- Ajmer High Way, Gadota",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

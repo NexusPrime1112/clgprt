@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641835585",
+  "name": "Vignan'S Institute Of Engineering For Wome",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Kapu Jaggarajupeta, Vadlapudi Post, Gajuwaka, Visakhapatnam - 530 046",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power And Industrial Drives",
+    "Cad/Cam",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Digital Electronics And Communication Systems",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

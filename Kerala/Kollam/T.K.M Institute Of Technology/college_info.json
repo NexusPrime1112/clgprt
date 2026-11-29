@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642342627",
+  "name": "T.K.M Institute Of Technology",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Musaliar Hills Karuvelil P.O Ezhukone Kottakkara Kollam",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Food Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Food Process Engineering And Management"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642838162",
+  "name": "College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Hadapsar-Manjari Road, Manjari Bk.",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

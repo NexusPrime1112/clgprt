@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641706529",
+  "name": "Pillai Hoc College Of Engineering And Technology",
+  "state": "Maharashtra",
+  "city": "Raigad",
+  "address": "Pillai'S Hocl Educational Campus, Rasayani, Khalapur, Via Panvel, Raigad",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Computer Engineering",
+    "Construction Engineerng And Management",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electronics And Computer Science",
+    "Information Technology",
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

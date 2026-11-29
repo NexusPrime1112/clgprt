@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642666355",
+  "name": "Sanjeevan Group Of Institutions",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Sanjeevan Knowledge City, Somwar Peth, Tal. Panhala, Dist. Kolhapur. Pin 416201",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Computer Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

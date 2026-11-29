@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641714200",
+  "name": "Guru Nanak Institute Of Engneering & Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Khasara No 95, Mouza Dahegaon, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics And Power Systems",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence (Ai)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Technology",
+    "Artificial Intelligence",
+    "Embedded System & Computing"
+  ]
+}

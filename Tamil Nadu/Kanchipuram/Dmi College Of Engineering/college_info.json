@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641241273",
+  "name": "Dmi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "St.Joseph'S Town, Mevalurkuppam B Village, Nazarethpet Post, Palanchur,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Artificial Intelligence And Data Science",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Civil Engineering"
+  ]
+}

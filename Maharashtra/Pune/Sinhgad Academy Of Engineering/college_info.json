@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643617564",
+  "name": "Sinhgad Academy Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No. 40, Kondhwa(Bk), Kondhwa- Saswad Road, Near Pmc Octroi Post, Pune-411048, Maharashtra",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Vlsi And Embedded Systems",
+    "Computer Engineering"
+  ]
+}

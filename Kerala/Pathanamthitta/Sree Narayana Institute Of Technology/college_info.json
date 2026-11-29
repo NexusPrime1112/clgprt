@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640145632",
+  "name": "Sree Narayana Institute Of Technology",
+  "state": "Kerala",
+  "city": "Pathanamthitta",
+  "address": "Theppupara, Ezhamkulam",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Mechanical Engineering",
+    "Mechanical Engineering Automobile",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science & Engineering",
+    "Electronics And Computer Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Biomedical Engineering",
+    "Mechatronics Engineering"
+  ]
+}

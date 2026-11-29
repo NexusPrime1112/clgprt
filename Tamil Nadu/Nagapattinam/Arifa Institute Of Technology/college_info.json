@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641338364",
+  "name": "Arifa Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Nagapattinam",
+  "address": "Esanoor, Keelaiyur-Po Thirukkuvalai -Tk Nagapattinam -Dt",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology"
+  ]
+}

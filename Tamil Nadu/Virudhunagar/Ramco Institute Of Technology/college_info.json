@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639742557",
+  "name": "Ramco Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "North Venganallur Village, Krishnapuram Panchayat, Rajapalayam",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

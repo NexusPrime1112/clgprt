@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642463358",
+  "name": "P.A.College Of Engineering",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Nadupadav, Near Mangalore University Montepadav Post, Kairangala Village Bantwal-Mangalore",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Biotechnology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

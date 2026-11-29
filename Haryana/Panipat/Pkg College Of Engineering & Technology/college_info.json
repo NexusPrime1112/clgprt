@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642630930",
+  "name": "Pkg College Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Panipat",
+  "address": "Mohidinpur Thirana Tehsil Madlauda Assand Road Panipat",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Compuetr Science And Engineering With Specialization In Artificial Intelligence And Machine Learning",
+    "Electronics & Communication Engg"
+  ]
+}

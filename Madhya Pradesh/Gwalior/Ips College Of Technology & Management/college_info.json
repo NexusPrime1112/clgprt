@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641970609",
+  "name": "Ips College Of Technology & Management",
+  "state": "Madhya Pradesh",
+  "city": "Gwalior",
+  "address": "Bela Ki Bawadi Tiraha, Shivpuri Link Road, Gwalior- (M.P.) Pin Code: 474001",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Machine Design",
+    "Construction Technology And Management"
+  ]
+}

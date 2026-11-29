@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643409477",
+  "name": "Supreme Knowledge Foundation Group Of Institutions",
+  "state": "West Bengal",
+  "city": "Hooghly",
+  "address": "1, Khan Road, Mankundu Station Road, P.O. Mankundu, Dist. Hooghly, West Bengal, Pin - 712139",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

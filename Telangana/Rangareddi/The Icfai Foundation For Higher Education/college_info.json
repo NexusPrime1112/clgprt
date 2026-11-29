@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638378317",
+  "name": "The Icfai Foundation For Higher Education",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Donthanapally, Shankarapalli Road, Hyderabad, Telangana, Pin 501 203",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Robotics And Artificial Intelligence",
+    "Vlsi",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)"
+  ]
+}

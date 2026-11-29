@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641799737",
+  "name": "Swami Keshvanand Institute Of Technology, Management & Gramothan",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Ramnagaria, Jagatpura,",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Renewable Energy",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Power Systems",
+    "Digital Communications",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Transportation Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Iot)"
+  ]
+}

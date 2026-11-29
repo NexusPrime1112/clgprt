@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643833513",
+  "name": "Somayya Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Chandrapur",
+  "address": "Wadgaon Ward Chandrapur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Mining Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

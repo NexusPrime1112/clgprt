@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642590964",
+  "name": "Delhi Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "5Th Km, Stone, Partapur By Pass Road, Ghat Institutional Area, Nh-58, Meerut, (U.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Automobile Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44640425288",
+  "name": "University College Of Engineering, Bitcampus Tiruchirappalli",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Trichy Puthukkottai Nh47 Road Suriyur Village.",
+  "institution_type": "State Government University",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Biotechnology",
+    "Information Technology",
+    "Petrochemical Technology",
+    "Pharmaceutical Technology",
+    "Energy Engineering",
+    "Master Of Computer Applications",
+    "Environmental Engineering",
+    "Chemical Engineering",
+    "Pharmaceutical Biotechnology",
+    "Mechanical Engineering (Automobile)",
+    "Mechanical And Smart Manufacturing",
+    "Civil Engineering (Environmental Engineering)",
+    "Electrical And Computer Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

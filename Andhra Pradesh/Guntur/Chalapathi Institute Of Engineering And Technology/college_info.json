@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642628634",
+  "name": "Chalapathi Institute Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Chalapathi Nagar, Lam, Guntur-522034, Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Acharya Nagarjuna University, Guntur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

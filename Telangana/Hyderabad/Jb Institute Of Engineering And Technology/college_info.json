@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643592139",
+  "name": "Jb Institute Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Yenkapally Village Moinabad Mandal, Ranga Reddy District Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electrical Power Systems",
+    "Vlsi System Design",
+    "Cad/Cam",
+    "Electrical And Electronics Engineering",
+    "Electronics And Computer Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641099933",
+  "name": "Institute Of Engineering And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Sitapur Road, Lucknow",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Master Of Computer Applications",
+    "Microelectronics Engineering",
+    "Environment Engineering",
+    "Structural Engineering",
+    "Power And Energy System",
+    "Artificial Intelligence And Data Science",
+    "\"Computer Science And Engineering (Artificial Intelligence )\""
+  ]
+}

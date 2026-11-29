@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640426191",
+  "name": "Maha Barathi Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "A.Vasudevanur (P.O), Chinnasalem",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Vlsi Design",
+    "Power Systems Engineering",
+    "Manufacturing Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

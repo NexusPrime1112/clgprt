@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642117488",
+  "name": "Avanthi Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Tamaram Village, Makavarapalem Mandal, Narsipatnam Revenue Division, Visakhapatnam Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Electronics And Communication Systems",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Vlsi Design",
+    "Power Electronics",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

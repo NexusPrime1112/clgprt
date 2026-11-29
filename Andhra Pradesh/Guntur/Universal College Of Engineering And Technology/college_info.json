@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642709468",
+  "name": "Universal College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Dokiparru (Village) Medikondur (Mandal), Guntur-522 438.",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

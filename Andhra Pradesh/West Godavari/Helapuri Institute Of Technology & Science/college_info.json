@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642386226",
+  "name": "Helapuri Institute Of Technology & Science",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Vegavaram, Denduluru Mandal, Eluru, West Godavari District, Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Machine Design",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Power System Control And Automation",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

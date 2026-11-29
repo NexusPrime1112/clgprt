@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638495185",
+  "name": "Malabar Institute Of Technology",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "Prestige Educational Trust,Anjarakandy Integrated Campus Anjarakandy Post - 670612",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Digital Electronics",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

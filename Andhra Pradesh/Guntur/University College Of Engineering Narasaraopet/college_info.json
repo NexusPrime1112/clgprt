@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638918439",
+  "name": "University College Of Engineering Narasaraopet",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Kakani Village, Narasaraopet",
+  "institution_type": "Government",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Power Electronics"
+  ]
+}

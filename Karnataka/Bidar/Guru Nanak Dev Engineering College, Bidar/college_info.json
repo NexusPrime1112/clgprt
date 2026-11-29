@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642457757",
+  "name": "Guru Nanak Dev Engineering College, Bidar",
+  "state": "Karnataka",
+  "city": "Bidar",
+  "address": "Mailoor Road Bidar 585403 Karnataka",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Digital Communications And Networking",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

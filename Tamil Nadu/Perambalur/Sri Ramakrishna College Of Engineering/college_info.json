@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641560039",
+  "name": "Sri Ramakrishna College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Perambalur",
+  "address": "Sri Saradha Nagar, Nh - 45,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics & Communication Engg"
+  ]
+}

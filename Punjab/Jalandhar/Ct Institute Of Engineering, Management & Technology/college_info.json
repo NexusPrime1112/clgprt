@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641794168",
+  "name": "Ct Institute Of Engineering, Management & Technology",
+  "state": "Punjab",
+  "city": "Jalandhar",
+  "address": "Village Shahpur, P.O. Udopur, Via Jamsher Khas, Tehsil Jalandhar, Distt. Jalandhar-144020",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Electrical Engineering"
+  ]
+}

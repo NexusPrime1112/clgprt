@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640316761",
+  "name": "Ssm Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Kuttathupatti Village, Begambur Post, Dindigul Taluk, Dindigul District, Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Communication Systems",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

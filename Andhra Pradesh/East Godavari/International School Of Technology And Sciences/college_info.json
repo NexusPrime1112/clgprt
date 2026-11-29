@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643819953",
+  "name": "International School Of Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Jangareddy Gudem",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai)",
+    "Cyber Security",
+    "Vlsi And Embedded Systems"
+  ]
+}

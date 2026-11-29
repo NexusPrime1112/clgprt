@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642808995",
+  "name": "City Engineering College",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Doddakallasandra, Kanakapura Road, Bangalore.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

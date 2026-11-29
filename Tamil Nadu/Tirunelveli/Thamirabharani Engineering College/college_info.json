@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640067351",
+  "name": "Thamirabharani Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Ward-1 Thatchanallur, Chattiram Puthukullam Village, Vepakullam -Chidhabra Nagar Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Communication Engineering (Vlsi Design & Technology)",
+    "Information Technology"
+  ]
+}

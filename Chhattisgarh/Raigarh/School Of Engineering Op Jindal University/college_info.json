@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44638084776",
+  "name": "School Of Engineering Op Jindal University",
+  "state": "Chhattisgarh",
+  "city": "Raigarh",
+  "address": "Op Jindal University, Op Jindal Knowledge Park, Punjipathra, Raigarh-496109 (C.G.)",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Metallurgical And Materials Engineering",
+    "Structural Engineering",
+    "Power Plant Engineering & Energy Management",
+    "Material Science And Technology",
+    "Power Electronics And Power Systems",
+    "Manufacturing Technology And Automation",
+    "Mining Engineering",
+    "Metallurgy And Material Technology"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643439440",
+  "name": "Prestige Institute Of Management And Research, Bhopal",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Hathai Kheda ,Kokta By Pass , Raisen Road ,Tehsil Huzur Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Communication",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Vlsi",
+    "Computer Science & Engineering",
+    "Thermal Engineering",
+    "Power Electronics",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Mechatronics Engineering"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642492476",
+  "name": "Lords Institute Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Sy.No.32,Himayatsagar,Hyderabad-500008Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construction Management",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Structural Engineering",
+    "Information Technology",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

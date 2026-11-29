@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44639693863",
+  "name": "Chhattisgarh Institute Of Technology Kabirdham",
+  "state": "Chhattisgarh",
+  "city": "Kawardha",
+  "address": "Govt Polytechnic Kabirdham, Old Jila Panchayat Bhavan, Kawardha( C.G.)",
+  "institution_type": "Government",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics (Power System)",
+    "Electronics And Communication Engineering (Vlsi Design & Technology)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

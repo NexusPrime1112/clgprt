@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638873312",
+  "name": "Noble Group Of Institutions",
+  "state": "Gujarat",
+  "city": "Junagadh",
+  "address": "\"Parth - Vatika\", Junagadh - Bhesan Road, Via - Vadal , Nr. Bamangam, Dist. - Junagadh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Noble University, Junagadh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Civil(Structural Engineering)",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Engineering(Software Engineering)",
+    "Electronics And Communication(Communication System Engineering)",
+    "Cad Cam"
+  ]
+}

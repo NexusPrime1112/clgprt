@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44640177901",
+  "name": "Rohini College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Palkumlam Kanyakumari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Construction Engineerng And Management",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Communication Systems",
+    "Computer Science And Engineering",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Industrial Safety And Engineering",
+    "Embedded Systems Technologies"
+  ]
+}

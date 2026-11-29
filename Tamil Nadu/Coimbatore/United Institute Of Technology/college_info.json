@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643618457",
+  "name": "United Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "G.Koundampalayam, Periyanaickenpalayam",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology"
+  ]
+}

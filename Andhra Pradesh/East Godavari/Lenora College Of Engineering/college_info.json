@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643482575",
+  "name": "Lenora College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Irlapally Village Rampachodavarm East Godavri",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Soil Mechanics And Foundation Engineering",
+    "Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Vlsi System Design",
+    "Power Electronics"
+  ]
+}

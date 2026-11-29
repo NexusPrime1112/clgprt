@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641041987",
+  "name": "Rustamji Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Gwalior",
+  "address": "Bsf Academy Tekanpur Gwalior M.P.",
+  "institution_type": "Govt aided",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Automobile Engineering",
+    "Electronics Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

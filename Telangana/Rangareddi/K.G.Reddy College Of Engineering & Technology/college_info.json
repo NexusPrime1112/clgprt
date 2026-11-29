@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642808203",
+  "name": "K.G.Reddy College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Chilkur(Village) Moinabad(Mandal) Ranga Reddy -District-501 504",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Communication (Vlsi Design)",
+    "Computer Science And Engineering"
+  ]
+}

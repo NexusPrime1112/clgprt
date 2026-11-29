@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44753492993",
+  "name": "G T N College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Old Karur Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai-600025",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg"
+  ]
+}

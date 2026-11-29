@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642469598",
+  "name": "Vijaya Engineering College",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Ammapalem, Near Thanikella Konijerla (M), Khammam - 507305",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering(Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

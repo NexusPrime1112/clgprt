@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638777716",
+  "name": "Supaul College Of Engineering, Supaul",
+  "state": "Bihar",
+  "city": "Supaul",
+  "address": "Thana No-215, Ward N0-07, Nagarparishad Ward N0-24 Supaul-852131",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Vlsi Design"
+  ]
+}

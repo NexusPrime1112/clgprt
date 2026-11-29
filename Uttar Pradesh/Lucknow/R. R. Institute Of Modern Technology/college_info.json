@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639735530",
+  "name": "R. R. Institute Of Modern Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Vill.- Bhaisamau, Nh-24, Bakshi Ka Talab, Sitapur Road, Lucknow-227202",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Biotechnology",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

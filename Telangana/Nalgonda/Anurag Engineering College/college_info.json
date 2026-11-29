@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643098363",
+  "name": "Anurag Engineering College",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "Ananthagiri (Village)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Vlsi System Design",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

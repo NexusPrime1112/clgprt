@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44642393767",
+  "name": "Walchand College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Sangli",
+  "address": "Opp. Willingdon College Post Office Vishrambag",
+  "institution_type": "Govt aided",
+  "university": "Shivaji University, Kolhapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Environmental Engineering",
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Design Engineering",
+    "Manufacturing Engineering",
+    "Control And Instrumentation",
+    "Electronics And Communication Engineering",
+    "Civil Engineering",
+    "Data Science",
+    "Construction Management",
+    "Robotics And Automation",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

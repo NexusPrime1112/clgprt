@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642815207",
+  "name": "Adina Institute Of Science And Technology, Sagar, Mp",
+  "state": "Madhya Pradesh",
+  "city": "Sagar",
+  "address": "Opposite Bamhori Seed Farm Bhopal Road Sagar M.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science",
+    "Vlsi",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Thermal Power Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

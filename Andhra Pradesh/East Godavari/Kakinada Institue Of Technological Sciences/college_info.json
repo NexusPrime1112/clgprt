@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642458500",
+  "name": "Kakinada Institue Of Technological Sciences",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Kakinada Institue Of Technological Sciences Ambikapalli Agraharam Village Ramachndrapuram Mandal East Godavari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Agriculture Engineering",
+    "Mining Engineering",
+    "Computer Science And Information Technology",
+    "Pharmaceutical Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

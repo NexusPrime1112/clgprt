@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640460483",
+  "name": "Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Jhansi",
+  "address": "Bundelkhand University Campus, Kanpur Road, Jhansi",
+  "institution_type": "Government",
+  "university": "None",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Food Engineering And Technology",
+    "Electronics And Instrumentation Engineering",
+    "Mechanical Engineering"
+  ]
+}

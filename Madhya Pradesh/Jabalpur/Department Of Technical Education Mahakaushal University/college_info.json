@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641487202",
+  "name": "Department Of Technical Education Mahakaushal University",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Vill Ainthakheda, Chargawan Road,Post-Tilwara, Jabalpur-482003",
+  "institution_type": "Private-Self Financing",
+  "university": "Mahakaushal University Jabalpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science",
+    "Information Technology",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

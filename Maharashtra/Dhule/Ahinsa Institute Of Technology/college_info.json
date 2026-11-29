@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640614769",
+  "name": "Ahinsa Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Dhule",
+  "address": "Dhule Road Dondaicha 425408 Tal.- Shindhkheda Dis.- Dhule",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

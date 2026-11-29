@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643722690",
+  "name": "Inderprastha Engineering College",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "63, Site-4,Surya Nagar, Flyover Road, Sahibabad Ghaziabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

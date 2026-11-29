@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643102175",
+  "name": "Muzaffarpur Institute Of Technology, Muzaffarpur",
+  "state": "Bihar",
+  "city": "Muzaffarpur",
+  "address": "Principal Muzaffarpur Institute Of Technology Muzaffarpur At Lakshmi Chowck Po Mit Muzaffarpur Bihar Muzaffarpur-842003",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Chemical Technology (Leather Technology)",
+    "Machine Design",
+    "Thermal Engineering",
+    "Biomedical And Robotic Engineering",
+    "Geotechnical Engineering",
+    "Advanced Electronics And Communication Engineering",
+    "Electrical Energy Systems",
+    "Computer Science And Engineering",
+    "Transportation Engineering",
+    "Chemical Engineering"
+  ]
+}

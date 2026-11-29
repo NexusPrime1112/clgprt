@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643101339",
+  "name": "Dhanalakshmi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Manimangalam Puducheri Road, Manimangalam, Manimangalam Post, Sriperumbudur Taluk, Kancheepuram Dist., Chennai Ã¢Â¬Â 601301",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Embedded Systems",
+    "Cad/Cam",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

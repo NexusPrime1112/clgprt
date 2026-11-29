@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643762001",
+  "name": "Scms School Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Vidya Nagar, Palissery, Karukutty",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Aided Structural Engineering",
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Automobile Engineering",
+    "Environmental Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

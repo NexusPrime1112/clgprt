@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641909112",
+  "name": "Annai Vailankanni College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Avk Nagar, Pothaiyadisalai Pottalkulam Azhagappapuram.P.O Kanya Kumari District - 629401. Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Communication Systems",
+    "Artificial Intelligence And Data Science",
+    "Biomedical Engineering"
+  ]
+}

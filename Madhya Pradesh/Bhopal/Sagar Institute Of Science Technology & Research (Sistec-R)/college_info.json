@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641950850",
+  "name": "Sagar Institute Of Science Technology & Research (Sistec-R)",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Sikandrabad, Near Ratibad Bhadbhada Road Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Construction Technology And Management",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )"
+  ]
+}

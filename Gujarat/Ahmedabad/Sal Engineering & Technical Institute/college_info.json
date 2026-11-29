@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44640154961",
+  "name": "Sal Engineering & Technical Institute",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "Opp Science City, Sola Road, Sola",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Computer Science & Engineering"
+  ]
+}

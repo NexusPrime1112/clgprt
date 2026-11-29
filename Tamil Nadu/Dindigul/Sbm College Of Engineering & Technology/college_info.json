@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44642945509",
+  "name": "Sbm College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Sbm Nagar, Thamaraipadi (Po), Trichy Road, Dindigul - 624 005.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Engineering Design",
+    "Applied Electronics",
+    "Computer Science & Engineering",
+    "Power Electronics And Drives",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

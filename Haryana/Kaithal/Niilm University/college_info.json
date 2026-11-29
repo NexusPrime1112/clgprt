@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643946393",
+  "name": "Niilm University",
+  "state": "Haryana",
+  "city": "Kaithal",
+  "address": "9 Km Milestone, Nh-152 Ambala Road Kaithal Ambala Road",
+  "institution_type": "State Private University",
+  "university": "Directorate Of Technical Education",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Ev-Technology",
+    "Electrical Engineering",
+    "Electronic Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Communication Engineering",
+    "Computer Science And Technology",
+    "Data Sciences",
+    "Cyber Security"
+  ]
+}

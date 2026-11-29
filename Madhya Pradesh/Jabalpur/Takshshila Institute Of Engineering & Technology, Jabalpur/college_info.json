@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641957809",
+  "name": "Takshshila Institute Of Engineering & Technology, Jabalpur",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Sharda Mandir Road, Sharda Chowk, Madan Mahal, Jabalpur (M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Industrial Engineering And Management",
+    "Energy Technology",
+    "Civil Engineering",
+    "Digital Communication",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

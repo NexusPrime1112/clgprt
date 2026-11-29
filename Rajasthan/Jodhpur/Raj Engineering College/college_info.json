@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638529076",
+  "name": "Raj Engineering College",
+  "state": "Rajasthan",
+  "city": "Jodhpur",
+  "address": "Vil & Post Bawarla,",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering"
+  ]
+}

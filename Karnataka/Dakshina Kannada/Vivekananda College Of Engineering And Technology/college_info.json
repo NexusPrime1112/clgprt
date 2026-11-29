@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642367276",
+  "name": "Vivekananda College Of Engineering And Technology",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Neharu Nagara Puttur Taluk Dakshina Kannada Karnataka 574203",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

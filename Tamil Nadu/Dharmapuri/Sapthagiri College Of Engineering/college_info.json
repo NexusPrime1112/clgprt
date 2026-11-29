@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641327853",
+  "name": "Sapthagiri College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Dharmapuri",
+  "address": "N H - 7 Krishnagiri Main Road, Palacode Taluk Periyanahalli Village & Post Dharmapuri District Pin Code : 635 205 Tamil Nadu India",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Power Systems Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

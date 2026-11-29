@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638518271",
+  "name": "Government Engineering College Daman",
+  "state": "Daman And Diu",
+  "city": "Daman",
+  "address": "Varkund, Mota Faliya, Nani Daman",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Computer Engineering"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643055957",
+  "name": "Dr Samuel George Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "Post Box No:9 Markapur(Po & Md) Prakasam(Dt)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Power Electronics",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Digital Electronics And Communication Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44640388497",
+  "name": "M.A.M. College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Trichy-Chennai Trunk Road, Siruganur, Tiruchirappalli, Tamilnadu - 621105",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Manufacturing Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Electronics & Communication Engg",
+    "Electronics And Instrumentation Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Environmental Engineering",
+    "Power Electronics And Drives",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Food Technology",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Biotechnology"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642259119",
+  "name": "Priyadarshini Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Chettiyappanur Village & Post, Vaniyambadi.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

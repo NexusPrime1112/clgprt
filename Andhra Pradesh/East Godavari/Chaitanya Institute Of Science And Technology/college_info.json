@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640791980",
+  "name": "Chaitanya Institute Of Science And Technology",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Madhava Patnam",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Digital Electronics And Communication Systems",
+    "Power Electronics",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

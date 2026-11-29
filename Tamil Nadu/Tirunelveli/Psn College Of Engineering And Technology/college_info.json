@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44640130350",
+  "name": "Psn College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Melathediyoor, Palayamkottai Taluk, Tirunelveli District, Pincode - 627152",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Marine Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Embedded Systems Technologies",
+    "Applied Electronics",
+    "Communication Systems",
+    "Mechanical And Automation Engineering",
+    "Cryogenic Engineering",
+    "Avionics",
+    "Biomedical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

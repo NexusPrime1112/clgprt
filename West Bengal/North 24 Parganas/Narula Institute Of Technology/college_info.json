@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641713339",
+  "name": "Narula Institute Of Technology",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "81, Nilgunj Road, Agarpara, Kolkata-109",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Power Systems",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Electronics And Computer Science",
+    "Computer Science And Engineering",
+    "Master Of Computer Applications",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Geotechnical Engineering",
+    "Computer Science And Business Systems",
+    "Computer Science And Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

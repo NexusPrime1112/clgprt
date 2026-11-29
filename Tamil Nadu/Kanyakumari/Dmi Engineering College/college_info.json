@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640736179",
+  "name": "Dmi Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Kumarapuram Road, Aralvaimozhi, Kanyakumari Dist-629301",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

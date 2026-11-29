@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639793586",
+  "name": "Info Institute Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "S F No.194-200, N.H.209, Sathy Road, Sarakarsamakulam, Kovilpalayam, Coimbatore-641107.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

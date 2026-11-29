@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640586918",
+  "name": "Pacific School Of Engineering",
+  "state": "Gujarat",
+  "city": "Surat",
+  "address": "Plot No.: 87, 91, 92, 96, Sanki, Palsana, Surat",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Chemical Engineering",
+    "Computer Engineering"
+  ]
+}

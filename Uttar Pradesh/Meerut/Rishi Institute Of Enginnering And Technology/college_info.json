@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642324220",
+  "name": "Rishi Institute Of Enginnering And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "Delhi-Dehradun Bypass Road, Partapur, Meerut-250103",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering"
+  ]
+}

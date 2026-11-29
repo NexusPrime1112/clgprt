@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642814541",
+  "name": "Guru Nanak Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Khasara No. 94, Mouza Dahegaon, Kalmeshwar Road, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Vlsi",
+    "Cad/Cam",
+    "Transportation Engineering"
+  ]
+}

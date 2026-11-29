@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643396991",
+  "name": "Gandhi Institute Of Technology And Management (Gitam)",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Saraswati Vihar, At- Gramadiha, P.O- Gangapada, Via- Janala, Bhubaneswar, Dist- Khorda, State- Orissa, Pin- 752054",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Environmental Engineering",
+    "Structural Engineering"
+  ]
+}

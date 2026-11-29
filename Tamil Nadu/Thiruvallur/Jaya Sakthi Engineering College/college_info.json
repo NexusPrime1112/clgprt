@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642441638",
+  "name": "Jaya Sakthi Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "St.Mary'S Nagar,Thiruninravur,(Near Avadi), Chennai-602 024",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Pharmaceutical Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Biotechnology"
+  ]
+}

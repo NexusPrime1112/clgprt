@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642999972",
+  "name": "K.L.N.College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Sivaganga",
+  "address": "Madurai - Nedunkulam Road Pottapalayam-630611 Sivagangai District Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Power Systems Engineering",
+    "Communication Systems",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Networks)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

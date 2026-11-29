@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643610204",
+  "name": "Dr. Vrk Womens College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Aziz Nagar,Moinabad, Ranga Reddy Dist- 500075",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

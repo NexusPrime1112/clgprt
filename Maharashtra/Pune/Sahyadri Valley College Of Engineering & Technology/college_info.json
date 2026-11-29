@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641546659",
+  "name": "Sahyadri Valley College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "At Gat No.1941, Rajuri, Taluka: Junner",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science"
+  ]
+}

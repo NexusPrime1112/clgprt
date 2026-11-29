@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641831514",
+  "name": "Annai College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Anakudi Road, Kovilacheri, Kumbakonam, Thanjavur - District, Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Construction Engineerng And Management",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

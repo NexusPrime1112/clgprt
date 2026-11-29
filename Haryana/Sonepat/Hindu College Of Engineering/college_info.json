@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641901295",
+  "name": "Hindu College Of Engineering",
+  "state": "Haryana",
+  "city": "Sonepat",
+  "address": "Industrial Area, Sonepat",
+  "institution_type": "Private-Self Financing",
+  "university": "Deenbandhu Chhotu Ram University Of Science And Technology, Murthal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Communications Engineering",
+    "Power Systems"
+  ]
+}

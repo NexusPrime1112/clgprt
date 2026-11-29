@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641198627",
+  "name": "Guru Gobind Singh College Of Engineering And Research Centre, Nashik",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "Khalsa Educational Complex, Guru Gobind Singh Marg, Nashik",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Automation And Robotics",
+    "Artificial Intelligence And Data Science"
+  ]
+}

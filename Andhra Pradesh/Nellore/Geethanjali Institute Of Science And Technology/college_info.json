@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642631596",
+  "name": "Geethanjali Institute Of Science And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Nellore",
+  "address": "3Rd Mile, Nellore Bombay Highway, Gangavaram (Vill. & Post), Kovur (Mandal), Spsr Nellore District",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Embedded System And Vlsi Design"
+  ]
+}

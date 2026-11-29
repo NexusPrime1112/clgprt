@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639934036",
+  "name": "Aaa College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "Amathur Village",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering"
+  ]
+}

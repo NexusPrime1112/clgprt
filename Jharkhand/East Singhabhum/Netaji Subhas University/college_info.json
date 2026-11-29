@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44637340252",
+  "name": "Netaji Subhas University",
+  "state": "Jharkhand",
+  "city": "East Singhabhum",
+  "address": "Pokhari, Near Bhilai Pahadi",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Civil Engineering",
+    "Computer Science",
+    "Mechanical Engineering",
+    "Electronics And Communication Engineering",
+    "Mining Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Power Electronics And Power Systems",
+    "Civil (Structural Engineering)",
+    "Metallurgical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Mechanical Engineering (Thermal Engineering)",
+    "Computer Science And Engineering (Networks)",
+    "Civil Engineering (Transportation Engineering)",
+    "Civil Engineering (Environmental Engineering)",
+    "Power And Energy System",
+    "Mechanical Engineering (Production)",
+    "Control Systems",
+    "Micro Electronics And Vlsi Technology"
+  ]
+}

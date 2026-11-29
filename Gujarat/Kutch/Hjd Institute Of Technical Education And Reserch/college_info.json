@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638921637",
+  "name": "Hjd Institute Of Technical Education And Reserch",
+  "state": "Gujarat",
+  "city": "Kutch",
+  "address": "Kera - Mundra Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil(Structural Engineering)",
+    "Computer Engineering(Software Engineering)",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Mechanical Cad/Cam"
+  ]
+}

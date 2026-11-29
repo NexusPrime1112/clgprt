@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641737298",
+  "name": "Malwa Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Nipania Bypass Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Power Electronics",
+    "Automobile Engineering",
+    "Cad/Cam Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

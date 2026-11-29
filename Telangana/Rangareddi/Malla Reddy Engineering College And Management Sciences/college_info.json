@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642407345",
+  "name": "Malla Reddy Engineering College And Management Sciences",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Kistapur, Hamlet Of Medchal (V&M), Rr District, Andhra Pradesh. Pin: 501401.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

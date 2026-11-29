@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643033435",
+  "name": "Gurukula Institute Of Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Jamujhari, Chhatabar",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering"
+  ]
+}

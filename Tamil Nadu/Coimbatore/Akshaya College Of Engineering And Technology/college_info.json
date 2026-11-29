@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639770026",
+  "name": "Akshaya College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sf No.112/1Cpt,114/1,115/1,116/2C, Bagavathipalayam Road, Kinathukadavu, Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechatronics",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems",
+    "Electrical And Electronics Engineering"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641583348",
+  "name": "Mit Academy Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Alandi(D),Tal-Khed,Dist-Pune",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Chemical Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering (Software Engineering)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Technology"
+  ]
+}

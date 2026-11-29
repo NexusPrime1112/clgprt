@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44638544668",
+  "name": "Jai Shriram Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tiruppur",
+  "address": "Dharapuram Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Applied Electronics",
+    "Fashion Technology",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

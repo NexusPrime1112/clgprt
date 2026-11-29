@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44642395980",
+  "name": "Shivdan Singh Institute Of Technology & Management",
+  "state": "Uttar Pradesh",
+  "city": "Aligarh",
+  "address": "10Th Km Stone Aligarh Mathura Road, Aligarh",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Production Engineering",
+    "Machine Design",
+    "Electronic Circuits And System Design",
+    "Communication And Information Systems",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Biotechnology",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

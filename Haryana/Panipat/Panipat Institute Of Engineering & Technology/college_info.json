@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643738012",
+  "name": "Panipat Institute Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Panipat",
+  "address": "70Km Milestone, Nh-1, Village Pattikalyana, Samalkha",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Textile Engineering",
+    "Information Technology",
+    "Computer Applications",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering(Cyber Security)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

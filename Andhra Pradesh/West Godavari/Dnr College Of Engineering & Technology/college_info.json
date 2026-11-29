@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44638341961",
+  "name": "Dnr College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Dnr College Of Engineering & Technology, Balusumudi,",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Electronics And Communication Systems",
+    "Machine Design",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology"
+  ]
+}

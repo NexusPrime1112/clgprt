@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641410176",
+  "name": "Albertian Institute Of Science And Technology (Aisat)- Technical Campus",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Archbishop Angel Mary Nagar, Cochin University P. O., Kalamassery - Kochi-682022, Kerala.",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Geomechanics And Structures",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

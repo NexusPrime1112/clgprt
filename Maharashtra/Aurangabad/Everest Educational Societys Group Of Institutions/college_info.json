@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643286533",
+  "name": "Everest Educational Societys Group Of Institutions",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "Gut No. 187 & 189 Ohar, Jatwada Road Aurangabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Mechanical-Manufacturing Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44644934739",
+  "name": "Rajkiya Engineering College Mirzapur",
+  "state": "Uttar Pradesh",
+  "city": "Mirzapur",
+  "address": "Sheetla Mandir, Bathua, Rewa Road, Mirzapur",
+  "institution_type": "Government",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Electronics Engineering",
+    "Electrical Engineering"
+  ]
+}

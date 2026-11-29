@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642599796",
+  "name": "Ghousia College Of Engineering",
+  "state": "Karnataka",
+  "city": "Ramanagara",
+  "address": "Bangalore - Mysore Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Manufacturing Science And Engineering",
+    "Power Systems Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Machine Design",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

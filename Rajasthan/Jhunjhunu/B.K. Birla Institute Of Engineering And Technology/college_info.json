@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643376915",
+  "name": "B.K. Birla Institute Of Engineering And Technology",
+  "state": "Rajasthan",
+  "city": "Jhunjhunu",
+  "address": "Bkbiet, Ceeri Road Pilani",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Artificial Intelligence",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication (Vlsi Design)"
+  ]
+}

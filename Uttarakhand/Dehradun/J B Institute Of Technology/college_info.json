@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642599217",
+  "name": "J B Institute Of Technology",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "Nh-72, Village Shankarpur, Chakrata Road, Dehradun",
+  "institution_type": "Private-Self Financing",
+  "university": "Directorate Of Technical Education, Srinagar(Garhwal)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

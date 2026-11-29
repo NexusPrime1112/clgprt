@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641668566",
+  "name": "Techno Bengal Institute Of Technology",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Tech Town, Dhapa Manpur On Basanti Highway, Po-Hadia, Kolkata - 700150",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

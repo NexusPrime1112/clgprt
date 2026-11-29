@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642331587",
+  "name": "Brindavan College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Dwarakanagara, Bagalur Main Road, Yelahanka, Bangalore - 560 063",
+  "institution_type": "Private-Self Financing",
+  "university": "Department Of Technical Education, Bangalore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Master Of Computer Applications",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

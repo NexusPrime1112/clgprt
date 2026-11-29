@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643194395",
+  "name": "Aditya College Of Engineering And Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Survey No. 2/8,2/9 And2/2, Kamakshipura, Sonnenahalli Panchayath, Hesaraghatta Hobli, Yelahanka, Bengaluru North",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Electronics And Computer Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Sciences",
+    "Information Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

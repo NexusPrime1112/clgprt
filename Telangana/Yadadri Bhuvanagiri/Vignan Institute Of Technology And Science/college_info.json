@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643118138",
+  "name": "Vignan Institute Of Technology And Science",
+  "state": "Telangana",
+  "city": "Yadadri Bhuvanagiri",
+  "address": "Vignan Hills, Deshmukhi , Pochmapally(Mandal), Nalgonda (District), Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Electronics And Instrumentation Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Electrical Drives",
+    "Civil Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

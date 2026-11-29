@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641705789",
+  "name": "Mohamed Sathak A.J College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "#34,Rajiv Gandhi Road (Omr), It Highway Siruseri, Egattur, Chennai. Pin-603 103",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

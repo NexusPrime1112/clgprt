@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641726308",
+  "name": "Meenakshi Ramaswamy Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Ariyalur",
+  "address": "Mr Kalvi Nagar Thathanur Post Udayarpalayam Tk Ariyalur Dt",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Manufacturing Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Master Of Computer Applications",
+    "Communication Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Agricultural Engineering",
+    "Biomedical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641953990",
+  "name": "Sasurie College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruppur",
+  "address": "Vijayamangalam Tiruppur - 638 056",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

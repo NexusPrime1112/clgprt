@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638101459",
+  "name": "Rajdhani Engineering College",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Rohini Nahar Phase-I, Sanganer Renwal Road, Jaipur-303904",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence )"
+  ]
+}

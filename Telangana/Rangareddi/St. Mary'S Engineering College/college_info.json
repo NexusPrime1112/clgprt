@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642480485",
+  "name": "St. Mary'S Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Near Ramoji Film City, Behind Mount Opera, Deshmukhi (V), Pochampally (M), Nalgonda (Dt.) & Batasingaram (V), Hayathnagar (M), Nalgonda Dist. Under Hmda",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Mba (Artificial Intelligence And Data Science)"
+  ]
+}

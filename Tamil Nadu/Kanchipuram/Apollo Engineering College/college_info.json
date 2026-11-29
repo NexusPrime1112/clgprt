@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641700733",
+  "name": "Apollo Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Mevaloorkuppam, Valarpuram Post, Sriperumbudur Taluk, Kanchipuram District, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Aeronautical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

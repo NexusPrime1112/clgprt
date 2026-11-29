@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44753132324",
+  "name": "Dr.Mgreri Off Campus",
+  "state": "Tamil Nadu",
+  "city": "Tiruvannamalai",
+  "address": "Irumbedu, Arni",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai)",
+    "Mechanical Engineering"
+  ]
+}

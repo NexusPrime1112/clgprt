@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641727026",
+  "name": "Mnsk College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Dhakshinapuram Village Vallathirakkottai (Post) Alangudi Taluk Pudukkottai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agricultural Engineering"
+  ]
+}

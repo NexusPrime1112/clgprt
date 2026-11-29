@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641124775",
+  "name": "Indra Ganesan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Madurai Main Road, Manikandam, Tiruchirappalli 620012",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Agricultural Engineering",
+    "Biomedical Engineering"
+  ]
+}

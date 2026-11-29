@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44638819813",
+  "name": "Rajasthan Engineering College",
+  "state": "Rajasthan",
+  "city": "Dausa",
+  "address": "Somnath Nagar, Ganeshpura Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering"
+  ]
+}

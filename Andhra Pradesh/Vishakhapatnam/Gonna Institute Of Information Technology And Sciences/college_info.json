@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642721429",
+  "name": "Gonna Institute Of Information Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Ward No:-56, Gonnavani Palem, Aganampudi, Visakhapatnam.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Power Electronics",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Vlsi System Design"
+  ]
+}

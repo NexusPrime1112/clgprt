@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44806850883",
+  "name": "Kmct Institute Of Engineering And Management",
+  "state": "Kerala",
+  "city": "Malappuram",
+  "address": "Valamboor, Angadipuram, Perinthalmanna, Malappuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Communication Engineering"
+  ]
+}

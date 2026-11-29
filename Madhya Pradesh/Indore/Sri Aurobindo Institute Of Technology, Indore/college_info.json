@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642459949",
+  "name": "Sri Aurobindo Institute Of Technology, Indore",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Indore-Ujjain Highway, Near Mr-10 Crossing, Gram Bhavarasla",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

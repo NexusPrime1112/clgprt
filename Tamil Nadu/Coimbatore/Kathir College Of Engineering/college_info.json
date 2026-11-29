@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639335976",
+  "name": "Kathir College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Wisdom Tree, Avinashi Road, Neelambur, Coimbatore - 641 062",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Power Electronics And Drives",
+    "Manufacturing Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer And Communication Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Vlsi Design And Embedded Systems"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642437948",
+  "name": "Mahath Amma Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Ariyur, Mathiyanaloor - Post Annavasal Road, Illupur Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Engineering Design",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Embedded Systems",
+    "Power Systems Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Civil Engineering",
+    "Agriculture Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

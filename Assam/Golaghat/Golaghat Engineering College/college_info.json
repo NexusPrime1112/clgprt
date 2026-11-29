@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44638234893",
+  "name": "Golaghat Engineering College",
+  "state": "Assam",
+  "city": "Golaghat",
+  "address": "Bogorijeng, P.O. Pulibor Bidyapith",
+  "institution_type": "Government",
+  "university": "Assam Science And Technology University, Guwahati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

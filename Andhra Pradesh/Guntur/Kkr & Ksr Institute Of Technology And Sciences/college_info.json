@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642481194",
+  "name": "Kkr & Ksr Institute Of Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "D No:646,647 Vinjanampadu (Village) Vatticherukuru (Mandal) Guntur( Dist) Andhrapradesh Pin:522017",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Vlsi"
+  ]
+}

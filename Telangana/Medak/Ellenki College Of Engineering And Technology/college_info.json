@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641872253",
+  "name": "Ellenki College Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Medak",
+  "address": "Patelguda(V), Nearbhel,Patancheru,Medak,Andhra Pradesh,",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Power Electronics",
+    "Cad Cam",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Technology"
+  ]
+}

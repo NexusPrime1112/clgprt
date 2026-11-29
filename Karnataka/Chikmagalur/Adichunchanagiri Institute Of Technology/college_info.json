@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641664805",
+  "name": "Adichunchanagiri Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Chikmagalur",
+  "address": "Adichunchanagiri Extention, Jyothinagar, Chikmagalur - 577102 Karnataka India",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Structural Engineering",
+    "Digital Electronics And Communication Systems",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

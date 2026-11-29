@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643092383",
+  "name": "Amritsar Group Of Colleges",
+  "state": "Punjab",
+  "city": "Amritsar",
+  "address": "12Km Stone, Amritsar Jalandhar Gt Road, Road, Amritsar",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Computer Engineering"
+  ]
+}

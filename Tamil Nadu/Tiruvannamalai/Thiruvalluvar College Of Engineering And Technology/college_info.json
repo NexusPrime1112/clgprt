@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643025283",
+  "name": "Thiruvalluvar College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruvannamalai",
+  "address": "Arunachal City, Ponnur Hills, Vandavasi - 604 505 Thiruvannamalai District Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Instrumentation Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Computer Applications",
+    "Thermal Engineering",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

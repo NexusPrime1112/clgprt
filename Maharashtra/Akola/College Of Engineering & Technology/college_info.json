@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642265977",
+  "name": "College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Akola",
+  "address": "N.H.No 6, Babhulgaon, Akola",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Information Technology"
+  ]
+}

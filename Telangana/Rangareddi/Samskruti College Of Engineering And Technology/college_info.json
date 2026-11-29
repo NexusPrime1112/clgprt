@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643476614",
+  "name": "Samskruti College Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Kondapur Village, Ghatkesar Mandal R.R.Dist., Pin - 501301",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Information Technology"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641678195",
+  "name": "Ahmedabad Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "Beside Vasantnagar Township Gota Ognaj Road Off Gota Cross Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Automobile Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security )"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643559408",
+  "name": "Pimpri Chinchwad College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Sector No 26,Pradhikaran,Nigadi,Pune 44",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Computer Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Mechanical Engineering Design",
+    "Vlsi And Embedded Systems",
+    "Computational Mechanics (Mechanical Engineering)",
+    "Construction Management",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

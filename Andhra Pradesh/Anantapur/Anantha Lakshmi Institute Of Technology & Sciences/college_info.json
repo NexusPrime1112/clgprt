@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643653235",
+  "name": "Anantha Lakshmi Institute Of Technology & Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Anantapur",
+  "address": "Itikakapalli Near Sk University Itikalapalli, Anantapur",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Power Systems",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Vlsi",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

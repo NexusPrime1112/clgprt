@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642511613",
+  "name": "Arya College Of Engineering",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Sp-40, Riico Industrial Area, Delhi Road, Kukas Jaipur - 302028",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Civil Engineering",
+    "Structural Design",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44638447443",
+  "name": "Annapoorana Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Sankari Main Road, Nh-47, Periaseeragapadi",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Automobile Engineering",
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Biomedical Engineering"
+  ]
+}

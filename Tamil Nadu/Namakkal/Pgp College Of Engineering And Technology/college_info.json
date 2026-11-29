@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643138621",
+  "name": "Pgp College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Nh 7, Namakkal - Karur Main Road, Paramathi Velur, Namakkal.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics And Drives",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Engineering Design",
+    "Masters In Computer Applications",
+    "Communication Systems",
+    "Vlsi Design",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Industrial Safety And Engineering"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44640417086",
+  "name": "Azmet Institute Of Technology",
+  "state": "Bihar",
+  "city": "Kishanganj",
+  "address": "Zafarnagar, Anarkali Kishangunj",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering"
+  ]
+}

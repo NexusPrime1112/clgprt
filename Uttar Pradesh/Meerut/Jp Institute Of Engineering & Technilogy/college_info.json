@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643258131",
+  "name": "Jp Institute Of Engineering & Technilogy",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "Salarpur, Jalalpur Mawana Road, Meerut Pin-250001",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering"
+  ]
+}

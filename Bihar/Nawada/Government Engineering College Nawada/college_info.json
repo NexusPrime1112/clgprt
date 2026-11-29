@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638138017",
+  "name": "Government Engineering College Nawada",
+  "state": "Bihar",
+  "city": "Nawada",
+  "address": "Campus Of Govt. Polytechnic Nawada, At- Khanwan, P.S.- Narhat, Nawada",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering"
+  ]
+}

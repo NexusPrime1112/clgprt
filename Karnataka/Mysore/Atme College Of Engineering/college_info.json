@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638860190",
+  "name": "Atme College Of Engineering",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Sy.No.1002, Harohalli (Mellahalli)",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "\" Computer Science And Engineering (Data Science)\"",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Design",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

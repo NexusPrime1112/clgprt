@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642918663",
+  "name": "Jayamukhi Institute Of Technological Sciences",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Chennaraopet(Mdl), Moqdumpuram(Vill), Narsampet,Warangal(Dist) Andhrapradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Software Engineering",
+    "Vlsi Design",
+    "Embedded Systems",
+    "Power System And Control Automation",
+    "Cad/Cam",
+    "Civil Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Information Technology"
+  ]
+}

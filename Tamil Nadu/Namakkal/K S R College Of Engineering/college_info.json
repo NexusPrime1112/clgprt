@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44642447972",
+  "name": "K S R College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "K S R Kalvinagar, Thokkavadi, Tiruchengode, Namakkal Dist, Tamilnadu-637215.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Construction Engineerng And Management",
+    "Structural Engineering",
+    "Communication Systems",
+    "Industrial Safety And Engineering",
+    "Safety And Fire Engineering",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Electronics And Communications Engineering",
+    "Embedded Systems Technologies",
+    "Cad/Cam",
+    "Biomedical Engineering",
+    "Big Data Analytics",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

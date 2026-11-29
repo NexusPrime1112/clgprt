@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643292038",
+  "name": "Dronacharya College Of Engineering",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Khentawas, Farrukh Nagar, Gurgaon -123506",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electronics And Computer Engineering",
+    "Computer Science And Information Technology",
+    "Information Technology",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Robotics And Automation"
+  ]
+}

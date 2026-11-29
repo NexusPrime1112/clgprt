@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642916143",
+  "name": "Angel College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruppur",
+  "address": "Angel College Of Engineering And Technology P.K. Palayam, Ugayanur Village, Dharapuram Main Road, Tirupur",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Engineering Design",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Fashion Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Embedded Systems"
+  ]
+}

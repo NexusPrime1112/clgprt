@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642075182",
+  "name": "Aditya Institute Of Technology And Management",
+  "state": "Andhra Pradesh",
+  "city": "Srikakulam",
+  "address": "K.Kotturu (Vill) Tekkali - 532 201 Srikakulam (Dist) Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Vlsi System Design",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Integrated Manufacturing",
+    "Power Systems And Power Electronics",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

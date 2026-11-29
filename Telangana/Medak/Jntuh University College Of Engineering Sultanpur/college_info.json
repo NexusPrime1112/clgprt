@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638313111",
+  "name": "Jntuh University College Of Engineering Sultanpur",
+  "state": "Telangana",
+  "city": "Medak",
+  "address": "Sultanpur Village Pulkal Mandal Sangareddy District Telangana State",
+  "institution_type": "Government",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics And Artificial Intelligence",
+    "Vlsi System Design",
+    "Artificial Intelligence And Data Science",
+    "Cyber Security"
+  ]
+}

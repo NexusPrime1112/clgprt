@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44637346046",
+  "name": "Institute Of Management And Planning And Advanced Computer Training",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "Lanka Kachhuara, Alabakshpur, Sampatchak, Gaurichak, Patna",
+  "institution_type": "Private-Self Financing",
+  "university": "Aryabhatta Knowledge University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science",
+    "Artificial Intelligence And Machine Learning",
+    "Civil Engineering",
+    "Information Technology"
+  ]
+}

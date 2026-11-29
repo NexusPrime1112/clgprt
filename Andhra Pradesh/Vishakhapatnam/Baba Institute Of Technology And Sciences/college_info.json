@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643569634",
+  "name": "Baba Institute Of Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "P M Palem, Madhurawada",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Computer Science And Engineering",
+    "Computer Science And Technology",
+    "Cad/Cam",
+    "Power Electronics And Electrical Drives",
+    "Structural Engineering",
+    "Cyber Security",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

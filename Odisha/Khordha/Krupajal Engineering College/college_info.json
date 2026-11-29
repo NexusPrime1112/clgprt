@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643596221",
+  "name": "Krupajal Engineering College",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Pubasasan, Kausalyaganga",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics And Computer Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Heat Power Engineering",
+    "Power Electronics And Drives",
+    "Electronics & Communication Engg",
+    "Computer Science & Technology",
+    "Masters In Computer Applications"
+  ]
+}

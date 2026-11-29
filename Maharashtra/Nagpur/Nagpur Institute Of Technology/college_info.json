@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643334031",
+  "name": "Nagpur Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Survey No. 13/2, Mahurzari, Near Fetari, Katol Road, Nagpur-441501",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

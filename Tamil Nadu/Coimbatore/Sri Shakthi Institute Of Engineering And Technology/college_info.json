@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44641891284",
+  "name": "Sri Shakthi Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sri Shakthi Nagar, L & T By-Pass Road, Chinniyampalayam Post,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Cad/Cam Engineering",
+    "Embedded Systems Technologies",
+    "Agricultural Engineering",
+    "Food Technology",
+    "Biomedical Engineering",
+    "Biotechnology",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Farm Machinery",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642731418",
+  "name": "Rajgad Technical Campus",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No. 237, Dhangwadi, Tal. Bhor, Dist. Pune",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642456984",
+  "name": "Pallavi Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Kuntloor (Village), Hayathnagar(Mandal), Rangareddy(Dist).-501 505",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

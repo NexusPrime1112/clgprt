@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641918781",
+  "name": "Malla Reddy College Of Engineering",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Maisammaguda, Dhulapallypost, Via Hakimpet, Ranga Reddy(Dist)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

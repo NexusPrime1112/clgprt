@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642401904",
+  "name": "College Of Engineering Trikaripur",
+  "state": "Kerala",
+  "city": "Kasaragod",
+  "address": "Cheemeni P O Kasaragod District Pin 671313",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

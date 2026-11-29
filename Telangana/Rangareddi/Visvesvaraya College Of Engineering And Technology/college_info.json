@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643389438",
+  "name": "Visvesvaraya College Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "M.P.Patelguda(Village),Ibrahimpatnam(Mandal), Rangareddy District,Andhrapradesh -501510.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Information Technology",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

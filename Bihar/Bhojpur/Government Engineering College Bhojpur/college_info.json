@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638137526",
+  "name": "Government Engineering College Bhojpur",
+  "state": "Bihar",
+  "city": "Bhojpur",
+  "address": "Government Engineering College Bhojpur, South East Ramna Road, Near Maharaja College, Ara - 802301",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering"
+  ]
+}

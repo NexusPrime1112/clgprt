@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643402742",
+  "name": "Netaji Subhas Institute Of Technology",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "At + Po: Amhara, Bihta, Patna",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering"
+  ]
+}

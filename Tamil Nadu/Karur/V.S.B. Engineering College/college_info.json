@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44641808895",
+  "name": "V.S.B. Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Karur",
+  "address": "N.H.67 Covai Road, Karudayampalayam (Village & Post), Aravakurichi (Tk) Karur - 639 111. Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Applied Electronics",
+    "Power Systems Engineering",
+    "Biomedical Engineering",
+    "Chemical Engineering",
+    "Biotechnology",
+    "Artificial Intelligence And Data Science",
+    "Computer And Communication Engineering",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

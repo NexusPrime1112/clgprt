@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643043828",
+  "name": "Guru Nanak Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Khanapur, Manchal Mandal, Ibrahimpatnam,",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

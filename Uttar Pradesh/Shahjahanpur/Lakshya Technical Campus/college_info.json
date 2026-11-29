@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640931208",
+  "name": "Lakshya Technical Campus",
+  "state": "Uttar Pradesh",
+  "city": "Shahjahanpur",
+  "address": "Powayan Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering"
+  ]
+}

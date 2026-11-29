@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44642010085",
+  "name": "Puducherry Technological University",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "Pillaichavadi, Puducherry - 605014",
+  "institution_type": "Government",
+  "university": "Puducherry Technological University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Chemical Engineering",
+    "Information Technology",
+    "Environmental Engineering",
+    "Energy Technology",
+    "Product Design And Manufacturing",
+    "Information Security",
+    "Electronics And Communications Engineering",
+    "Wireless Communications",
+    "Data Science",
+    "Electrical Drives And Control",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Internet Of Things",
+    "Instrumentation Engineering",
+    "Mechatronics"
+  ]
+}

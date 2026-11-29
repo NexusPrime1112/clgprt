@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643500608",
+  "name": "University College Of Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Osmania University, Hyderabad",
+  "institution_type": "Govt aided",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Food Processing Technology",
+    "Apparel Technology",
+    "Chemical Engineering",
+    "Food Technology",
+    "Textile Technology",
+    "Biotechnology And Biochemical Engineering",
+    "Chemical Reaction Engineering",
+    "Plant Design",
+    "Process Dynamics And Control",
+    "Chemical Technology",
+    "Material Science And Technology",
+    "Environmental Engineering"
+  ]
+}

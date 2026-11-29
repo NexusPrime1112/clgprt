@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638220187",
+  "name": "Government Engineering College Sheohar",
+  "state": "Bihar",
+  "city": "Sheohar",
+  "address": "Temporary Campus, Government Polytechnic Sheohar,Post - Chamampur, P.S - Piparahi District - Sheohar(843329), Bihar",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Civil Engineering With Computer Application"
+  ]
+}

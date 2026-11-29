@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642827622",
+  "name": "Prakasam Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "O.V Road Kandukur Prakasam District Andhra Pradesh-523105",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Vlsi And Embedded Systems",
+    "Electrical And Electronics Engineering",
+    "Power Electronics",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

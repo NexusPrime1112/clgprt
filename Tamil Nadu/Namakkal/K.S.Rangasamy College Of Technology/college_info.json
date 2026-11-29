@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643123315",
+  "name": "K.S.Rangasamy College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "K.S.R Kalvi Nagar, Thokkavadi, Tiruchengode Tk, 637 215.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Mechatronics Engineering",
+    "Textile Technology",
+    "Vlsi Design",
+    "Industrial Sefty & Engineering",
+    "Nano Science And Technology",
+    "Structural Engineering",
+    "Biotechnology",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Food Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Data Sciences",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

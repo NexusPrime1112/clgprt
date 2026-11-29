@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642476853",
+  "name": "Snd College Of Engineering & Research Center, Babhulgaon",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "A/P Babhulgaon Tal. Yeola Dist. Nashik State Maharashtra Pin Code-423401",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Design Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Electrical Power Systems",
+    "Structural Engineering",
+    "Mechatronics Engineering",
+    "Electronics And Computer Engineering"
+  ]
+}

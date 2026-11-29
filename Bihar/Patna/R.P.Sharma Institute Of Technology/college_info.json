@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643272634",
+  "name": "R.P.Sharma Institute Of Technology",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "Raghunath Ph West Bailey Road Danapur Patna",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering"
+  ]
+}

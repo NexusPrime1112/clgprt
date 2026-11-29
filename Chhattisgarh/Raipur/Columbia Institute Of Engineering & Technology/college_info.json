@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643472226",
+  "name": "Columbia Institute Of Engineering & Technology",
+  "state": "Chhattisgarh",
+  "city": "Raipur",
+  "address": "Bhurkoni Village - Tekari, Near- Vidhansabha",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Data Sciences",
+    "Artificial Intelligence (Ai)"
+  ]
+}

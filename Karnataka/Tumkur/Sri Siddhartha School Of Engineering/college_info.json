@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642976525",
+  "name": "Sri Siddhartha School Of Engineering",
+  "state": "Karnataka",
+  "city": "Tumkur",
+  "address": "Nh-4, Kesaramadu Post, Kyathasandra,",
+  "institution_type": "Private-Self Financing",
+  "university": "Department Of Technical Education, Bangalore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security",
+    "Data Sciences"
+  ]
+}

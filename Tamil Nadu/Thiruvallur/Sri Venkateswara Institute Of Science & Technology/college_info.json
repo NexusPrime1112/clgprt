@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642892497",
+  "name": "Sri Venkateswara Institute Of Science & Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Kolundhalur, Thiruvallur Taluk & District, Tamil Nadu State",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Computer Science & Engineering",
+    "Cad/Cam",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

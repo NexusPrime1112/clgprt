@@ -1,0 +1,14 @@
+{
+  "aicte_id": "1-44640724224",
+  "name": "School Of Data Science And Forecasting",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Takshashila Parisar Khandwa Road",
+  "institution_type": "Government",
+  "university": "Devi Ahilya Vishwavidyalaya, Indore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Data Science",
+    "Big Data Analytics"
+  ]
+}

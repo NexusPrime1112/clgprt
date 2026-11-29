@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643475933",
+  "name": "Government Engineering College Bilaspur",
+  "state": "Chhattisgarh",
+  "city": "Bilaspur",
+  "address": "Government Engineering College Koni, Bilaspur (C.G.)495009",
+  "institution_type": "Government",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Mining Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Thermal Engineering"
+  ]
+}

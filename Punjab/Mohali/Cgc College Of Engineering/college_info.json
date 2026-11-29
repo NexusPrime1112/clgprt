@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639746884",
+  "name": "Cgc College Of Engineering",
+  "state": "Punjab",
+  "city": "Mohali",
+  "address": "V.P.O. Landran, Distt. Mohali.",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Computer Engineering"
+  ]
+}

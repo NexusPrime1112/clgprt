@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642404007",
+  "name": "Cmr College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Kandlakoya Village, Medchal Mandal, R.R District, Hyderabad - 501 401.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Embedded Systems",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Power Electronics",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

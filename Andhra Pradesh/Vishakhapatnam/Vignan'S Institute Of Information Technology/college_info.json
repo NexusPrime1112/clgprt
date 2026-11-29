@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44642904747",
+  "name": "Vignan'S Institute Of Information Technology",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Vignan'S Institute Of Information Technology, Beside Vsez, Duvvada, Vepz (Post), Gajuwaka, Visakhapatnam-530049.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power And Industrial Drives",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Vlsi And Embedded Systems",
+    "Machine Design",
+    "Electronics And Computer Engineering",
+    "Transportation Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

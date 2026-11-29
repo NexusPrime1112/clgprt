@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639581909",
+  "name": "Disha Institute Of Management And Technology (Be)",
+  "state": "Chhattisgarh",
+  "city": "Raipur",
+  "address": "Satya Vihar Vidhansabha-Chandrakhuri Marg (Mandir Hasaud) Vill-Pacheda, Teh-Arang, Dist- Raipur (C.G.) Pin No-492101.",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechatronics",
+    "Electrical Devices And Power Systems",
+    "Vlsi And Embedded Systems Design",
+    "Information Security",
+    "Civil Engineering",
+    "Production Engineering",
+    "Environmental Engineering"
+  ]
+}

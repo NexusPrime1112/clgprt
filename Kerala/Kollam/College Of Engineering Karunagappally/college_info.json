@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643125205",
+  "name": "College Of Engineering Karunagappally",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Thodiyoor P.O, Karunagappally",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

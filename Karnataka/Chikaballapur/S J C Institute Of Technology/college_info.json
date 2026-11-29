@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643497720",
+  "name": "S J C Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Chikaballapur",
+  "address": "P B No. 20, B B Road, Chickballapur, Chickballapur (District)",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvaraya&Nbsp;Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Science And Engineering",
+    "Digital Communications And Networking",
+    "Machine Design",
+    "Structural Engineering",
+    "Aerospace Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Design",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

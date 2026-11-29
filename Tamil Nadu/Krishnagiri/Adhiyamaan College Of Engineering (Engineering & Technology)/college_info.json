@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643362021",
+  "name": "Adhiyamaan College Of Engineering (Engineering & Technology)",
+  "state": "Tamil Nadu",
+  "city": "Krishnagiri",
+  "address": "(Engineering & Technology) Aeri Campus Dr.M.G.R.Nagar, Hosur-635 109 Krishnagiri District Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Biomedical Engineering",
+    "Biotechnology",
+    "Chemical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Power Systems",
+    "Communication Systems",
+    "Design Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Business Systems"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642515299",
+  "name": "The Chanakya University",
+  "state": "Karnataka",
+  "city": "Bangalore Rural",
+  "address": "No.29 Haraluru, Devanahalli Taluk (Near Bengaluru International Airport)",
+  "institution_type": "State Private University",
+  "university": "None",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Artificial Intelligence",
+    "Electrical Engineering And Computer Science",
+    "Electronics Engineering (Vlsi And Embedded System)",
+    "Civil, Construction And Sustainability Engineering",
+    "Mechanical And Aerospace Engineering",
+    "Biotechnology And Bioengineering"
+  ]
+}

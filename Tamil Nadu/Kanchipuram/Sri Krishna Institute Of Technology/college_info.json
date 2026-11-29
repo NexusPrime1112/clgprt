@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642076490",
+  "name": "Sri Krishna Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Navaneedham Nagar Panapakkam Near Padappai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

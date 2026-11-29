@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643049506",
+  "name": "Modern Institute Of Technology & Research Centre",
+  "state": "Rajasthan",
+  "city": "Alwar",
+  "address": "Village- Jharkhera, 6Th Mile Stone, Tijara Road Alwar",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Production Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

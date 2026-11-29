@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642874041",
+  "name": "Government Engineering College, Bharuch",
+  "state": "Gujarat",
+  "city": "Bharuch",
+  "address": "Opp. Govt. Rest House, Nr. Old National Highway No-08 Bholav, Bharuch. ( Gujarat)",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Computer Engineering"
+  ]
+}

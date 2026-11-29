@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642258421",
+  "name": "Vidyalankar Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "Vidyalankar Marg, Antop Hill, Wadala(E)",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Computer Engineering",
+    "Electronics And Computer Science",
+    "Electronics And Telecommunications Engineering",
+    "Biomedical Engineering"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643562325",
+  "name": "Sat Kabir Institute Of Technology & Management",
+  "state": "Haryana",
+  "city": "Jhajjar",
+  "address": "Vill. Ladrawan Teh. Bahadurgarh Distt. Jhajjar-124507 Haryana",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering (Transportation Engineering)",
+    "Civil (Structural Engineering)",
+    "Fire Technology And Safety"
+  ]
+}

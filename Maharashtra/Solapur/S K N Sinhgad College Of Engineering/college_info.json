@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638785051",
+  "name": "S K N Sinhgad College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "At Post Korti, Taluka Pandharpur, Pandharpur - Karad Road, Dist Solapur -413304",
+  "institution_type": "Private-Self Financing",
+  "university": "Solapur University, Solapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Design Engineering",
+    "Electronics Engineering",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

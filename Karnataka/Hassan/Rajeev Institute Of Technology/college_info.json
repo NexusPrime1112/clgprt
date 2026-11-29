@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643479742",
+  "name": "Rajeev Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Hassan",
+  "address": "Plot 1-D(P-1), Growth Centre, Industrial Area, Bangalore Mangalore Bypass Road Hassan-573201 Karnataka",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

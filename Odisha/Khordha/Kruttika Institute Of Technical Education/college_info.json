@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638514330",
+  "name": "Kruttika Institute Of Technical Education",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Ghangapatna",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Applied Electronics And Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg"
+  ]
+}

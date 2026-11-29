@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642103818",
+  "name": "Adhi College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "6, Munu Adhi Nagar, Sankarapuram, Puliambakkam Post, Near Wallajabad, Kancheepuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

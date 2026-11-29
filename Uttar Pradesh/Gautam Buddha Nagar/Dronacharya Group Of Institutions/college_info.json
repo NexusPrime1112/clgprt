@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642809844",
+  "name": "Dronacharya Group Of Institutions",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "B-27, Knowledge Park-Iii, Greater Noida-201308",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics And Computer Engineering",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Electronics And Communication (Vlsi Design)"
+  ]
+}

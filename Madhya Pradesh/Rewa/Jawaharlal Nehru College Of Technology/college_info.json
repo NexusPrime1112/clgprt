@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643455706",
+  "name": "Jawaharlal Nehru College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Rewa",
+  "address": "N.H.-7, Near Bypass Crossing Ratahra, Rewa (M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mining Engineering",
+    "High Voltage And Power Systems Engineering",
+    "Structural Engineering"
+  ]
+}

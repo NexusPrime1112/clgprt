@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639467766",
+  "name": "Jaipur Engineering College",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Sp-43, Riico Industrial Area, Kukas",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Digital Communications",
+    "Production Engineering",
+    "Computer Science",
+    "Power Systems",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642925426",
+  "name": "Oriental College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Thakral Nagar,Raisen Road Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Power Electronics",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Internet Of Things(Iot)",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Structural Engineering"
+  ]
+}

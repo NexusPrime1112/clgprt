@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641842256",
+  "name": "Audisankara College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Nellore",
+  "address": "Northrajupalem(Vill) Ramannapalem Road,Kodavalur(Md) Nellore Dt.,A.P - 524366",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638430738",
+  "name": "V V College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "V V Nagar, Arasur Village, Idaichivilai Post, Sathankulam Taluk, Tuticorin District, Tamil Nadu State, Pin - 628656 South India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Power Electronics And Drives",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Cad/Cam",
+    "Applied Electronics",
+    "Artificial Intelligence And Data Science"
+  ]
+}

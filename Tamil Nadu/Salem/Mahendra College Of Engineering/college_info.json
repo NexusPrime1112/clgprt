@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642482371",
+  "name": "Mahendra College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "12Th Km Attur Main Road Minnampalli Salem",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Engineering Design",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

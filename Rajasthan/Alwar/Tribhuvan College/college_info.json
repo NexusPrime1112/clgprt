@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643833437",
+  "name": "Tribhuvan College",
+  "state": "Rajasthan",
+  "city": "Alwar",
+  "address": "Plot No. 203 & 204, Riico New Industrial Complex Majrakath, Neemrana",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Environmental Science And Technology",
+    "Food Technology And Management"
+  ]
+}

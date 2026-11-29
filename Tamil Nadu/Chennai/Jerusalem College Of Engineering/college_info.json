@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44639886518",
+  "name": "Jerusalem College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "Velachery-Tambaram Main Road, Narayanapuram, Pallikkaranai, Chennai-600 100",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Applied Electronics",
+    "Power Electronics And Drives",
+    "Biomedical Engineering",
+    "Construction Engineern And Management",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

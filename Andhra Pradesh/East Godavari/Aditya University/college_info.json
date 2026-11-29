@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44642508677",
+  "name": "Aditya University",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Aditya Engineering College Aditya Nagar, Adb Road, Surampalem, Gandepalli Mandal, East Godavari District, Pin - 533 437, Andhra Pradesh.",
+  "institution_type": "State Private University",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mining Engineering",
+    "Agricultural Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Petroleum Technology",
+    "Masters In Computer Applications",
+    "Vlsi Design",
+    "Power Electronics And Drives",
+    "Structural Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Energy Science And Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

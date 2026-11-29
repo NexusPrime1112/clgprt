@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638345258",
+  "name": "Suryodaya College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Survey No. 117/1 & 117/3 A, Vihirgaon,",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Industrial Iot"
+  ]
+}

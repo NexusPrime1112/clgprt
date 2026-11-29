@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640897759",
+  "name": "Matrusri Engineering College",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "16-1-486, Saidabad, Hyderabad-59",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

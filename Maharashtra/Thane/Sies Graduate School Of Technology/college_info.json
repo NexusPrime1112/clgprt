@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640893125",
+  "name": "Sies Graduate School Of Technology",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Sri Chandrasekarendra Saraswathy Vidyapuram, Sector-V, Nerul, Navi Mumbai",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Electronics And Computer Science",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Information Security"
+  ]
+}

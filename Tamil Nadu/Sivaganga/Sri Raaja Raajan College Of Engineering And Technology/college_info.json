@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638548224",
+  "name": "Sri Raaja Raajan College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Sivaganga",
+  "address": "No:146/4B1,Amaravathi Village,Amaravathypudhur(Post),Karaikudi(Taluk) Sivagangai(District)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Manufacturing Engineering",
+    "Communication Systems"
+  ]
+}

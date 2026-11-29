@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44637281165",
+  "name": "Dr. Bhagat Singh Rai Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Seoni",
+  "address": "Palari Mandla Road Tehsil Seoni District Seoni",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Data Sciences",
+    "Artificial Intelligence And Machine Learning",
+    "Automation And Robotics",
+    "Cyber Security"
+  ]
+}

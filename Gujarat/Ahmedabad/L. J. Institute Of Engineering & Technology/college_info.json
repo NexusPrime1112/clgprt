@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642502034",
+  "name": "L. J. Institute Of Engineering & Technology",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "L.J. Campus, Near Nagdev Kalyan Mandir, Sarkhej- Sanand Circle, Sarkhej - Gandhinagar Highway, Ahmedabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Lok Jagruti Kendra University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil(Structural Engineering)",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Engineering(Software Engineering)",
+    "Cad/Cam",
+    "Robotics And Artificial Intelligence",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

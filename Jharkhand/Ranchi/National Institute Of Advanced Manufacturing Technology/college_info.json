@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638933873",
+  "name": "National Institute Of Advanced Manufacturing Technology",
+  "state": "Jharkhand",
+  "city": "Ranchi",
+  "address": "Hatia, Ranchi",
+  "institution_type": "Govt aided",
+  "university": "Jharkhand University Of Technology, Ranchi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Production And Industrial Engineering",
+    "Metallurgical And Materials Engineering",
+    "Manufacturing Engineering",
+    "Environmental Engineering",
+    "Industrial Metallurgy",
+    "Foundry And Forge Technology",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Material Engineering (Nanotechnology)"
+  ]
+}

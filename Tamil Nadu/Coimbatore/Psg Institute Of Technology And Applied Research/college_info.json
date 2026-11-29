@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640840403",
+  "name": "Psg Institute Of Technology And Applied Research",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Avinashi Road Neelambur Pin - 641062",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Engineering Design",
+    "Instrumentation And Control Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

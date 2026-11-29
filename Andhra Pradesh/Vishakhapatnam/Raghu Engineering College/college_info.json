@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641781434",
+  "name": "Raghu Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Dakamarri Village, Bheemunipatnam Mandal, Visakhapatnam",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded Systems",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Cad Cam",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Power Electronics",
+    "Computer Science And Engineering (Iot)",
+    "Machine Design",
+    "Embedded System And Vlsi",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

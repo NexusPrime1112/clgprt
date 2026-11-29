@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643354465",
+  "name": "Babu Banarasi Das Northern India Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Sector-Ii, Dr. Akhilesh Das Nagar, Faizabad Road,Chinhat",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Digital Communications",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

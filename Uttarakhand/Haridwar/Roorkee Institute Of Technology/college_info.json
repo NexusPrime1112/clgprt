@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642067010",
+  "name": "Roorkee Institute Of Technology",
+  "state": "Uttarakhand",
+  "city": "Haridwar",
+  "address": "Roorkee Institute Of Technology, 8Th Km, Dehradun Road, Puhana, Roorkee Distt. - Haridwar (Uttarakhand) Pin - 247 667",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Structural Engineering And Construction",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

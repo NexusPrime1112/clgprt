@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638460787",
+  "name": "Anna University Regional Campus Coimbatore",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Navavoor, Marudhamalai Road, Somayampalayam, Coimbatore-641046",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

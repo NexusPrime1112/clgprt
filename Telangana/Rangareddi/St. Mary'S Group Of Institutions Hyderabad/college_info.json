@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638725183",
+  "name": "St. Mary'S Group Of Institutions Hyderabad",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Near Ramoji Film City, Behind Mount Opera, Deshmukhi (V), Pochampally (M), Nalgonda (Dt) & Batasingaram (V), Hayathnagar (M), Ranga Reddy District, Greater Hyderabad, Under Hmda",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Artificial Intelligence",
+    "Mba(Artificial Intelligence, Machine Learning And Deep Learning)"
+  ]
+}

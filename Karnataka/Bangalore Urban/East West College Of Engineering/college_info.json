@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640069480",
+  "name": "East West College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "No.13 Sector \"A\", Yelahanka New Town,Yelahanka, Bangalore-560064",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Aeronautical Engineering",
+    "Agriculture Engineering"
+  ]
+}

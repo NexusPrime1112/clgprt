@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638419871",
+  "name": "School Of Information Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "School Of Information Technology, Rajiv Gandhi Proudyogiki Vishwavidyalaya, Airport Bypass Road, Gandhi Nagar ,Bhopal, 462033",
+  "institution_type": "Government",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Data Sciences",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

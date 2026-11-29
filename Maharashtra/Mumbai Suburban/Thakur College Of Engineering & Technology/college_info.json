@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643738773",
+  "name": "Thakur College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Mumbai Suburban",
+  "address": "Shyamnarayan Thakur Marg, Thakur Village, Kandivali ( East ), Mumbai -400101.",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Information Technology",
+    "Communication Technology And Management",
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Electronics And Computer Science",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science & Engineering (Iot )",
+    "Artificial Intelligence And Machine Learning",
+    "Mechanical And Mechatronics Engineering(Additive Manufacturing)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

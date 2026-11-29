@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642779537",
+  "name": "Jaya Prakash Narayan College Of Engineering",
+  "state": "Telangana",
+  "city": "Mahabubnagar",
+  "address": "Near Dharmapur Village Mahabubnagar Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Digital Systems And Computer Electronics",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Cad/Cam"
+  ]
+}

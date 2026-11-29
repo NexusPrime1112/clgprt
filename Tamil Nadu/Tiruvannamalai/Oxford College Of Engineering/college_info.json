@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642577900",
+  "name": "Oxford College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruvannamalai",
+  "address": "Venmani Village, Karaipoondi Post, Polur 606 803",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering"
+  ]
+}

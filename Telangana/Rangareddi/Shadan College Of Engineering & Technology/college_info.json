@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643660890",
+  "name": "Shadan College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Peerancheru, Himayat Sagar Road, Hyderabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Networks And Information Security",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Vlsi",
+    "Embedded Systems",
+    "Civil Engineering",
+    "Cad Cam",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

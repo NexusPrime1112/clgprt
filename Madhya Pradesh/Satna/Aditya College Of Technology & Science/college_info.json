@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640589085",
+  "name": "Aditya College Of Technology & Science",
+  "state": "Madhya Pradesh",
+  "city": "Satna",
+  "address": "95, Mahdeva Road, Sherganj, Satna (M.P.) 485001",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Energy Technology",
+    "Agricultural Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Fire Technology And Safety",
+    "Mining Engineering",
+    "Structural Engineering",
+    "Machine Design",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

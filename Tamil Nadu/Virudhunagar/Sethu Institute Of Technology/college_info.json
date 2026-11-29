@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44639724937",
+  "name": "Sethu Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "Pulloor Kariapatti",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Cad/Cam",
+    "Communication Systems",
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Biotechnology",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Data Sciences"
+  ]
+}

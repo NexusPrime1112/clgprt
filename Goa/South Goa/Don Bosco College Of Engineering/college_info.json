@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641208691",
+  "name": "Don Bosco College Of Engineering",
+  "state": "Goa",
+  "city": "South Goa",
+  "address": "Don Bosco, Fatorda,",
+  "institution_type": "Private-Self Financing",
+  "university": "Goa University, Goa",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Computer Science",
+    "Mechanical Engineering",
+    "Civil Engineering (Computer Aided Structural Engineering)",
+    "Data Sciences"
+  ]
+}

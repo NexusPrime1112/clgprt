@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641001793",
+  "name": "Ganga Institute Of Technology And Management",
+  "state": "Haryana",
+  "city": "Jhajjar",
+  "address": "20 Km Milestone, Jhajjar- Bahadurgarh Road Vill. Kablana, Distt. Jhajjar, Haryana",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Electrical Power Systems",
+    "Machine Design",
+    "Structural Design",
+    "Cyber Forensics And Information Security",
+    "Manufacturing And Automation",
+    "Fire Technology And Safety",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

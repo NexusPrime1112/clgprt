@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638389540",
+  "name": "Shri Ram Group Of Colleges",
+  "state": "Uttar Pradesh",
+  "city": "Muzaffarnagar",
+  "address": "Opp. Almaspur Telephone Exchange, Parikrama Marg, Muzaffarnagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

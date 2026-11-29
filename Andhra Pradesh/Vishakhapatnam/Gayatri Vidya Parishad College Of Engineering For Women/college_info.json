@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640683880",
+  "name": "Gayatri Vidya Parishad College Of Engineering For Women",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Madhurawada Visakhapatnam",
+  "institution_type": "Private-Self Financing",
+  "university": "Andhra University, Visakhapatnam",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

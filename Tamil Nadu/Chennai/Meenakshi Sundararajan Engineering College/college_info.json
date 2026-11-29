@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643567473",
+  "name": "Meenakshi Sundararajan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "C/O I.I.E.T Society No.363, Arcot Road, Kodambakkam, Chennai - 600024 Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Construction Engineern And Management",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Energy Engineering",
+    "Embedded Systems Technologies"
+  ]
+}

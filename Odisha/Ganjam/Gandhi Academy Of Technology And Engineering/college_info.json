@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643179846",
+  "name": "Gandhi Academy Of Technology And Engineering",
+  "state": "Odisha",
+  "city": "Ganjam",
+  "address": "Golanthara Konisi Berhampur Ganjam Odisha",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638119380",
+  "name": "M.G. Institute Of Management & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Gram Khandedev",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Biotechnology",
+    "Electrical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

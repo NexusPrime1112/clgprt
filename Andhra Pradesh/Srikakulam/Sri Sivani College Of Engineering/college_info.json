@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643488072",
+  "name": "Sri Sivani College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Srikakulam",
+  "address": "Chilakapalem Junction,Etcherla Mandal, Srikakulam",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Power Electronics",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641251875",
+  "name": "Stella Mary'S College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Arunthenkanvilai, Azhikal",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Industrial Safety And Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

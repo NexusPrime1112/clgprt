@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641894278",
+  "name": "Balaji Institute Of Technology & Science",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Laknepally (V), Narsampet (M), Dist: Warangal - 506331 (Ap)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Engineering (Software Engineering )",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence",
+    "Embedded Systems",
+    "Electrical Power System"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44753007214",
+  "name": "Zeal College Of Engineering And Research",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gat No. 354/1, Talegaon-Chakan Road, Induri, Tal. Maval, Dist. Pune -410507, Maharashtra, India",
+  "institution_type": "Private-Self Financing",
+  "university": "Savitribai Phule Pune University, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Computer Engineering",
+    "Electronics And Computer Engineering",
+    "Electronics And Telecommunications Engineering"
+  ]
+}

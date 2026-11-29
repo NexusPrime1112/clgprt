@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643105994",
+  "name": "The Assam Royal Global University",
+  "state": "Assam",
+  "city": "Kamrup Metropolitan",
+  "address": "Betkuchi, Opp. Tirupati Balaji Temple, Nh 37, Guwahati 781035",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Mechatronics Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

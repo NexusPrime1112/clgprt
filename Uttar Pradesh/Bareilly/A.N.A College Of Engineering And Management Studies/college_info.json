@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641721247",
+  "name": "A.N.A College Of Engineering And Management Studies",
+  "state": "Uttar Pradesh",
+  "city": "Bareilly",
+  "address": "Village Kurtara , Agras Road, Behind Rubber Factory P.O. Bhitaura Bareilly - 243501 U.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering"
+  ]
+}

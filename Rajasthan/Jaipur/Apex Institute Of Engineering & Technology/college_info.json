@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640546653",
+  "name": "Apex Institute Of Engineering & Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Isi-5, Riico Institutional Area, Sitapura",
+  "institution_type": "Private-Self Financing",
+  "university": "Apex University, Jaipur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Power Systems",
+    "Civil Engineering",
+    "Civil Engineering (Environmental Engineering)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642797451",
+  "name": "Yamuna Institute Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Yamuna Nagar",
+  "address": "Village Gadholi Post Office Gadhola Distt. Yamuna Nagar Haryana Pin- 133103",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Manufacturing Systems Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electric Power System",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence (Ai)"
+  ]
+}

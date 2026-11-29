@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642575823",
+  "name": "Meenakshi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "12, Vembuli Amman Koil Street, West K K Nagar, Chennai - 600 078",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Electronics And Instrumentation Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Applied Electronics",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

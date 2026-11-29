@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640884534",
+  "name": "Annamacharya Institue Of Technology & Sciences",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Piglipur,Batasingaram(Panchayat), Hayathnagar(Mandal),Ranga Reddy(Dist), Hyderabad,Ap, Pin-501512",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical Power Systems",
+    "Power Electronics",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Embedded Systems",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

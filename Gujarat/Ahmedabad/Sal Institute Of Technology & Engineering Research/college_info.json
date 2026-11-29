@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642965002",
+  "name": "Sal Institute Of Technology & Engineering Research",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "Opp. Science Sity, Village : Bhadaj",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering(Software Engineering)",
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Electronics And Communication(Communication System Engineering)",
+    "Mechanical Engineering",
+    "Mechanical Engineering (Thermal Engg)",
+    "Electrical Engineering",
+    "Automobile Engineering",
+    "Civil(Structural Engineering)",
+    "Computer Science & Engineering",
+    "Information And Communication Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

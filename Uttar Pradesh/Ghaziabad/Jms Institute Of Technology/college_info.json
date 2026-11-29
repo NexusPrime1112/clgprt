@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642736246",
+  "name": "Jms Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Bhagwati Knowledge Park, Nh 24, Delhi-Hapur Road, Near Masauri Canal, Masauri, Ghaziabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

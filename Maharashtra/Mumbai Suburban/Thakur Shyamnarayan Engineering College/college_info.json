@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641234414",
+  "name": "Thakur Shyamnarayan Engineering College",
+  "state": "Maharashtra",
+  "city": "Mumbai Suburban",
+  "address": "Thakur Complex, Kandivli (E), Mumbai - 400101",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Mumbai, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics And Computer Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

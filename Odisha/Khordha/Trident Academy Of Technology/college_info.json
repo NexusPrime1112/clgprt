@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44706399207",
+  "name": "Trident Academy Of Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "F2A, Infront Of Infocity, Chandaka Industrial Estate, Chandrasekharpur, Bhubaneswar-751 024",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Biotechnology",
+    "Computer Science And Technology",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Information Technology",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Data Science)",
+    "Environmental Engineering",
+    "Electric Vehicle Technology",
+    "Electronics And Communication (Vlsi Design)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Data Sciences",
+    "Energy And Environmental Engineering"
+  ]
+}

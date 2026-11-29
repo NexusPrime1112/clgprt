@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642783840",
+  "name": "Model Engineering College",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Thrikkakara, Ernakulam, Kerala",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Biomedical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Vlsi And Embedded Systems",
+    "Energy Management",
+    "Mechanical Engineering",
+    "Computer Science And Business Systems",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Data Sciences"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44642824627",
+  "name": "Faculty Of Engineering And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Kanpur Nagar",
+  "address": "G.T. Road, Mandhana,Kanpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rama University, Kanpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Biotechnology"
+  ]
+}

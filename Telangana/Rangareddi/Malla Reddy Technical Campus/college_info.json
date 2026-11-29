@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643268655",
+  "name": "Malla Reddy Technical Campus",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Maisammaguda, Dhulapally, Secunderabad - 500100, Telangana",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Malla Reddy Vishwavidyapeeth, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Biosciences",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Medical Engineering",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

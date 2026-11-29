@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643062644",
+  "name": "Mahaveer Institute Of Science & Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Vyasapuri, Keshavgiri- Post, Bandlaguda,Hyderabad",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Advanced Manufacturing Systems",
+    "Vlsi",
+    "Power Engineering And Energy Systems",
+    "Digital Electronics And Communication Systems",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

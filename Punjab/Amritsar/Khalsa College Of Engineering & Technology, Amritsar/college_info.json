@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639743346",
+  "name": "Khalsa College Of Engineering & Technology, Amritsar",
+  "state": "Punjab",
+  "city": "Amritsar",
+  "address": "Ranjit Avenue, Block-C, Amritsar, Punjab-143001",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg(Industry Integrated)",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Agriculture Engineering"
+  ]
+}

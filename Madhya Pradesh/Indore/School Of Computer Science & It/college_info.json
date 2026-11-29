@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642548598",
+  "name": "School Of Computer Science & It",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "School Of Computer Science, Devi Ahilya University, Khandwa Road, Takshashila Campus, Indore (Mp)-452001",
+  "institution_type": "Government",
+  "university": "Devi Ahilya Vishwavidyalaya, Indore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Software Engineering",
+    "Computer Science",
+    "Computer Networks And Information Security"
+  ]
+}

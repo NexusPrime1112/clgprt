@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643412503",
+  "name": "T.J. Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "Rajiv Gandhi Salai, Karapakkam, Chennai - 97",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Power Systems Engineering",
+    "Engineering Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

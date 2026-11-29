@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642332386",
+  "name": "Dr. D. Y. Patil Institute Of Technology.",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Opposite Hindustan Antibiotics Factory, Sant Tukaram Nagar, Pimpri, Pune. (Maharashtra) Pin-411018",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Computer Engineering",
+    "Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Automation And Robotics"
+  ]
+}

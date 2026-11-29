@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641694825",
+  "name": "Lloyd Institute Of Engineering And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "Plot No-3, Knowledge Park-Ii, Greater Noida, Dist. Gautam Budh Nagar, U.P. 201306",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering"
+  ]
+}

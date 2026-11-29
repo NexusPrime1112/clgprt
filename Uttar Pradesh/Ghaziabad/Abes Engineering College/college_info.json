@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640962355",
+  "name": "Abes Engineering College",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Campus -1, 19Th Km Stone Delhi Hapur By Pass Road N.H.-24 Vijay Nagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electrical And Computer Engineering"
+  ]
+}

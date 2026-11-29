@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643026417",
+  "name": "Shriram College Of Engineering & Management, Banmore",
+  "state": "Madhya Pradesh",
+  "city": "Morena",
+  "address": "National Expressway A.B. Road Banmore Morena Madhya Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Thermal Systems And Design",
+    "Vlsi",
+    "Digital Communication",
+    "System Software",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

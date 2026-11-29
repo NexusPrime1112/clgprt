@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44639559092",
+  "name": "World Institute Of Technology",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "8 K.M, Milestone, N.H.-71 B, Sohna-Palwal Road, Sohna",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

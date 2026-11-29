@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641650676",
+  "name": "Shri Sant Gajanan Maharaj College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Buldhana",
+  "address": "Engineering Campus , Khamgaon Road, Shegaon 444 203 Dist Buldhana Maharashtra",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering (Electronics And Power)",
+    "Information Technology",
+    "Electrical Power System",
+    "Digital Electronics",
+    "Computer Engineering",
+    "Advanced Manufacturing And Mechanical Systems Design"
+  ]
+}

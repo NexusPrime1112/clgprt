@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643122522",
+  "name": "Darshan Institute Of Engineering & Technology",
+  "state": "Gujarat",
+  "city": "Rajkot",
+  "address": "At: Hadala Near Water Sump, Rajkot-Morbi Highway,",
+  "institution_type": "State Private University",
+  "university": "Darshan University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering (Thermal Engg)",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Civil(Structural Engineering)",
+    "Computer Engineering(Software Engineering)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

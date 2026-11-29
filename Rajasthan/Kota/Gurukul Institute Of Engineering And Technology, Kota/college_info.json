@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642624948",
+  "name": "Gurukul Institute Of Engineering And Technology, Kota",
+  "state": "Rajasthan",
+  "city": "Kota",
+  "address": "Ipb - 13, Riico Institutional Area Ranpur, Jhalawar Kota - 325003",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Engineering"
+  ]
+}

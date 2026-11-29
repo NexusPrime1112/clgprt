@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641878650",
+  "name": "Aurora Higher Education And Research Academy (Deemed-To-Be-University) Uppal Campus",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Parvathapur, Uppal, Hyderabad-500039",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "None",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Full Stack Development)",
+    "Cyber Security",
+    "Full Stack Development",
+    "Computer Science And Engineering (Generative Ai)",
+    "Artificial Intelligence And Agentic Ai Engineering",
+    "Artificial Intelligence And Data Engineering"
+  ]
+}

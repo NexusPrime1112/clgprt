@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44637277334",
+  "name": "Visvesvaraya Technological University",
+  "state": "Karnataka",
+  "city": "Gulbarga",
+  "address": "Vtu Cpgs & Regional Office, Kusnoor Road, Kalaburagi",
+  "institution_type": "Government",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Construction Technology",
+    "Master Of Computer Applications",
+    "Electronics And Computer Engineering",
+    "Highway Technology",
+    "Vlsi Design And Embedded Systems",
+    "Artificial Intelligence And Data Science",
+    "Computer Aided Design Of Structures",
+    "Mechanical Engineering"
+  ]
+}

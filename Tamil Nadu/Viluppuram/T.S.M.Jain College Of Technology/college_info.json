@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638846815",
+  "name": "T.S.M.Jain College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Melur Village, Kallakurichi Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Manufacturing Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Construction Engineerng And Management"
+  ]
+}

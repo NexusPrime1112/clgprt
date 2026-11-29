@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641284570",
+  "name": "Sardar Patel College Of Engineering And Technology",
+  "state": "Gujarat",
+  "city": "Anand",
+  "address": "Sardar Patel Education Campus, Vidyanagar-Vadtal Road, Bakrol",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Engineering",
+    "Structural Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg"
+  ]
+}

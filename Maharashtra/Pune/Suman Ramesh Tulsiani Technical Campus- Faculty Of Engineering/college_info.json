@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640438467",
+  "name": "Suman Ramesh Tulsiani Technical Campus- Faculty Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gat No. 81,82,91,92,94,97,99,101,102 & 106(Part)",
+  "institution_type": "Private-Self Financing",
+  "university": "Savitribai Phule Pune University, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Data Science)",
+    "Civil Engineering",
+    "Information Technology",
+    "Mechanical Engineering Design",
+    "Structural Engineering"
+  ]
+}

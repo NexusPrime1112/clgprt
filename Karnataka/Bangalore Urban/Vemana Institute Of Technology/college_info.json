@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642978354",
+  "name": "Vemana Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "#1, Mahayogi Vemana Road, 3Rd Block, Kormangala, Bangalore -560034.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

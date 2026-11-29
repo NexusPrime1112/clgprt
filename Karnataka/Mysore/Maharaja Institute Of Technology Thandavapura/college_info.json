@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638156557",
+  "name": "Maharaja Institute Of Technology Thandavapura",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Thandavapura Villaga On National Highwway Nanjanagud Taluk Mysore District",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Environmental Engineering"
+  ]
+}

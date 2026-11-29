@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643279324",
+  "name": "Oxford Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Pirattiyur",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Vlsi",
+    "Communication Systems",
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Industrial Safety And Engineering",
+    "Embedded Systems Technologies"
+  ]
+}

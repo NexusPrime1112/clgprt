@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643446066",
+  "name": "Swami Devi Dyal Institute Of Engg. & Technology (Ex:Swami Devi Dyal Institute Of Comp & Info. Tech)",
+  "state": "Haryana",
+  "city": "Panchkula",
+  "address": "Vill: Golpura, Teh: Barwala, Distt: Panchkula",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

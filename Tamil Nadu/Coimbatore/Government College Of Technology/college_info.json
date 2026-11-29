@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44641095447",
+  "name": "Government College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Thadagam Road Coimbatore",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Electronics & Communication Engg",
+    "Production Engineering",
+    "Computer Science And Engineering",
+    "Applied Electronics",
+    "Industrial Biotechnology",
+    "Structural Engineering",
+    "Environmental Engineering",
+    "Geotechnical Engineering",
+    "Engineering Design",
+    "Information Technology",
+    "Manufacturing Engineering",
+    "Power Electronics And Drives",
+    "Power Systems Engineering",
+    "Thermal Engineering",
+    "Vlsi Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

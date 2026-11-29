@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640076273",
+  "name": "Jaipur Engineering College And Research Centre",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Sri Ram Ki Nangal, Via-Vatika, Opp. Epip Gate, Tonk Road, Jaipur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

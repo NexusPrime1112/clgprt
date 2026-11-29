@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638405686",
+  "name": "Meerut Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "Nh-58, Baral Partapur, Bypass Road, Meerut-250103 (U.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

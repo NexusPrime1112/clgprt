@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641327304",
+  "name": "Neotech Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Vadodara",
+  "address": "At & Post:Virod Ta:Vadodara, Dist: Vadodara",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

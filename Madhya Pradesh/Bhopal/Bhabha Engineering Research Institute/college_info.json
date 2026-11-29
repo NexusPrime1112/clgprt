@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641825895",
+  "name": "Bhabha Engineering Research Institute",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Nh-12, Hoshangabad Road, Near Misrod, Vill-Jatkhedi,Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Bhabha University, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Digital Communications",
+    "Computer Science & Engineering",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Systems",
+    "Vlsi Design"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44643651977",
+  "name": "Yeshwantrao Chavan College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Wanadongri, Hingna Road, Nagpur - 441 110",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Technology",
+    "Information Technology",
+    "Structural Engineering",
+    "Automation And Robotics",
+    "Integrated Power Systems",
+    "Data Sciences",
+    "Vlsi Design",
+    "Environmental Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Iot)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

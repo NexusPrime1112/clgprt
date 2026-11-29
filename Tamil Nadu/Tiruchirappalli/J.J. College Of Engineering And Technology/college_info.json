@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643716381",
+  "name": "J.J. College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Ammapettai, Poolankulathupatti Post,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Power Systems",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

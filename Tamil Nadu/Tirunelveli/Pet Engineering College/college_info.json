@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643388167",
+  "name": "Pet Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Thiruchendur Road Vallioor",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Communication Systems",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

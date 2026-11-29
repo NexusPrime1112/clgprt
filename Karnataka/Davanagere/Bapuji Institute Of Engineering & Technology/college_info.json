@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44642680883",
+  "name": "Bapuji Institute Of Engineering & Technology",
+  "state": "Karnataka",
+  "city": "Davanagere",
+  "address": "Bapuji Institute Of Engineering & Technology P.B. No.325, Shamanur Road Davangere-577 004 Karnataka - India",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Textile Technology",
+    "Chemical Engineering",
+    "Information Science And Engineering",
+    "Biotechnology",
+    "Environmental Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Business Systems",
+    "Computer Science And Design",
+    "Artificial Intelligence And Machine Learning",
+    "Iot And Sensor Systems",
+    "Cyber Security",
+    "Artificial Intelligence And Data Science"
+  ]
+}

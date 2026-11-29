@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44638240465",
+  "name": "Surya Group Of Institutions",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Nh-45,Gst Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Construction Engineerng And Management",
+    "Automobile Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Aeronautical Engineering",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Agricultural Engineering"
+  ]
+}

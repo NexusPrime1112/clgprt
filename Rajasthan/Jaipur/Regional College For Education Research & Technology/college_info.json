@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642412340",
+  "name": "Regional College For Education Research & Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Isi-17, Institutional Area Sitapura, Jaipur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Production Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Digital Communication",
+    "Power Systems",
+    "Civil Engineering"
+  ]
+}

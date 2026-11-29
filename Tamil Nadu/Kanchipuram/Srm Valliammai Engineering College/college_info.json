@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44640598723",
+  "name": "Srm Valliammai Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Srm Nagar Kattankulathur Chengalpattu Kancheepuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Power Systems Engineering",
+    "Control And Instrumentation",
+    "Communication Systems",
+    "Structural Engineering",
+    "Agricultural Engineering",
+    "Medical Electronics",
+    "Industrial Safety",
+    "Cyber Security",
+    "Artificial Intelligence And Data Science",
+    "Data Science"
+  ]
+}

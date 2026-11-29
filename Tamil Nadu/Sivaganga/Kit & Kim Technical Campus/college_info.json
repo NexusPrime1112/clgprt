@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641151188",
+  "name": "Kit & Kim Technical Campus",
+  "state": "Tamil Nadu",
+  "city": "Sivaganga",
+  "address": "Keeranipatti Village, Thalakkavur Panchayat, Karaikudi",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Manufacturing Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Power Electronics And Drives",
+    "Agriculture Engineering",
+    "Artificial Intelligence And Data Science",
+    "Fashion Technology",
+    "Computer Science And Engineering"
+  ]
+}

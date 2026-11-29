@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640952574",
+  "name": "Bhagalpur College Of Engineering , Bhagalpur",
+  "state": "Bihar",
+  "city": "Bhagalpur",
+  "address": "P.O Sabour Dist:Bhagalpur",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Micro Electronics And Vlsi Technology",
+    "Power Systems",
+    "Thermal Engineering",
+    "Manufacturing Technology"
+  ]
+}

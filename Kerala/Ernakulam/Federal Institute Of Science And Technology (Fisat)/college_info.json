@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640188039",
+  "name": "Federal Institute Of Science And Technology (Fisat)",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Hormis Nagar, Mookkannoor P.O, Angamaly",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Vlsi And Embedded Systems",
+    "Civil Engineering",
+    "Power Electronics And Power Systems",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Design",
+    "Artificial Intelligence And Data Science",
+    "Renewable Energy"
+  ]
+}

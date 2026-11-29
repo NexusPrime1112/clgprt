@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642357901",
+  "name": "Srinivasa Institute Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Nh 214, Kakinada-Amalapuram Road, Cheyyeru Village, Katrenikona Mandal, Amalapuram-533222",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

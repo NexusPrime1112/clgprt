@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643653934",
+  "name": "Kodada Institute Of Technology & Science For Women",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "Near: Ranganigudi, Ananthagiri Road, Kodad, Nalgonda Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Power Systems",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Vlsi",
+    "Power Electronics And Machine Drives",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44638754049",
+  "name": "Peri Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Mannivakkam, Tambaram, Chennai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Applied Electronics",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Design"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44638920040",
+  "name": "Periyar Maniammai Institute Of Science And Technology Pmist",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Periyar Nagar Vallam",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aerospace Engineering",
+    "Civil Engineering",
+    "Biotechnology",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Master Of Computer Applications",
+    "Nano Technology",
+    "Wireless Communications",
+    "Civil Environmental Engineering",
+    "Renewable Energy",
+    "Power Electronics And Drives",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

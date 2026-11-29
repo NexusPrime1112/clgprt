@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642785151",
+  "name": "Coorg Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Coorg",
+  "address": "Post Box No.11",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

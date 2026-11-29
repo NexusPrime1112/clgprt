@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641214719",
+  "name": "Tezpur University",
+  "state": "Assam",
+  "city": "Sonitpur",
+  "address": "Napaam Tezpur - 784 028 District : Sonitpur Assam, India",
+  "institution_type": "Central University",
+  "university": "Tezpur University, Tezpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electronics Design And Technology",
+    "Energy Technology",
+    "Bio Electronics",
+    "Food Engineering And Technology",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Data Sciences",
+    "Semiconductor Technology",
+    "Solar Energy Engineering"
+  ]
+}

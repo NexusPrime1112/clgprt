@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643640556",
+  "name": "Vignana Bharathi Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Aushapur Village, Ghatkesar Mandal, Ranga Reddy District, Pin - 501 301",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Communication Systems",
+    "Electrical Power Systems",
+    "Power Electronics And Drives",
+    "Structural Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

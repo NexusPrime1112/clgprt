@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643430568",
+  "name": "Aditya Engineering College",
+  "state": "Maharashtra",
+  "city": "Beed",
+  "address": "Telgaon Road Beed",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Cad/Cam",
+    "Software Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

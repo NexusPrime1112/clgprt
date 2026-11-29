@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44642534619",
+  "name": "St. Vincent Pallotti College Of Engg. & Technology, Nagpur",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Gavsi Manapur, Wardha Road, Nagpur 441108",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Electrical Engineering",
+    "Automotive Technology",
+    "Computer Science Engineering (Big Data Analytics)",
+    "Civil Engineering",
+    "Artificial Intelligence",
+    "\" Computer Science And Engineering (Data Science)\"",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Industrial Iot",
+    "Robotics And Artificial Intelligence",
+    "Power Electronics And Power Systems",
+    "Embedded System And Vlsi Design",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

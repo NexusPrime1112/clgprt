@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643106673",
+  "name": "Psna College Of Engineering And Technology , Dindigul",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Kothandaraman Nagar, Muthanampatti ( Po), Dindigul.- 624 622",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Power Electronics And Drives",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Manufacturing Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Masters In Computer Applications"
+  ]
+}

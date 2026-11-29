@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642706726",
+  "name": "Giet Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Nh-5, Chaitanya Knowledge City, Velugubanda (V), Rajanagaram (M), Rajahmundry-533296.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

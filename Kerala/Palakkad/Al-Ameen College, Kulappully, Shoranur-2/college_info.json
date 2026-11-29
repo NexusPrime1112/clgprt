@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643072365",
+  "name": "Al-Ameen College, Kulappully, Shoranur-2",
+  "state": "Kerala",
+  "city": "Palakkad",
+  "address": "Kulappully, Shoranur-2 Pin: 679122 Palakkad District Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering"
+  ]
+}

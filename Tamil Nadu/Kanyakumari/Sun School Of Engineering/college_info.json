@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640249313",
+  "name": "Sun School Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Udaya Nagar, Ammandi Vilai & Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Directorate Of Technical Education, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science"
+  ]
+}

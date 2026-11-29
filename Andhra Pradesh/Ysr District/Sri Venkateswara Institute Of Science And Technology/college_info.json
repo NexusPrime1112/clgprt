@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642653309",
+  "name": "Sri Venkateswara Institute Of Science And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Ysr District",
+  "address": "Tadigotla (Village), C.K.Dinne (Mandal), Kadapa. A.P. 516003",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

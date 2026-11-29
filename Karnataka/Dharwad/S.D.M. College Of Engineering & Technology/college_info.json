@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641801411",
+  "name": "S.D.M. College Of Engineering & Technology",
+  "state": "Karnataka",
+  "city": "Dharwad",
+  "address": "Dhavalagiri Kalghatgi Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Computer Science And Engineering",
+    "Computer Aided Design Of Structures",
+    "Digital Electronics",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Power Systems Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electric Vehicle Technology"
+  ]
+}

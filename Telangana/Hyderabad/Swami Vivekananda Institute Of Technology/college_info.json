@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643504973",
+  "name": "Swami Vivekananda Institute Of Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Mahbub College Campus Secunderabad - 3",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering"
+  ]
+}

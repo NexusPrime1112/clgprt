@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643071173",
+  "name": "Raipur Institute Of Technology",
+  "state": "Chhattisgarh",
+  "city": "Raipur",
+  "address": "Nh - 06, Chhatauna, Mandir Hasaud Raipur Chhattisgarh",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Environmental Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Biotechnology",
+    "Electrical And Electronics Engineering",
+    "Power Electronics",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Structural Engineering"
+  ]
+}

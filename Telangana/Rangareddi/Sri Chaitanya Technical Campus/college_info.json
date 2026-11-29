@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642642202",
+  "name": "Sri Chaitanya Technical Campus",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Sheriguda(V), Ibrahimpatnam(M), Ranga Reddy(Dist.) Pin - 501 510.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Engineering(Software Engineering)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

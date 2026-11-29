@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641925723",
+  "name": "Atmiya University",
+  "state": "Gujarat",
+  "city": "Rajkot",
+  "address": "\"Yogidham Gurukul\", Kalawad Road",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering (Transportation Engineering)",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Engineering(Software Engineering)",
+    "Power Electronics And Electrical Drives",
+    "Civil Engineering",
+    "Mechanical Engineering( Production)",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

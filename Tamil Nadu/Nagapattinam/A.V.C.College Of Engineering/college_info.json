@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640709970",
+  "name": "A.V.C.College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Nagapattinam",
+  "address": "Mayiladuthurai Mannampandal",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Instrumentation And Control Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

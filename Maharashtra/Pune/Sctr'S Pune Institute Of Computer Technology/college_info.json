@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642983297",
+  "name": "Sctr'S Pune Institute Of Computer Technology",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No.27, Pune Satara Road, Dhankawadi",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Electronics And Communication(Wireless Communication Technology)",
+    "Data Science",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics And Computer Engineering"
+  ]
+}

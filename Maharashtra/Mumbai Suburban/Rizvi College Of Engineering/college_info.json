@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643392091",
+  "name": "Rizvi College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Mumbai Suburban",
+  "address": "Rizvi Educational Complex, Sherly Rajan Village Off. Carter Road, Bandra (West)",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Science"
+  ]
+}

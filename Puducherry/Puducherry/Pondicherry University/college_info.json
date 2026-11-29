@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44638167650",
+  "name": "Pondicherry University",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "Dr. B.R. Ambedkar Building, R.V. Nagar, Kalapet",
+  "institution_type": "Central University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Networks And Information Security",
+    "Electronics And Communication Engineering",
+    "Computer Applications",
+    "Civil Engineering (Environmental And Pollution Control)",
+    "Computational Biology",
+    "Nano Science And Technology",
+    "Green Energy Technology",
+    "Computer Science & Engineering",
+    "Energy Science & Technology",
+    "Material Science And Technology",
+    "Computer Science And Business Systems"
+  ]
+}

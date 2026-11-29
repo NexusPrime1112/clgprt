@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643816248",
+  "name": "Government Engineering College",
+  "state": "Karnataka",
+  "city": "Hassan",
+  "address": "Arsikere",
+  "institution_type": "Government",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

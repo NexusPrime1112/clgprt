@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641868862",
+  "name": "Kings Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Irungattukottai Opp. Hyundai Car Company",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

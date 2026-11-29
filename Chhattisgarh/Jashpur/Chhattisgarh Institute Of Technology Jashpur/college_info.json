@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44640927545",
+  "name": "Chhattisgarh Institute Of Technology Jashpur",
+  "state": "Chhattisgarh",
+  "city": "Jashpur",
+  "address": "Village - Jhargaon, Post - Gholeng, Jashpur - 496338",
+  "institution_type": "Government",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering (Software Engineering)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

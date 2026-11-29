@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643324147",
+  "name": "Mahatma Gandhi Mission'S ,Jawaharlal Nehru Engineering College",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "N-6,Cidco,Aurangabad- 431003",
+  "institution_type": "Private-Self Financing",
+  "university": "Mgm University Aurangabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Computer Engineering",
+    "Vlsi And Embedded Systems",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Chemical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering ( Digital Transformation)",
+    "Electrical Power Systems",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Civil Engineering (Construction Technology)",
+    "Robotics And Artificial Intelligence",
+    "Mechanical And Mechatronics Engineering (Additive Manufacturing)",
+    "Civil Engineering With Computer Application"
+  ]
+}

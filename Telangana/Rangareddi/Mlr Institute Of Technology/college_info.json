@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641515567",
+  "name": "Mlr Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Laxma Reddy Avenue, Dundigal(V),Quthbullapur (M), Ranga Reddy (Dt), Hyderabad.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Embedded Systems",
+    "Electronics And Communications Engineering",
+    "Aeronautical Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640512866",
+  "name": "Ahalia School Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Palakkad",
+  "address": "Kozhippara(Po) Palakkad",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

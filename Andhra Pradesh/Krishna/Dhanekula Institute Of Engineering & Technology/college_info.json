@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642391948",
+  "name": "Dhanekula Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Dhanekula Institute Of Engineering & Technology Ganguru Penamaluru Mandalam Vijayawada Andhra Pradesh - 521 139 India",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Environmental Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Electronics And Communication Engineering (Industry Integrated)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

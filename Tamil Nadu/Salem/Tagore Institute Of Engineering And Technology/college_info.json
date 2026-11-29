@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642566988",
+  "name": "Tagore Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Salem-Chennai Main Road, Deviyakurichi - 636 112, Attur(Tk), Salem(Dt), Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology"
+  ]
+}

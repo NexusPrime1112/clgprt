@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641228086",
+  "name": "Mysuru Royal Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Mandya",
+  "address": "Lakshmipura Road, Off Mysuru -Bengaluru Highway",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

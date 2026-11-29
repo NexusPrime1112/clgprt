@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643838443",
+  "name": "Jr College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Trichy Highway , Kiledayalam Village , Tindivanam Taluk",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Bharath Institute Of Higher Education & Research, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science",
+    "Information Technology",
+    "Electronics And Communication Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640415867",
+  "name": "College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Osmanabad",
+  "address": "Solapur Road, Osmanabad 413501",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering Design",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

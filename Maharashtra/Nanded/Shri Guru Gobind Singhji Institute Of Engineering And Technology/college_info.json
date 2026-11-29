@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44640226770",
+  "name": "Shri Guru Gobind Singhji Institute Of Engineering And Technology",
+  "state": "Maharashtra",
+  "city": "Nanded",
+  "address": "Vishnupuri",
+  "institution_type": "Government",
+  "university": "Swami Ramanand Teerth Marathwada University, Nanded",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Chemical Engineering",
+    "Computer Networks And Information Security",
+    "Instrumentation Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence",
+    "Textile Technology",
+    "Production Engineering",
+    "Civil Engineering",
+    "Civil Engineering (Water Management)",
+    "Mechanical- Product Life Cycle Management",
+    "Electrical Engineering",
+    "Mechanical Cad/Cam",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Embedded System And Vlsi Design"
+  ]
+}

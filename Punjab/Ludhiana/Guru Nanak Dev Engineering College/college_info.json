@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643545150",
+  "name": "Guru Nanak Dev Engineering College",
+  "state": "Punjab",
+  "city": "Ludhiana",
+  "address": "Gill Park, Gill Road, Ludhiana",
+  "institution_type": "Govt aided",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Power Engineering",
+    "Structural Engineering",
+    "Environmental Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Production Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science And Information Technology",
+    "Robotics And Artificial Intelligence"
+  ]
+}

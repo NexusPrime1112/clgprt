@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643083271",
+  "name": "Care College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "No. 27, Thayanoor Village, Kuttapatti",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

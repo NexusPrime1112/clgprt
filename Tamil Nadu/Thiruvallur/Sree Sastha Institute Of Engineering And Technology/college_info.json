@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44643634146",
+  "name": "Sree Sastha Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Chennai - Bangalore Highway Chembarambakkam Chennai - 600123.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Biotechnology",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Construction Engineern And Management",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering (Industry Integrated)",
+    "Vlsi Design",
+    "Embedded System Technologies",
+    "Structural Engineering",
+    "Automobile Engineering",
+    "Biomedical Engineering",
+    "Mechanical And Automation Engineering",
+    "Food Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

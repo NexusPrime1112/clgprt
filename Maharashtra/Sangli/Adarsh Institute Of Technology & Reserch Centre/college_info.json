@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643044651",
+  "name": "Adarsh Institute Of Technology & Reserch Centre.",
+  "state": "Maharashtra",
+  "city": "Sangli",
+  "address": "A/P:- Khambale(Bha),Vita. Gat No. 421, Tal - Khanapur, Dist- Sangli, Pin- 415311",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642667598",
+  "name": "Rvs Technical Campus-Coimbatore",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Kumaran Kottam Campus Kannampalayam Sulur Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Agricultural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Construction Engineerng And Management",
+    "Mechatronics",
+    "Automobile Engineering",
+    "Cad/Cam",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Environment Engineering",
+    "Electronics & Communication Engg"
+  ]
+}

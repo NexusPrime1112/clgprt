@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642506537",
+  "name": "Shivajirao Kadam Institute Of Technology And Management - Technical Campus",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Ralamandal Near Tillore Khurd, Indore",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Sciences",
+    "Information Technology",
+    "Computer Science And Information Technology"
+  ]
+}

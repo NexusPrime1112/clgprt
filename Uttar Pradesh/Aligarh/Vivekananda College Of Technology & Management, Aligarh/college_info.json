@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642396757",
+  "name": "Vivekananda College Of Technology & Management, Aligarh",
+  "state": "Uttar Pradesh",
+  "city": "Aligarh",
+  "address": "Mathura Bye Pass, Near Khair Road, 500 Mtrs From Nada Pul, Aligarh",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Production Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Agricultural Engineering"
+  ]
+}

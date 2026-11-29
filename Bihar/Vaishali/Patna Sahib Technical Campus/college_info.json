@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639783664",
+  "name": "Patna Sahib Technical Campus",
+  "state": "Bihar",
+  "city": "Vaishali",
+  "address": "Bafapur Banthu, Block-Bhagwanpur, Distt-Vaishali",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. C. V. Raman University, Vaishali, Bihar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642649129",
+  "name": "Dhaanish Ahmed College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Dhaanish Nagar, Vanchuvancherry, Padappai (Near Tambaram), Sriperumbudur Taluk, Kancheepuram District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Petroleum Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

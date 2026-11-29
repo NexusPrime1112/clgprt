@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642573846",
+  "name": "M.P.Nachimuthu M.Jaganathan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Chennimalai, Erode - 638 112.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Power Systems Engineering",
+    "Cad/Cam"
+  ]
+}

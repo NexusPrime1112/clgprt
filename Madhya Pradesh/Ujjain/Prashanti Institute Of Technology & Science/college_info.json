@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641911145",
+  "name": "Prashanti Institute Of Technology & Science",
+  "state": "Madhya Pradesh",
+  "city": "Ujjain",
+  "address": "Near Mahaveer Tapobhumi, Gram Gangedi, Indore Road, Ujjain(Mp)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Structural Design",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering"
+  ]
+}

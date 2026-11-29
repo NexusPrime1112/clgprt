@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642460690",
+  "name": "Madha Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Madha Nagar, Somangalam Road, Kundrathur, Chennai-600 069",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Biotechnology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Aided Design And Manufacture",
+    "Communication Systems",
+    "Biomedical Engineering",
+    "Computer Science And Business Systems",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

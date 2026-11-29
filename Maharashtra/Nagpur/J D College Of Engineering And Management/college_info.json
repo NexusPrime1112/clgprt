@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643719162",
+  "name": "J D College Of Engineering And Management",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "At:Khandala , Post: Valni,Katol Road, Nagpur 441 501",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Civil Engineering",
+    "Electronics",
+    "Computer Science & Engineering",
+    "Artificial Intelligence",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Civil (Structural Engineering)",
+    "Electrical Power System"
+  ]
+}

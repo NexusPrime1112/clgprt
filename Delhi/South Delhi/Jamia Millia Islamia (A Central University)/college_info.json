@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44639659250",
+  "name": "Jamia Millia Islamia (A Central University)",
+  "state": "Delhi",
+  "city": "South Delhi",
+  "address": "Faculty Of Engineering & Techonology Jamia Millia Islamia Maulana Mohammed Ali Jauhar Marg Jamia Nagar, New Delhi-110025",
+  "institution_type": "Central University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Earthquake Engineering",
+    "Water Resource Engineering",
+    "Electrical Power Systems",
+    "Control And Instrumentation",
+    "Environmental Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Communcation Engineering",
+    "Energy Science And Technology",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

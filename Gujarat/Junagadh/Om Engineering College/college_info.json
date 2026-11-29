@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640223458",
+  "name": "Om Engineering College",
+  "state": "Gujarat",
+  "city": "Junagadh",
+  "address": "Junagadh-Bhesan Road, At : Chokli, Dist : Junagadh Gujarat",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Engineering"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643070372",
+  "name": "Vikrant University (School Of Engineering) Gwalior",
+  "state": "Madhya Pradesh",
+  "city": "Gwalior",
+  "address": "Chitora Road, Village Ratwai, Tehsil & Dist : Gwalior",
+  "institution_type": "State Private University",
+  "university": "Vikrant University, Gwalior",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Mechanical Engineering (Prod)",
+    "Electrical Engineering",
+    "Fire Technology And Safety",
+    "Power Systems",
+    "Mechanical Engineering"
+  ]
+}

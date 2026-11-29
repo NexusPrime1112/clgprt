@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643034033",
+  "name": "Government College Of Engineering, Karad",
+  "state": "Maharashtra",
+  "city": "Satara",
+  "address": "Vidyanagar, Karad-415124 Dist: Satara, Maharashtra",
+  "institution_type": "Government",
+  "university": "Shivaji University, Kolhapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Structural Engineering",
+    "Construction Management",
+    "Mechanical Engineering",
+    "Production Engineering",
+    "Electrical Engineering",
+    "Power Systems",
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Masters In Computer Applications",
+    "Design Engineering",
+    "Computer Science & Engineering"
+  ]
+}

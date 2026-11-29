@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641598756",
+  "name": "Global Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "257/1 Bangalore-Chennai Highway, Melvisharam Vellore - 632509 Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

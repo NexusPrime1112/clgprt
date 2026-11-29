@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641909780",
+  "name": "Navkis College Of Engineering, Hassan",
+  "state": "Karnataka",
+  "city": "Hassan",
+  "address": "P.B.No. 55, Nh-48, Kiadb Industrial Area, Thimmanahally, Hassan-573201",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643684683",
+  "name": "Santhiram Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Kurnool",
+  "address": "Nh-18, Nandyal, Kurnool Dist, A.P",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Vlsi System Design",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Embedded Systems"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642507194",
+  "name": "College Of Engineering",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Indore Bypass Road Arandiya, Post Jhalariya",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam University, Indore, Madhya Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Digital Communications",
+    "Civil Engineering",
+    "Power Systems",
+    "Thermal Engineering"
+  ]
+}

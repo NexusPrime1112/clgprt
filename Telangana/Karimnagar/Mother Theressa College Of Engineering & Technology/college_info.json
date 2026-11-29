@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643148000",
+  "name": "Mother Theressa College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Karimnagar",
+  "address": "Post: P.P. Colony, Peddabonkur Village, Peddapally Mandal, Karimnagar Dist, Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Power Systems",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Digital Systems And Computer Electronics",
+    "Computer Science And Engineering (Data Science)",
+    "Biotechnology",
+    "Pharmaceutical Engineering",
+    "Computer Science And Engineering"
+  ]
+}

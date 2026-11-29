@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642594617",
+  "name": "Dr. M.C. Saxena College Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "171, Barawankala, Mall Road, Iim-Dubagga Bypass, Lucknow",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Information Technology And Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639508701",
+  "name": "Golden College Of Engineering & Technology",
+  "state": "Punjab",
+  "city": "Gurdaspur",
+  "address": "Prem Nagar, Gurdaspur, Punjab 143521",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering"
+  ]
+}

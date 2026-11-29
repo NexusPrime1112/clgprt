@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643338904",
+  "name": "Gayatri Vidya Parishad College For Degree And Pg Courses",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Yendada Village, Rushikonda,Visakhapatnam - 530 045",
+  "institution_type": "Private-Self Financing",
+  "university": "Andhra University, Visakhapatnam",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Technology",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

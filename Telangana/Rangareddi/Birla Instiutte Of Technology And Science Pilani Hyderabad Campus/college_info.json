@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44638742497",
+  "name": "Birla Instiutte Of Technology And Science Pilani Hyderabad Campus",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Bits Pilani Hyderabad Campus, Jawaharnagar, Kapra Mandal, Hyderabad-500078",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Biotechnology",
+    "Civil (Structural Engineering)",
+    "Transportation Engineering",
+    "Communication Engineering",
+    "Design Engineering",
+    "Embedded Systems",
+    "Manufacturing Engineering",
+    "Microelectronics And Vlsi Design",
+    "Environmental Engineering",
+    "Mathematics And Computing",
+    "Environmental And Sustainability Engineering",
+    "Mechanical Engineering (Thermal Engineering)",
+    "Electrical Spl In Power Electronics & Drives"
+  ]
+}

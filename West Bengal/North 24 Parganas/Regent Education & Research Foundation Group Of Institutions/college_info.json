@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641714867",
+  "name": "Regent Education & Research Foundation Group Of Institutions",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "Bara Kanthalia, P.O: Sewli Telini Para, P.S: Titagarh North 24 Parganas,",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Masters Of Computer Applications",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642915270",
+  "name": "Lourdes Matha College Of Science And Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Kuttichal P O, Trivandrum Kerala Pin 695 574",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Applied Electronics And Instrumentation Engineering",
+    "Civil Engineering",
+    "Control Systems",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

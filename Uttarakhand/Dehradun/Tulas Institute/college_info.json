@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640958641",
+  "name": "Tulas Institute",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "Mehre-Ka-Gaon Po-Selaqui Dhoolkot Tehsil- Vikas Nagar Dehradun Pin Code- 248197",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

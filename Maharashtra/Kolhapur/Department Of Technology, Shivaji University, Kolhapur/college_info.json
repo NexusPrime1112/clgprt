@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642338113",
+  "name": "Department Of Technology, Shivaji University, Kolhapur",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Vidyanar, Kolhapur (Maharashtra State)",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Food Technology",
+    "Computer Science And Technology",
+    "Civil Engineering",
+    "Energy Technology",
+    "Electronics And Tele-Communication Engineering",
+    "Environmental Science And Technology",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering"
+  ]
+}

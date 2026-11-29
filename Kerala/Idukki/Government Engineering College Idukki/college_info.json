@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642376739",
+  "name": "Government Engineering College Idukki",
+  "state": "Kerala",
+  "city": "Idukki",
+  "address": "Painavu Po Idukki District Kerala India",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Power Electronics And Control",
+    "Computer Science And Systems Engineering",
+    "Vlsi And Embedded Systems",
+    "Mechanical Engineering",
+    "Network Engineering",
+    "Robotics And Artificial Intelligence"
+  ]
+}

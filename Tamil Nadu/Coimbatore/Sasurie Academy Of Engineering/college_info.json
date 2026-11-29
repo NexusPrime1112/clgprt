@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44786999207",
+  "name": "Sasurie Academy Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Nh - 209, Sathy Main Road, Kariyampalayam Post, Coimbatore - 641 653. Tmail Nadu India",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai-600025",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44638085981",
+  "name": "Techno India University, West Bengal",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "Em-4, Sector-V, Salt Lake, Kolkata-700091",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Biotechnology",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Cloud Computing",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science Engineering (Big Data Analytics)",
+    "Semiconductor Technology",
+    "Computational Mathematics"
+  ]
+}

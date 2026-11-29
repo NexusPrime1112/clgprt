@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643544052",
+  "name": "K. D. K. College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Great Nag Road, Nandanvan, Nagpur-440009",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

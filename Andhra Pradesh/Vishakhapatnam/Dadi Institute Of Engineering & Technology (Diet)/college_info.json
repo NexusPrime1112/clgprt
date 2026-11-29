@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642789916",
+  "name": "Dadi Institute Of Engineering & Technology (Diet)",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "Dadi Institute Of Engineering & Technology National High Way- 5, Gavarapalem, Anakapalle, Visakhapatnam -531002.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Power And Industrial Drives",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Computer Engineering",
+    "Artificial Intelligence (Ai)"
+  ]
+}

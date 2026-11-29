@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643565227",
+  "name": "Saranathan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Venkateswara Nagar Edamalaipattipudur Post Panjappur Village Srirangam Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

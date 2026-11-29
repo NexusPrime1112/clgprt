@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641677530",
+  "name": "Guru Ramdas Khalsa Institute Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Village Kukrikheda,Barela,Jabalpur-482001",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Thermal Systems And Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agriculture Engineering",
+    "Biotechnology"
+  ]
+}

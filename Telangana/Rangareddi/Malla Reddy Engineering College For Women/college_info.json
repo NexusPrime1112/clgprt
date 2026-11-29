@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642596985",
+  "name": "Malla Reddy Engineering College For Women",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Maisammaguda (Hamlet), Gundlapochampally, Dhulapally Village, Post(Via Hakimpet), Secunderabad, 500 014.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Embedded Systems",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Technology"
+  ]
+}

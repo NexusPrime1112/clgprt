@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642507907",
+  "name": "Rajasthan College Of Engineering For Women",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Bhankrota, Ajmer Road, Jaipur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Digital Communications",
+    "Power Systems",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

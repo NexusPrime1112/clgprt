@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642802320",
+  "name": "Dr. Vithalrao Vikhe Patil College Of Engineering Ahmednagar",
+  "state": "Maharashtra",
+  "city": "Ahilyanagar",
+  "address": "P.O.- M I D C , Vilad Ghat , Ahmednagar 414111 Maharashtra",
+  "institution_type": "Private-Self Financing",
+  "university": "Savitribai Phule Pune University, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Design Engineering",
+    "Computer Science And Design",
+    "Computer Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Artificial Intelligence And Data Science",
+    "Data Sciences",
+    "Vlsi And Embedded Systems"
+  ]
+}

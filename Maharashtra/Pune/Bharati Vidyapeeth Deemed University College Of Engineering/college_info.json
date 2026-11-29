@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643521807",
+  "name": "Bharati Vidyapeeth Deemed University College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Pune-Satara Road, Dhankawadi, Pune, Maharashtra, India. Pin - 411 043.",
+  "institution_type": "Private-Self Financing",
+  "university": "Bharati Vidyapeeth University, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electrical And Computer Engineering",
+    "Electronics And Communication Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil(Water Resource Engineering)",
+    "Electronics Engineering",
+    "Electrical Engineering",
+    "Nano Technology",
+    "Robotics And Automation",
+    "Computer Science & Engineering",
+    "Computer Science And Business System",
+    "Energy Systems And Management"
+  ]
+}

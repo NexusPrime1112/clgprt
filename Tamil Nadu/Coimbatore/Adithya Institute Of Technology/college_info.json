@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642291806",
+  "name": "Adithya Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sf No. 348/1, 349/1, Kurumbapalayam Village, Ss Kulum Post, Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Engineering Design",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

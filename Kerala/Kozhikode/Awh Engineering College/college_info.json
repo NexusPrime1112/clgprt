@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643128215",
+  "name": "Awh Engineering College",
+  "state": "Kerala",
+  "city": "Kozhikode",
+  "address": "Pattayilkunnu Kuttikkattoor- Po Kozhikode -Dt Kerala State 673008 - Pin",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Vlsi Design",
+    "Structural Engineering",
+    "Power Electronics",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44638401484",
+  "name": "Siksha 'O' Anusandhan",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Khandagiri, Bhubaneswar",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Information Technology",
+    "Electrical Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Master Of Computer Applications",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Machine Design And Robotics",
+    "Electric Vehicle Technology",
+    "Embedded System And Vlsi Design",
+    "Mba (Artificial Intelligence And Data Science)"
+  ]
+}

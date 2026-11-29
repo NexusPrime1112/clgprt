@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640574903",
+  "name": "Bnm Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "12Th Main, 27Th Cross, Bsk Second Stage Bangalore 560070",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

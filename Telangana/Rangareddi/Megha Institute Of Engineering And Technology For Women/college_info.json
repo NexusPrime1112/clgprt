@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640427459",
+  "name": "Megha Institute Of Engineering And Technology For Women",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Sy.No.7, Edulabad Village, Ghatkesar Mandal, Ranga Reddy District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering",
+    "Vlsi Design"
+  ]
+}

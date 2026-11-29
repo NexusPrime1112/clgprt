@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643214607",
+  "name": "Bundelkhand Institute Of Engineering & Technology Jhansi",
+  "state": "Uttar Pradesh",
+  "city": "Jhansi",
+  "address": "Kanpur Road Jhansi",
+  "institution_type": "Government",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Energy Science And Technology",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Construction Technology And Management",
+    "Digital Communications",
+    "Environmental Engineering",
+    "Manufacturing Engineering And Technology",
+    "Thermal Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

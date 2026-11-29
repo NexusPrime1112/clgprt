@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643460187",
+  "name": "Sagar Institute Of Science & Technology (Sistec)",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Near Airport, Jaipur Road, Pipalner Gandhi Nagar Bhopal-462036",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Digital Communication",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Machine Design",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Information Technology",
+    "Structural Engineering"
+  ]
+}

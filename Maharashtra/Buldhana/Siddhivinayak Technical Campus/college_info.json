@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639612612",
+  "name": "Siddhivinayak Technical Campus",
+  "state": "Maharashtra",
+  "city": "Buldhana",
+  "address": "Gat No.133,134,140 Shegaon-Khamgaon Road, Shirasgaon Nile, Tq:- Shegaon",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering (Electronics And Power)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

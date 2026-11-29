@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643234517",
+  "name": "Government Engineering College",
+  "state": "Gujarat",
+  "city": "Bhavnagar",
+  "address": "Government Engineering College, Near Bpti Vidyanagar, Bhavnagar-364002",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Information And Communication Technology",
+    "Electronics And Communication Engineering"
+  ]
+}

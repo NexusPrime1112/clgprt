@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642319793",
+  "name": "Siwan College Of Engineering And Management",
+  "state": "Bihar",
+  "city": "Siwan",
+  "address": "Islamia Nagar Surapur Siwan",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Civil Engineering"
+  ]
+}

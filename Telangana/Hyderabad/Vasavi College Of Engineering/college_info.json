@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643287151",
+  "name": "Vasavi College Of Engineering",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "9-5-81, Ibrahimbagh, Hyderabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Advanced Design And Manufacturing",
+    "Embedded System And Vlsi",
+    "Power Systems And Power Electronics",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

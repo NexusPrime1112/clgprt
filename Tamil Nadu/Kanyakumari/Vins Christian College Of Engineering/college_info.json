@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643072969",
+  "name": "Vins Christian College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Vins Nager, Chunkankadai, Nagercoil",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construction Engineerng And Management",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Communication Systems",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology",
+    "Agricultural Engineering"
+  ]
+}

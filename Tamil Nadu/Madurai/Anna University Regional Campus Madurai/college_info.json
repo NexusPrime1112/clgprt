@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638261803",
+  "name": "Anna University Regional Campus Madurai",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Kaniyakumari National Highways, Keelakuyilkudi , Madurai",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

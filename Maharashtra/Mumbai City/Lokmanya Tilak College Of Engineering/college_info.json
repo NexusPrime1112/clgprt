@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640943108",
+  "name": "Lokmanya Tilak College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "Sector-4,Koparkhairane, Plot No.17,18 & 19, Navi Mumbai",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

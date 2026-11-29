@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643080942",
+  "name": "Global Institute Of Management And Technology",
+  "state": "West Bengal",
+  "city": "Nadia",
+  "address": "Palpara More,Nh-34,Bhatjangla,Krishnagar,Nadia",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering"
+  ]
+}

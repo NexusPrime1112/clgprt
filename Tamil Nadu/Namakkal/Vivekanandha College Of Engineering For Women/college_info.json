@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640186679",
+  "name": "Vivekanandha College Of Engineering For Women",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Vivekanandha College Engineering For Women, Sathiyanaickenpalayam Village, Elayampalayam, Tiruchengode, Namakkal - Dt.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Power Systems Engineering",
+    "Vlsi Design",
+    "Biomedical Engineering",
+    "Civil Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642164577",
+  "name": "Manda Institute Of Technology",
+  "state": "Rajasthan",
+  "city": "Bikaner",
+  "address": "Nh 11, Jaipur Road, Raisar",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Geotechnical Engineering",
+    "Renewable Energy",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering"
+  ]
+}

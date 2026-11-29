@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640906484",
+  "name": "Klr College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Bhadrachalam Road, Paloncha-507115 Khammam District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Advanced Manufacturing Systems",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Structural Engineering",
+    "Microwave And Radar Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Technology"
+  ]
+}

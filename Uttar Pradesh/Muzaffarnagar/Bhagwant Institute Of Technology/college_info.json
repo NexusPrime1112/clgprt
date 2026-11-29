@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641685564",
+  "name": "Bhagwant Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Muzaffarnagar",
+  "address": "Bhagwantpuram, 17Th Mile Stone Bijnor-Delhi Highway Distt.- Muzaffarnagar (U.P.)-251315",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Digital Communication",
+    "Transportation Engineering"
+  ]
+}

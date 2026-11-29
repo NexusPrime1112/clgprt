@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643668067",
+  "name": "Mea Engineering College, Perinthalmanna",
+  "state": "Kerala",
+  "city": "Malappuram",
+  "address": "Pattikkad Post Vengoor Malappuram District 679325 Pin Kerala State",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642126467",
+  "name": "Sri Venkateswara College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Srikakulam",
+  "address": "Nh-5, Mro Office Road, Beside Dr.B.R.Ambedkar University Etcherla",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Control Systems",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Power Electronics",
+    "Vlsi",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

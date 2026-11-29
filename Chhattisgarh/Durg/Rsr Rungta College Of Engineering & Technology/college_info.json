@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642474086",
+  "name": "Rsr Rungta College Of Engineering & Technology",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Rungta Educational Campus, Kohka Road, Kurud,",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Electrical Engineering",
+    "Structural Engineering",
+    "Power System And Control",
+    "Mechanical Engineering( Production)",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

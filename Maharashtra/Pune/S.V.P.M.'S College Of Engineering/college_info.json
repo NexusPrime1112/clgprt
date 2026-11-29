@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643548589",
+  "name": "S.V.P.M.'S College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "A/P- Malegaon (Bk), Tal- Baramati, Dist-Pune, Pin- 413115, Maharashtra, India",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Design Engineering",
+    "Digital Systems",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechatronics Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Civil Engineering (Structural Engineering)"
+  ]
+}

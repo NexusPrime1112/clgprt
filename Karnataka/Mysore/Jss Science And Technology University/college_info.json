@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44638722936",
+  "name": "Jss Science And Technology University",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Jss Technical Institutions Campus, Manasagangothri, Mysuru 570006",
+  "institution_type": "State Private University",
+  "university": "Jss Science And Technology University Mysore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Science And Engineering",
+    "Biotechnology",
+    "Construction Technology And Management",
+    "Civil Engineering",
+    "Software Engineering",
+    "Networking And Internet Engineering",
+    "Master Of Computer Applications",
+    "Data Sciences",
+    "Infrastructure Engineering And Management",
+    "Material Science And Engineering",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Technology"
+  ]
+}

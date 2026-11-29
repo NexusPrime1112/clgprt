@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44638390907",
+  "name": "Punjab Engineering College Deemed To Be University",
+  "state": "Chandigarh",
+  "city": "Chandigarh",
+  "address": "Pec University Of Technology Sector 12 Chandigarh",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aero Space Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Metallurgical And Materials Engineering",
+    "Production And Industrial Engineering",
+    "Environmental Engineering",
+    "Structural Engineering",
+    "Transportation Engineering",
+    "Vlsi Design",
+    "Materials Science And Engineering",
+    "Computer Science And Information Security",
+    "Computer Science And Engineering (Data Science)",
+    "Electrical Energy Systems",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Aided Design Manufacture And Engineering",
+    "Mathematics And Computing",
+    "Quantum Material & Technology"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643078268",
+  "name": "Adarsh College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Nh-214 Chebrolu Gollaprolu Mandal East Godavari District Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Vlsi And Embedded Systems"
+  ]
+}

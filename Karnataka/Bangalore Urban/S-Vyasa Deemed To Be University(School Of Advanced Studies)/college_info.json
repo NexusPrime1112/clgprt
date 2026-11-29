@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638951417",
+  "name": "S-Vyasa Deemed To Be University(School Of Advanced Studies)",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Sattva Global City Technology Park , Mysore Road, Rajarajeshwari Nagar, Bengaluru, Karnataka 560059",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Swami Vivekananda Yoga Anusandhana Samsthana, Bangalore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Engineering (Software Engineering)",
+    "Computer Science And Information Technology",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

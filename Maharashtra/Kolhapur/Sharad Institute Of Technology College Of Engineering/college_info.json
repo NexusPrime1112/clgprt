@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642743315",
+  "name": "Sharad Institute Of Technology College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Behind Onkareshwar Mandir, Yadrav-Ichalkarnji Tal-Shirol Dist.- Kolhapur Maharashtra Pin- 416121",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Computer Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Mechatronics Engineering",
+    "Mechatronics",
+    "Automation And Robotics"
+  ]
+}

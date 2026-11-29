@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44643017623",
+  "name": "R.V.S.College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Rvs Nagar Karur Road N. Paraipatti Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Petrochemical Technology",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Textile Technology",
+    "Computer Aided Design And Computer Adided Manufacture",
+    "Applied Electronics",
+    "Structural Engineering",
+    "Construction Engineern And Management",
+    "Embedded Systems Technologies",
+    "Thermal Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Chemical Engineering",
+    "Computer And Communication Engineering",
+    "Fashion Technology"
+  ]
+}

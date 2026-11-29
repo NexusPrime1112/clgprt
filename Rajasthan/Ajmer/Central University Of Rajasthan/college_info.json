@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44639473219",
+  "name": "Central University Of Rajasthan",
+  "state": "Rajasthan",
+  "city": "Ajmer",
+  "address": "City Road Kishangarh",
+  "institution_type": "Central University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Biomedical Engineering"
+  ]
+}

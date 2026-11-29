@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639585312",
+  "name": "Vidhyapeeth Institute Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Village Khajuri Kala Patwari Halka No. 19 Vikash Khand Funda Tehsil Huzur Bhopal Mp",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

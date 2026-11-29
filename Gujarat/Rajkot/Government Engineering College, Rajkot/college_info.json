@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642964305",
+  "name": "Government Engineering College, Rajkot",
+  "state": "Gujarat",
+  "city": "Rajkot",
+  "address": "Mavadi-Kankot Road, Near Hanuman Temple, Opp. Kankot Village",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Automobile Engineering",
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Instrumentation And Control Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Robotics And Automation",
+    "Mechanical Engineering (Cad/Cam)"
+  ]
+}

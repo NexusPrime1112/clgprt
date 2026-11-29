@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642675459",
+  "name": "Tittagudi Sengunthar Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Cuddalore",
+  "address": "Raja Nagar,Vaithiyanathapuram, Tholudur - 606 303, Cuddalore District,Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Manufacturing Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

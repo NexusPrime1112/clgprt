@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641722984",
+  "name": "Navodaya Institute Of Technology, Raichiur.",
+  "state": "Karnataka",
+  "city": "Raichur",
+  "address": "Navodaya Nagar, Manatralayam Road, Raichur",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Communications And Networking",
+    "Thermal Power Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

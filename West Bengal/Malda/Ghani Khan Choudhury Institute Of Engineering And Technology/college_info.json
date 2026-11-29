@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640200622",
+  "name": "Ghani Khan Choudhury Institute Of Engineering And Technology",
+  "state": "West Bengal",
+  "city": "Malda",
+  "address": "Narayanpur",
+  "institution_type": "Government",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Food Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Civil And Environmental Engineering",
+    "Heat Power Engineering",
+    "Power Systems",
+    "Data Sciences",
+    "Environmental Engineering And Management"
+  ]
+}

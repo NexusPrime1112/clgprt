@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643056661",
+  "name": "Vasireddy Venkatadri Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Nambur(V), Pedakakani(M), Guntur-522508",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Machine Design",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Power Electronics And Electrical Drives",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

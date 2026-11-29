@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642842486",
+  "name": "Vidarbha Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Vidarbha Institute Of Technology, Mouza: Uti(Bhivapur),Umrer Road, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics And Power Systems",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Cad/Cam",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

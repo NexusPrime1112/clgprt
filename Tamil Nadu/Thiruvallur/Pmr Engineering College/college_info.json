@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642716983",
+  "name": "Pmr Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Adayalampattu, Chennai-95",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

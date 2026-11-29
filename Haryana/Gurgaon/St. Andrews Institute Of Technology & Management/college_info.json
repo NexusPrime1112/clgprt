@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640970092",
+  "name": "St. Andrews Institute Of Technology & Management",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Village Khurrampur, Farrukh Nagar, Hailey Mandi Road, Gurgaon, Haryana",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Technology",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

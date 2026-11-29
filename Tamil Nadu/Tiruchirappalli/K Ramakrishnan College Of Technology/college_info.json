@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44637260871",
+  "name": "K Ramakrishnan College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Kariyamanickam Road, Mannachanallur Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Vlsi Design",
+    "Power Electronics And Drives",
+    "Embedded Systems Technologies",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Information Technology"
+  ]
+}

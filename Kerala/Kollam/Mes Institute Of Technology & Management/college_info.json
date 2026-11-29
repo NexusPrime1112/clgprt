@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639830960",
+  "name": "Mes Institute Of Technology & Management",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Chathannoor Po Kollam",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

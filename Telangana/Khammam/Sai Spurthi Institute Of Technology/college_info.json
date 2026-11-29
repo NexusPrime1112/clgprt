@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643321519",
+  "name": "Sai Spurthi Institute Of Technology",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Sai Spurthi Institute Of Technology B. Gangaram (Post) Sathupally(Mandal) Khammam (Dist) Pin:507303 A P",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

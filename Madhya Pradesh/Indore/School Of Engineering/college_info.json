@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641664082",
+  "name": "School Of Engineering",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Indore-Dewas Bypass Road Arandia , Indore",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam University, Indore, Madhya Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Computer Technology And Applications",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Cyber Security"
+  ]
+}

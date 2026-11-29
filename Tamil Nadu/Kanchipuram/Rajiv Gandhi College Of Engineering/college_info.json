@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641047072",
+  "name": "Rajiv Gandhi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Nemili Village, Sriperumbudur,Pin - 602105",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Petroleum Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Embedded Systems Technologies",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44637276721",
+  "name": "Visvesvaraya Technological University Centre For Post Graduate Studies Mysuru",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "Visvesvaraya Technological University Centre For Post Graduate Studies",
+  "institution_type": "Government",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Industrial Automation Engineering",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electronics & Communication Engg",
+    "Computer Aided Design Of Structures",
+    "Digital Electronics And Communication Systems",
+    "Civil Engineering (Computer Aided Structural Engineering)"
+  ]
+}

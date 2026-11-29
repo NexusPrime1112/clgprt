@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643462613",
+  "name": "Vishwakarma Government Engineering College, Chandkheda",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "Opp. Sangath Mall, Visat-Koba Road, Chandkheda",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Power Electronics Engineering",
+    "Electrical Engineering",
+    "Computer Engineering",
+    "Civil Engineering",
+    "Instrumentation And Control Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Chemical Engineering",
+    "Electronics And Communication(Signal Processing And Vlsi Technology)",
+    "Electronics And Instrumentation Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Information And Communication Technology",
+    "Power Electronics"
+  ]
+}

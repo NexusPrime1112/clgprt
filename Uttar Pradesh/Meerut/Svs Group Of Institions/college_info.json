@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638308004",
+  "name": "Svs Group Of Institions",
+  "state": "Uttar Pradesh",
+  "city": "Meerut",
+  "address": "Svs Educational Village,Ganga Nahar",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Applications"
+  ]
+}

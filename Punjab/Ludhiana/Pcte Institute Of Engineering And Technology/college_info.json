@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638530702",
+  "name": "Pcte Institute Of Engineering And Technology",
+  "state": "Punjab",
+  "city": "Ludhiana",
+  "address": "Pcte Campus-2, Ferozepur Road, Ludhiana",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

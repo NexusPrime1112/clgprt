@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642580416",
+  "name": "Thirumalai Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Kilambi Krishnapuram Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construction Engineerng And Management",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Masters In Computer Applications",
+    "Information Technology",
+    "Engineering Design",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Agricultural Engineering"
+  ]
+}

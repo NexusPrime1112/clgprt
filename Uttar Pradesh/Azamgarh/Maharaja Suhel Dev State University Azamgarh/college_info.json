@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44787486633",
+  "name": "Maharaja Suhel Dev State University Azamgarh",
+  "state": "Uttar Pradesh",
+  "city": "Azamgarh",
+  "address": "Aspalpur Basgit",
+  "institution_type": "State Government University",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Data Sciences",
+    "Computer Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

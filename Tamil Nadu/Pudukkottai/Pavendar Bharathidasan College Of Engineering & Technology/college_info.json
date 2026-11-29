@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643088500",
+  "name": "Pavendar Bharathidasan College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Thanjai Natarajan Nagar, Opp. To Bharathidasan University, Pudukkottai Main Road, Mathur, Kulathur, Pudukkottai. 622515",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Textile Technology",
+    "Information Technology",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

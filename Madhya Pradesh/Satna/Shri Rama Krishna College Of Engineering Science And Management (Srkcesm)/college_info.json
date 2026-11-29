@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638336171",
+  "name": "Shri Rama Krishna College Of Engineering Science And Management (Srkcesm)",
+  "state": "Madhya Pradesh",
+  "city": "Satna",
+  "address": "Chandi Dai Road Village Karhi Pawai Panchayat Karhi Kothar",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Mining Engineering",
+    "Structural Engineering",
+    "Machine Design And Robotics"
+  ]
+}

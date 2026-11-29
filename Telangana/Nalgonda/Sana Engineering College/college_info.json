@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643143828",
+  "name": "Sana Engineering College",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "Nh-9 Kodad Nalgonda Dist Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechatronics",
+    "Computer Aided Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Internet Of Things",
+    "Vlsi And Embedded Systems",
+    "Electrical Power Systems",
+    "Power Electronics",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Information Technology",
+    "Biotechnology",
+    "Pharmaceutical Engineering"
+  ]
+}

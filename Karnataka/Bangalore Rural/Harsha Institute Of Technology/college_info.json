@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44753121243",
+  "name": "Harsha Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Rural",
+  "address": "129/47/1 To 7,Varadanayakanahalli,Village,Thyamagondlu Hobli, Nelamangala Taluk,Bangalore Rural District",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Communication Engineering"
+  ]
+}

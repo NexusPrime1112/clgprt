@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643576854",
+  "name": "Institute Of Engineering And Rural Technology",
+  "state": "Uttar Pradesh",
+  "city": "Allahabad",
+  "address": "26- Chatham Lines (Near Prayag Railway Station)",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics Engineering",
+    "Industrial And Production Engineering",
+    "Mechanical Engineering",
+    "Instrumentation And Control Engineering",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

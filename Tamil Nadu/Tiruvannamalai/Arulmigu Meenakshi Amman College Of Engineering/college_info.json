@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639400054",
+  "name": "Arulmigu Meenakshi Amman College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruvannamalai",
+  "address": "Arulmigu Meenakshi Amman College Of Engineering Vadamavandal Village, Namandi Post,(Near Kanchipuram),",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Applied Electronics",
+    "Structural Engineering",
+    "Power Systems",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Data Science"
+  ]
+}

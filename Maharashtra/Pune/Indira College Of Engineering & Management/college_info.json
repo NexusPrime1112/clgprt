@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642044273",
+  "name": "Indira College Of Engineering & Management",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Sr. No. 64 And 65, Gat No. 276, At Post Parandwadi, Tal- Maval, Dist- Pune. 410506",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology"
+  ]
+}

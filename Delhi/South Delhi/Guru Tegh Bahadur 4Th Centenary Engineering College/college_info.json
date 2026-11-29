@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639580025",
+  "name": "Guru Tegh Bahadur 4Th Centenary Engineering College",
+  "state": "Delhi",
+  "city": "South Delhi",
+  "address": "Guru Tegh Bahadur Polytechnic Institute, G-8 Area, Rajouri Garden, New Delhi-110027",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

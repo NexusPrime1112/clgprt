@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643285099",
+  "name": "Technocrats Institue Of Technology & Science",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "In Front Of Hathaikheda Dam, Post Piplani, P.B.No-24,Bhel",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Heat Power And Thermal Engineering",
+    "Power Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

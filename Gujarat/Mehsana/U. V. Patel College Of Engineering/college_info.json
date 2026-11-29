@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642250885",
+  "name": "U. V. Patel College Of Engineering",
+  "state": "Gujarat",
+  "city": "Mehsana",
+  "address": "Ganpat Vidyanagar Mehsana-Gozaria Highway Kherva",
+  "institution_type": "Private-Self Financing",
+  "university": "Ganpat University, Mehsana",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Biomedical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Mechatronics",
+    "Advanced Manufacturing Systems",
+    "Cad Cam",
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Marine Engineering"
+  ]
+}

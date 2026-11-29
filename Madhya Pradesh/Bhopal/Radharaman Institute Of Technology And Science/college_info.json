@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641965798",
+  "name": "Radharaman Institute Of Technology And Science",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Bhadbhda Road, Fatehpur Dobra, Ratibad",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Digital Communications",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Thermal Engineering"
+  ]
+}

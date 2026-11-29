@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638503086",
+  "name": "Jain College Of Engineering",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "T.S. Nagar, Hunchanhatti Road, Macche, Belgaum, Karnataka 590014.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Construction Technology",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

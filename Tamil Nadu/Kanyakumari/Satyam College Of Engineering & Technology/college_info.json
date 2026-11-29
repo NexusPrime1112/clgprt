@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642422719",
+  "name": "Satyam College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Satyam Nagar, Kannappannalur, Aralvoimozhi, Kanyakumari District.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Applied Electronics",
+    "Computer Science And Engineering",
+    "Power Systems",
+    "Structural Engineering",
+    "Manufacturing Technology"
+  ]
+}

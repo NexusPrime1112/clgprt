@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642861046",
+  "name": "Anjuman College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Mangalwari Bazar,Sadar, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering Design",
+    "Electronics & Communication Engg",
+    "Electronics And Telecommunications Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

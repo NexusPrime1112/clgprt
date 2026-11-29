@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639530572",
+  "name": "Dpg Institute Of Technology And Management",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Sector-34,Near Hero Honda Chowk(Nh8)",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

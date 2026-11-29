@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642497938",
+  "name": "Sreepathy Institute Of Management And Technology",
+  "state": "Kerala",
+  "city": "Palakkad",
+  "address": "Vavanoor,(Via) Koottanad,Palakkad Dist. 679 533",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642650659",
+  "name": "Indore Institute Of Science And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Dehri, Opp Iim, Pithampur Road, Rau, Indore, Madhya Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Science",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Computer Science",
+    "Civil Engineering With Computer Application",
+    "Robotics And Artificial Intelligence"
+  ]
+}

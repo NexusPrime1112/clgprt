@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642692312",
+  "name": "Jnn Institute Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Ushaa Garden, 90, Kannigaipair Village, Uthukottai Taluk,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Biomedical Engineering",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Mba (Artificial Intelligence And Data Science)"
+  ]
+}

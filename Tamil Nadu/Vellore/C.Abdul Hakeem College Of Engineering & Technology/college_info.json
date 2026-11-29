@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643400015",
+  "name": "C.Abdul Hakeem College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Hakeem Nagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Applied Electronics",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

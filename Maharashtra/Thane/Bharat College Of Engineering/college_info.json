@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638162111",
+  "name": "Bharat College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Kanhor, Badlapur (West)",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

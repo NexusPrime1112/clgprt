@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639840671",
+  "name": "Jntuh University College Of Engineering Jagtial",
+  "state": "Telangana",
+  "city": "Karimnagar",
+  "address": "Nachupally(Kondagattu) Kodimial (M) Karimnagar (Dt)",
+  "institution_type": "Government",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Engineering Design",
+    "Cyber Security",
+    "Digital Systems And Computer Electronics",
+    "Power Systems"
+  ]
+}

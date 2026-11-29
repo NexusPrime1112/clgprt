@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643633294",
+  "name": "Dhanalakshmi Srinivasan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Perambalur",
+  "address": "Thuraiyur Road, Perambalur-621212",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Biomedical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Masters In Computer Applications",
+    "Cad Cam",
+    "Food Technology",
+    "Aeronautical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642883575",
+  "name": "Sri Rangapoopathi College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Alampoondi Village & Post, Gingee Taluk, Villupuram District",
+  "institution_type": "Private-Self Financing",
+  "university": "Directorate Of Technical Education, Tamil Nadu",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

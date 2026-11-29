@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44642765351",
+  "name": "Siddhartha Institute Of Technology And Sciences",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Narapally, Korremula Road, Ghatakesar Mandal, Ranga Reddy Dist. Hyderabad-501301. Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics And Electrical Drives",
+    "Civil Engineering",
+    "Vlsi System Design",
+    "Embedded Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Engineering(Software Engineering)",
+    "Computer Science And Engineering (Iot)"
+  ]
+}

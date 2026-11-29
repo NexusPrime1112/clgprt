@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643252719",
+  "name": "M.E.T. Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "No:13/142A9/9, Mogals Garden, Chenbagaramanputhur, Thovalai Taluk, Kanyakumari Dist. Tamil Nadu, Pincode: 629304",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Construction Engineerng And Management",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Manufacturing Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

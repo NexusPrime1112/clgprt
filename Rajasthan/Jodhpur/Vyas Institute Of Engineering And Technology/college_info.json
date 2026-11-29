@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641905978",
+  "name": "Vyas Institute Of Engineering And Technology",
+  "state": "Rajasthan",
+  "city": "Jodhpur",
+  "address": "Near Kudi Hod, Village Jhalamand, Pali Road, Jodhpur-342005",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

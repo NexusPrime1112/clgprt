@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640455490",
+  "name": "Dr. A. D. Shinde College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Guddai A/P: Bhadgaon Tal: Gadhinglaj Dist : Kolhapur",
+  "institution_type": "Private-Self Financing",
+  "university": "Shivaji University, Kolhapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical And Mechatronics Engineering(Additive Manufacturing)",
+    "Civil Engineering",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Computer Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

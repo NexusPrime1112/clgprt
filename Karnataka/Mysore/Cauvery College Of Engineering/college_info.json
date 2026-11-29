@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44797318977",
+  "name": "Cauvery College Of Engineering",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "134/2, 131/1, 2D, 2E, 2F, Kbl Layout, Alanahalli, Mysuru, Karnataka Ã¢Â¬Â 570028",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Information Science And Engineering"
+  ]
+}

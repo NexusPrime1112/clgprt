@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640950700",
+  "name": "Paavai College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Paavai Nagar, Nh-7, Pachal Namakkal-637018, Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Master Of Computer Applications",
+    "Power Electronics And Drives",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638765626",
+  "name": "Mother'S Institute Of Technology",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "A-4, Mega Industrial Park, Bihta, Patna",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering"
+  ]
+}

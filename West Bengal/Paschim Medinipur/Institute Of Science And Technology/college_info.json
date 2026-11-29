@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642871688",
+  "name": "Institute Of Science And Technology",
+  "state": "West Bengal",
+  "city": "Paschim Medinipur",
+  "address": "Dhurabila, Dhamkuria, Chandrakona Town, Paschim Mednipur",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Machines And Drives",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Applied Electronics And Instrumentation Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Master Of Computer Applications",
+    "Electrical Engineering",
+    "Electronics And Communcation Engineering"
+  ]
+}

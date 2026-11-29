@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643384859",
+  "name": "K.L.S. Gogte Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "\"Jnana Ganga\", Udyambag,",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Structural Engineering",
+    "Digital Communications And Networking",
+    "Machine Design",
+    "Aeronautical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

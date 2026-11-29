@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641206339",
+  "name": "Bangalore Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "K.R.Road, V.V.Pura, Bangalore-560004",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Science And Engineering",
+    "Structural Engineering",
+    "Vlsi",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

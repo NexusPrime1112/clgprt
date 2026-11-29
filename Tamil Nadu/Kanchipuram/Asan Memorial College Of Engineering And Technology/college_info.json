@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643673260",
+  "name": "Asan Memorial College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Asan Nagar 9Th Kilometer Chengalpattu-Mahabalipuram Highway Post Box No:6 Chengalpattu-603001",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642902355",
+  "name": "Mar Ephraem College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Malankara Hills, Elavuvillai, Kanyakumari",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Applied Electronics",
+    "Manufacturing Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

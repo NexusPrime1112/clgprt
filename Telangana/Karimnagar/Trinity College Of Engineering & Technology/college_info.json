@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642942266",
+  "name": "Trinity College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Karimnagar",
+  "address": "Karimnagar-505001",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

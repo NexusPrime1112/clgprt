@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639346453",
+  "name": "Lendi Institute Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Vizianagaram",
+  "address": "Jonnada Village Via 5Th Apsp Battalion Denkada Mandal Vizianagaram Dist - 535 005",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded System And Vlsi Design",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Power System And Control Automation",
+    "Machine Design",
+    "Computer Science And Systems Engineering",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

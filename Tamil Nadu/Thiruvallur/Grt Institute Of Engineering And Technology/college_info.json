@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641998379",
+  "name": "Grt Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Grt Mahalakshmi Nagar Chennai-Tirupathi High Way Tiruttani-631209",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

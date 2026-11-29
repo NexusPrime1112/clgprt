@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643809376",
+  "name": "Nielit Deemed To Be University",
+  "state": "Punjab",
+  "city": "Rupnagar",
+  "address": "Birla Farms, Bada Phull",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Nielit Deemed To Be University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence",
+    "Data Engineering",
+    "Cyber Forensics And Information Security",
+    "Iot And Sensor Systems",
+    "Automotive Electronics",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

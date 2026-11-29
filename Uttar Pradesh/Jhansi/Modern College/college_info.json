@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643830920",
+  "name": "Modern College",
+  "state": "Uttar Pradesh",
+  "city": "Jhansi",
+  "address": "Department Of Engineering & Technology, Kochabhawar, Kanpur Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

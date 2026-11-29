@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642475387",
+  "name": "Techno Institute Of Engineering And Management",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "Banipur College Road, Banipur, Habra 24 Parganas(North) West Bengal - 743233",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Computer Science"
+  ]
+}

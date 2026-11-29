@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640968366",
+  "name": "Sri Venkateshwaraa College Of Engineering & Technology",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "No.13-A, Pondy-Villupuram Main Road, Ariyur (Pangur),Puducherry -605102.",
+  "institution_type": "Private-Self Financing",
+  "university": "Pondicherry University, Pondicherry",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

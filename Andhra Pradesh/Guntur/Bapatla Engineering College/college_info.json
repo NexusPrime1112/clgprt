@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642178560",
+  "name": "Bapatla Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Mahatmajipurm G.B.C Road Bapatla Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Acharya Nagarjuna University, Guntur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Cad/Cam Engineering",
+    "Communication Engineering And Signal Processing",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Information Technology",
+    "Power Systems",
+    "Mechanical Engineering",
+    "Computer Science & Engineering (Cyber Security )",
+    "Computer Science & Engineering (Data Science )",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

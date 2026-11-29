@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643445322",
+  "name": "Ganadipathy Tulsi'S Jain Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Chittoor-Cuddalore Road, Kaniyambadi, Vellore.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

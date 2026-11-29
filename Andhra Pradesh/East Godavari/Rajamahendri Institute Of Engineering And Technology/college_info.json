@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641907682",
+  "name": "Rajamahendri Institute Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Bhoopalapatanm, Near Pidimgoyyi, Rajahmundry, Andhra Pradesh-533103.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

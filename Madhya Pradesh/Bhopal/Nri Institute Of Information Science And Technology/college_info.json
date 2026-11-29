@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642477618",
+  "name": "Nri Institute Of Information Science And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "1, Sajjan Singh Nagar, Opp. Patel Nagar, Raisen Road, Bhopal - 462021(Mp)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Advanced Production Systems",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Digital Communications",
+    "Power Electronics",
+    "Vlsi Design And Embedded Systems",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Information Technology"
+  ]
+}

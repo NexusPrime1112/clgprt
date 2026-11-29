@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641437972",
+  "name": "Siddartha Educational Academy Group Of Institutions",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "Chintagunta Village, Near C. Gollapalli, Tirupati (Rural) - 517 505 Chittoor Dist A.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Digital Electronics And Communication Systems",
+    "Structural Engineering",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640153222",
+  "name": "J.K. Institute Of Engineering",
+  "state": "Chhattisgarh",
+  "city": "Bilaspur",
+  "address": "J.K. Institute Of Engineering, Near Gatora Railway Station Bilaspur",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Data Sciences"
+  ]
+}

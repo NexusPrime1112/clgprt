@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643834669",
+  "name": "Maharana Pratap Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Gorakhpur",
+  "address": "Lachhipur, Sonauli Road, Gorakhnath",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Data Sciences",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security",
+    "Information Technology",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

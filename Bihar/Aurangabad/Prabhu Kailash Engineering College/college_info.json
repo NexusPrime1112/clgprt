@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643206036",
+  "name": "Prabhu Kailash Engineering College",
+  "state": "Bihar",
+  "city": "Aurangabad",
+  "address": "Sanathua More, Auranagabad, Bihar",
+  "institution_type": "Private-Self Financing",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai)",
+    "Civil Engineering",
+    "Agricultural Engineering"
+  ]
+}

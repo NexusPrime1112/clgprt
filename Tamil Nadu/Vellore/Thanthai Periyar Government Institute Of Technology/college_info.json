@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639673844",
+  "name": "Thanthai Periyar Government Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Bagayam Vellore-2",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Manufacturing Engineering",
+    "Applied Electronics",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Robotics And Automation"
+  ]
+}

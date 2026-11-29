@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642788529",
+  "name": "Teegala Krishna Reddy Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Survey No: 56,57 Medbowli, Meerpet, Saroor Nagar, Hyderabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Embedded System And Vlsi Design",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

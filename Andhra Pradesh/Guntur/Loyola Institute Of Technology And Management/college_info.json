@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643161439",
+  "name": "Loyola Institute Of Technology And Management",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Loyola Nagar, Dhulipalla (Village), Sattenapalli (Mandal), Guntur (Dist.), Andhra Pradesh. Pin Code: 522 412.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

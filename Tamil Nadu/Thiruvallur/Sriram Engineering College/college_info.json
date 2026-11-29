@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641556259",
+  "name": "Sriram Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Perumalpattu, Veppampattu R.S. Tiruvallur District 602 024",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Applied Electronics",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business Systems"
+  ]
+}

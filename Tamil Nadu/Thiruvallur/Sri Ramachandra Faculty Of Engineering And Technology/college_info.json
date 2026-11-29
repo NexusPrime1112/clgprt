@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638818820",
+  "name": "Sri Ramachandra Faculty Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Sri Ramachandra Institute Of Higher Education And Research (Deemed University) No.1, Ramachandra Nagar, Porur, Chennai, Tamil Nadu 600116",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "B. Tech - Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security And Internet Of Things)",
+    "Computer Science And Medical Engineering (Artificial Intelligence And Data Analytics)",
+    "B.Tech. Computer Science And Engineering (Artificial Intelligence And Data Analytics)",
+    "Electronics & Communication Engg"
+  ]
+}

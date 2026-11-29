@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640161112",
+  "name": "Vemu Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "P.Kothakota, (Near Pakala) Puthalapattu Mandal Chittoor District Andhra Pradesh Pin-517 112",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics And Electrical Drives",
+    "Machine Design",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Embedded System And Vlsi",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "\"Computer Science And Engineering (Artificial Intelligence )\"",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643019565",
+  "name": "Guru Tegh Bahadur Institute Of Technology",
+  "state": "Delhi",
+  "city": "New Delhi",
+  "address": "G - 8 Area Rajouri Garden",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643447174",
+  "name": "Engineering College,Ajmer",
+  "state": "Rajasthan",
+  "city": "Ajmer",
+  "address": "Jaipur Beawer Highway Nh-8 Barliya Circle",
+  "institution_type": "Government",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electronics Instrumentation And Control Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Digital Communications",
+    "Micro Electronics",
+    "Communication And Information Systems",
+    "Computer Science And Engineering",
+    "Software Engineering",
+    "Production Engineering",
+    "Masters In Computer Applications",
+    "Renewable Energy",
+    "Power Systems",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

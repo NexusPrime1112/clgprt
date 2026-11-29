@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643225473",
+  "name": "Govt. Engineering College, Barton Hill",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Barton Hill, Vanchiyoor P.O., Trivandrum - 695035",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Translational Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Network Engineering",
+    "Civil Engineering",
+    "Signal Processing",
+    "Mechatronics",
+    "Machine Design",
+    "Power System And Control",
+    "Power Electronics And Drives",
+    "Artificial Intelligence And Data Science"
+  ]
+}

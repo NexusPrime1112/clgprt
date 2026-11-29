@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642717660",
+  "name": "Gurunanak Institute Of Technology",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "157/F, Nilgunj Road, Panihati, Sodepur, Kolkata-700114",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Electronics And Computer Science",
+    "Food Technology",
+    "Information Technology",
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44641780438",
+  "name": "Kcg College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Rajiv Gandhi Salai Karapakkam Chennai - 600 097",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Manufacturing Engineering",
+    "Automobile Engineering",
+    "Fashion Technology",
+    "Aerospace Engineering",
+    "Mechatronics Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

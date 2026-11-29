@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641666673",
+  "name": "University Science Instrumentation Centre",
+  "state": "West Bengal",
+  "city": "Nadia",
+  "address": "University Of Kalyani, Ghoshpara, Kalyani, Nadia, W. Bengal",
+  "institution_type": "Government",
+  "university": "Kalyani University, Nadia",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Communication Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Information Technology",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

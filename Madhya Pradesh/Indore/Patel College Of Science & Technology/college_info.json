@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643152488",
+  "name": "Patel College Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Ralamandal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Digital Communication",
+    "Software Systems",
+    "Vlsi",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

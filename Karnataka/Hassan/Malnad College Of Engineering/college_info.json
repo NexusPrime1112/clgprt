@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44639841715",
+  "name": "Malnad College Of Engineering",
+  "state": "Karnataka",
+  "city": "Hassan",
+  "address": "P.B. No. 21, Salagame Road Hasssan",
+  "institution_type": "Govt aided",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Digital Electronics And Communication Systems",
+    "Computer Aided Design Of Structures",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Power And Energy System",
+    "Computer Science And Business Systems",
+    "Artificial Intelligence And Data Science",
+    "Robotics And Artificial Intelligence",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

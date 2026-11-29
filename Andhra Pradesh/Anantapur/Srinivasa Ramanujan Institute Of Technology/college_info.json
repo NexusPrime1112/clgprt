@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641661379",
+  "name": "Srinivasa Ramanujan Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Anantapur",
+  "address": "Rotarypuram (Village) B K Samudram (Mandal) Anantapur (District)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science",
+    "Electrical Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)"
+  ]
+}

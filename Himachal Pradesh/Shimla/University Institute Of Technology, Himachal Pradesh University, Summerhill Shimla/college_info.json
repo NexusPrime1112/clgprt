@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640234321",
+  "name": "University Institute Of Technology, Himachal Pradesh University, Summerhill Shimla",
+  "state": "Himachal Pradesh",
+  "city": "Shimla",
+  "address": "Silverwood Estate, Near Police Chawki, H.P.University, Summerhill Shimla",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Electronics And Communication Engineering",
+    "Power And Energy System",
+    "Geotechnical Engineering"
+  ]
+}

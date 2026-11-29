@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640957989",
+  "name": "Shridevi Institute Of Engineering And Technology",
+  "state": "Karnataka",
+  "city": "Tumkur",
+  "address": "Marelenahally, Sira Road Tumkur",
+  "institution_type": "Private-Self Financing",
+  "university": "Vesveswaraiah Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Computer Aided Design Of Structures",
+    "Computer Science & Engineering",
+    "Vlsi And Embedded Systems",
+    "Artificial Intelligence And Data Science",
+    "Cyber Security",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642168643",
+  "name": "Kings College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Punalkulam Village Gandarvakkottai (Tk) Pudukkottai (Dist)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Vlsi Design",
+    "Power Electronics And Drives",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

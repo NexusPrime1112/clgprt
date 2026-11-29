@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643790355",
+  "name": "Biju Patnaik University Of Technology Odisha",
+  "state": "Odisha",
+  "city": "Sundergarh",
+  "address": "Chhend Rourkela",
+  "institution_type": "State Government University",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Water Resource Engineering",
+    "Computer Science And Engineering",
+    "Power Systems Engineering",
+    "Power Electronics And Drives",
+    "Vlsi And Embedded Systems",
+    "Machine Design",
+    "Heat Power And Thermal Engineering",
+    "Production Technology And Management",
+    "Signal Processing And Communications"
+  ]
+}

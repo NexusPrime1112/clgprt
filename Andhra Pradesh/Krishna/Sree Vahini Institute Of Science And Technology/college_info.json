@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642366080",
+  "name": "Sree Vahini Institute Of Science And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Behind Ganesh Temple Bye Pass Road Tiruvuru Krishna (Dt) Andhra Pradesh Pin-521235",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Machine Design",
+    "Vlsi And Embedded Systems",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Vlsi",
+    "Power Systems",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

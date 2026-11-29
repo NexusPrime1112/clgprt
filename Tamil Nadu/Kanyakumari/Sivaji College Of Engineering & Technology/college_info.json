@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643116926",
+  "name": "Sivaji College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Manivilai Manivilai.P.O",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Construction Engineerng And Management",
+    "Computer Science & Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Biomedical Engineering"
+  ]
+}

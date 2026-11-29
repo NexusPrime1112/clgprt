@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643391227",
+  "name": "Kcc Institute Of Technology And Management",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "2B & 2C, Knowledge Park Iii, Greater Noida Gautambudh Nagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering"
+  ]
+}

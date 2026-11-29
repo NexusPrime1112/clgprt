@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642262360",
+  "name": "Jaya College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Poonamallee By Pass Road, Parivakkam Chennai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Medical Electronics Engineering"
+  ]
+}

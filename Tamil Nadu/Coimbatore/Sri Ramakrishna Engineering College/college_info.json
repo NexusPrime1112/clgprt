@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643177785",
+  "name": "Sri Ramakrishna Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Vattamalaipalayam, N.G.G.O Colony(Post), Coimabatore-641022. Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Vlsi Design",
+    "Electronics & Communication Engg",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Aeronautical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Civil Engineering",
+    "Nano Science And Technology",
+    "Embedded Systems Technologies",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Robotics And Artificial Intelligence"
+  ]
+}

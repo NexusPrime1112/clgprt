@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638283141",
+  "name": "Deccan Group Of Institutions",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Dar-Us-Salam, Nampally",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Engineering"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643365196",
+  "name": "Thiagarajar College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Tiruparankundram Madurai 625 015",
+  "institution_type": "Govt aided",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechatronics",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Communication Systems",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Science And Business System",
+    "Construction Engineering And Management",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642116426",
+  "name": "Kasegaon Education Societys Rajarambapu Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Sangli",
+  "address": "Rajaramnagar, Sakharale, Tal. Walwa, Dist. Sangli",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Information Technology",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Construction Management",
+    "Design Engineering",
+    "Electronics Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Computer Science And Engineering",
+    "Power Systems And Power Electronics",
+    "Mechanical Engineering (Thermal Engg)",
+    "Mechatronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Robotics And Automation"
+  ]
+}

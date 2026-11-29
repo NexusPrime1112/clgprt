@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639930565",
+  "name": "Sant Gajanan Maharaj College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Site - Chinchewadi, Tal- Gadhinglaj,",
+  "institution_type": "Private-Self Financing",
+  "university": "Shivaji University, Kolhapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering (Bio-Medical Engineering)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

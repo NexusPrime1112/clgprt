@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44640314111",
+  "name": "Surya School Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Udaya Nager, Vellamodi Jn, Esanthangu, Azhikkal Post, Kanyakumari District, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer And Communication Engineering",
+    "Computer Science And Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business System",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Fashion Technology",
+    "Safety And Fire Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640917335",
+  "name": "N.S.N. College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Karur",
+  "address": "N. S. N. Kalvi Nagar Karur-Madurai Nh-7 Manalmedu Thalapatti(Po)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Industrial Safety And Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

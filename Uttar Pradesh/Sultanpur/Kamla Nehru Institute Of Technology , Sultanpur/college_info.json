@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642813486",
+  "name": "Kamla Nehru Institute Of Technology , Sultanpur",
+  "state": "Uttar Pradesh",
+  "city": "Sultanpur",
+  "address": "Kamla Nehru Institute Of Technology, Sultanpur 228118 (U.P)",
+  "institution_type": "Govt aided",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronic Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Geotechnical And Geoenvironmental Energy",
+    "Power Electronics And Drives",
+    "Thermal Engineering",
+    "Communication Engineering"
+  ]
+}

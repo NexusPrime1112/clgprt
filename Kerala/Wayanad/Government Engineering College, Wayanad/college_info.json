@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641326203",
+  "name": "Government Engineering College, Wayanad",
+  "state": "Kerala",
+  "city": "Wayanad",
+  "address": "Government Engineering College Waynad, Thalappuzha P.O, Manathavady, Wayanad District, Kerala State. Pin-670644",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Communication Engineering And Signal Processing",
+    "Computer Science And Engineering (Networks & Security)",
+    "Mechanical Engineering",
+    "Civil And Environmental Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

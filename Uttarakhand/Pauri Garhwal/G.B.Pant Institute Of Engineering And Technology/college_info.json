@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643274659",
+  "name": "G.B.Pant Institute Of Engineering And Technology",
+  "state": "Uttarakhand",
+  "city": "Pauri Garhwal",
+  "address": "Ghurdauri, Pauri Garhwal Uttarakhand-246194",
+  "institution_type": "Govt aided",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Digital Signal Processing",
+    "Mechanical Engineering",
+    "Production Engineering",
+    "Power Systems",
+    "Infrastructure Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Mechanical Engineering (Manufacturing Engineering)",
+    "Geotechnology",
+    "Thermal Engineering",
+    "Electronics And Communcation Engineering"
+  ]
+}

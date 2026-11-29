@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44643657099",
+  "name": "Rajiv Gandhi Institute Of Technology,Kottayam",
+  "state": "Kerala",
+  "city": "Kottayam",
+  "address": "Velloor P O, Pamapady, Kottayam 686501",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems And Renewable Energy",
+    "Engineering Design",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Industrial Engineering And Management",
+    "Industrial Drives And Control",
+    "Advanced Electronics And Communication Engineering",
+    "Transportation Engineering",
+    "Advanced Communication And Information System",
+    "Computer Science & Engineering",
+    "Structural Engineering And Construction Management",
+    "Robotics And Artificial Intelligence",
+    "Electrical And Computer Engineering",
+    "Data Sciences",
+    "Electric Vehicle Technology"
+  ]
+}

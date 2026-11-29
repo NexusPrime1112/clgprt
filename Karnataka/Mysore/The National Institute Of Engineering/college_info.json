@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642509738",
+  "name": "The National Institute Of Engineering",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Manandavadi Road Mysore",
+  "institution_type": "Govt aided",
+  "university": "Visvesvaraya Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Hydraulics Engineering",
+    "Information Technology",
+    "Industrial Automation And Robotics",
+    "Structural Engineering",
+    "Computer Networking And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Power Systems And Power Electronics",
+    "Embedded System & Computing"
+  ]
+}

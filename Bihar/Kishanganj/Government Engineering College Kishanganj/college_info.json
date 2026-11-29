@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638220667",
+  "name": "Government Engineering College Kishanganj",
+  "state": "Bihar",
+  "city": "Kishanganj",
+  "address": "Campus Of Government Polytechnic Kishanganj, P.O- Nainagachhi, Block- Thakurganj, Pin- 855116, Mahesh Bathna, Kishanganj, Bihar, 855116",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

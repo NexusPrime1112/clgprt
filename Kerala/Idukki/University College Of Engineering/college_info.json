@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640153837",
+  "name": "University College Of Engineering.",
+  "state": "Kerala",
+  "city": "Idukki",
+  "address": "University College Of Engineerng Muttom P.O. Thodupuzpha Idukki (Dist) Kerala Pin 685 587",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Polymer Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

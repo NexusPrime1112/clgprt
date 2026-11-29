@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643854717",
+  "name": "National Institute Of Electronics And Information Technology Nielit Patna",
+  "state": "Bihar",
+  "city": "Patna",
+  "address": "Nielit Patna Near Iit Patna Amhara Bihta Patna 801106",
+  "institution_type": "Government",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Information Technology",
+    "Internet Of Things (Iot)"
+  ]
+}

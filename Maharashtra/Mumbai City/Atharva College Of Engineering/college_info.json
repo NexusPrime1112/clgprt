@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642933572",
+  "name": "Atharva College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "Plot 8-12, Charkop Naka, Malad Marve Road,Malad West",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Electronics And Computer Science",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638300113",
+  "name": "Trinity Academy Of Engineering, Pune",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S.No.25 & 27,At-Pisoli,Post-Yewalewadi,Near Bopdevghat,Tal-Haveli,Pune.",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Design Engineering",
+    "Construction Management",
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Masters In Computer Applications"
+  ]
+}

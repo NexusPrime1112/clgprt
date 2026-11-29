@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640269492",
+  "name": "Rvs School Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "R.V.S. Nagar N.Paraipatti Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Automobile Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Mechanical Engineering",
+    "Aeronautical Engineering",
+    "Computer Science & Engineering",
+    "Engineering Design",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business Systems"
+  ]
+}

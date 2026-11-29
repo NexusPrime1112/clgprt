@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643183038",
+  "name": "Vaageswari College Of Engineering",
+  "state": "Telangana",
+  "city": "Karimnagar",
+  "address": "Beside Lmd Police Station, Ramakrishna Colony",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Power Electronics",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

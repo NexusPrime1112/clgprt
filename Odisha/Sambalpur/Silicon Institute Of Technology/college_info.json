@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642235002",
+  "name": "Silicon Institute Of Technology",
+  "state": "Odisha",
+  "city": "Sambalpur",
+  "address": "Silicon West, Sason Sambalpur Orissa 768200",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering"
+  ]
+}

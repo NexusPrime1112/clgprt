@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642644223",
+  "name": "R. C. Patel Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Dhule",
+  "address": "Near Nimzari Naka,Shahada Road, Shirpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

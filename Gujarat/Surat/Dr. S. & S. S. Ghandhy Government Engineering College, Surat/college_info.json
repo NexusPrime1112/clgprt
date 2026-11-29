@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643427751",
+  "name": "Dr. S. & S. S. Ghandhy Government Engineering College, Surat.",
+  "state": "Gujarat",
+  "city": "Surat",
+  "address": "Dr. S & S.S. Gandhy Engineering College Campus, Majura Gate, Opp Rto, Surat- 395001",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Environmental Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil(Water Resource Engineering)",
+    "Electronics And Communication(Wireless Communication Systems And Networks)",
+    "Electronics And Instrumentation Engineering",
+    "Computer Engineering"
+  ]
+}

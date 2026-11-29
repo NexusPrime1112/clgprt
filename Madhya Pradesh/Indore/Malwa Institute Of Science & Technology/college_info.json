@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639547959",
+  "name": "Malwa Institute Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Village - Limbodagari, Post - Palia, Via - Hatod, District - Indore (Mp)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Structural Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

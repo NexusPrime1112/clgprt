@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643443315",
+  "name": "Bagula Mukhi College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Village Mugaliya Kot, Near Sukhi Sevaniya, Vidisha Road, Bhopal (M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Thermal Engineering",
+    "Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

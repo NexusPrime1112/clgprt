@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44642661291",
+  "name": "Mahendra Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Mahendhirapuri, Mallasamudram West, Vadugapalayam Post, Trichengodu Tk., Namakkal Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Construction Engineerng And Management",
+    "Manufacturing Engineering",
+    "Aeronautical Engineering",
+    "Communication Systems",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Mechatronics",
+    "Control Systems",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Cyber Security"
+  ]
+}

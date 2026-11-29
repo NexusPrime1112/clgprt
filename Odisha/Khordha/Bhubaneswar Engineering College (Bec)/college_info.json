@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643060122",
+  "name": "Bhubaneswar Engineering College (Bec)",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Nk Nagar,At-Gramadiha,Pittapally Bhubaneswar",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Agriculture Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Aircraft Maintenance Engineering",
+    "Food Engineering And Technology",
+    "Electrical And Computer Engineering",
+    "Mechanical And Mechatronics Engineering(Additive Manufacturing)",
+    "Civil And Environmental Engineering"
+  ]
+}

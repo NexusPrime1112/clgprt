@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44638531848",
+  "name": "Christ Deemed To Be University Kengeri Campus",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Kanminike, Kumbalgodu Post, Bengaluru 560074",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Data Science",
+    "Vlsi And Embedded Systems",
+    "Electric Vehicle Technology",
+    "Structural Engineering",
+    "Machine Design",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Computer Engineering",
+    "Robotics And Mechatronics",
+    "Computer Science And Engineering (Iot)",
+    "Automotive Systems",
+    "Material Science And Technology",
+    "Computer Science And Systems Engineering"
+  ]
+}

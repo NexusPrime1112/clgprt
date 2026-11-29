@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44638179750",
+  "name": "Institute Of Technology & Management",
+  "state": "Madhya Pradesh",
+  "city": "Gwalior",
+  "address": "Itm Universe Campus, Opp. Sithouli Railway Station, Nh-75, Jhansi Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Vlsi",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Chemical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

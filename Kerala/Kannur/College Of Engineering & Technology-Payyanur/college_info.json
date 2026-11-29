@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640835547",
+  "name": "College Of Engineering & Technology-Payyanur",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "Near Thrikkuttery Temple, Kaithappuram P.O, Mathamangalam, Kannur District",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

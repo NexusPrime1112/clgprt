@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641881829",
+  "name": "Hitkarni College Of Engineering & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Hitkarini Hills, Dumna Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering",
+    "Structural Engineering"
+  ]
+}

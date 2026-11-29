@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640183713",
+  "name": "Tirumala Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Jonnalagadda, Narasaraopet- 522601 Guntur(Dt)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Digital Electronics And Communication Systems"
+  ]
+}

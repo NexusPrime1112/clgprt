@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642656766",
+  "name": "Chouksey Engineering College",
+  "state": "Chhattisgarh",
+  "city": "Bilaspur",
+  "address": "Nh 200 Lal Khadan Masturi Road Bilaspur Chhattisgarh",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Digital Electronics",
+    "Production Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

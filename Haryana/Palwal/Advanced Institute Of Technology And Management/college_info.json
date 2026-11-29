@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643306406",
+  "name": "Advanced Institute Of Technology And Management",
+  "state": "Haryana",
+  "city": "Palwal",
+  "address": "70 Km , Delhi - Mathura Road V.P.O : Aurangabad Tehsil : Hodal District : Palwal (Haryana)",
+  "institution_type": "Private-Self Financing",
+  "university": "Ymca University Of Science And Technology, Faridabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Fire Technology And Safety"
+  ]
+}

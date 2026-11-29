@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643247200",
+  "name": "Vision Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Aligarh",
+  "address": "Shahpur, Madrok Aligarh-Agra Highway Aligarh",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Agriculture Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

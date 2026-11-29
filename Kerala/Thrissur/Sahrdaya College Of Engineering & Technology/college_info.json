@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640511530",
+  "name": "Sahrdaya College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Pb No. 17 Kodakara Thrissur Kerala - 680 684",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Biotechnology",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Embedded Systems",
+    "Industrial Biotechnology"
+  ]
+}

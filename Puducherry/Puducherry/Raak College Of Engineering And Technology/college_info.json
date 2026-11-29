@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640398383",
+  "name": "Raak College Of Engineering And Technology",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "#1, Muthupillaipalayam Road, G.N. Palayam, Puducherry - 605010",
+  "institution_type": "Private-Self Financing",
+  "university": "Pondicherry University, Pondicherry",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Robotics And Automation"
+  ]
+}

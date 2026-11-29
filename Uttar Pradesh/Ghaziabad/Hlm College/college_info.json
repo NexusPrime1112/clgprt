@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642540176",
+  "name": "Hlm College",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "11Th Km Stone Main Delhi-Meerut Road Basantpur Sainthli Ghaziabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Computer Applications"
+  ]
+}

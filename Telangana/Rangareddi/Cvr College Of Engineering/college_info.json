@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44640132925",
+  "name": "Cvr College Of Engineering",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Vastunagar Mangalpalli (V), Ibrahimpatan Ibrahimpatan (M) Ranga Reddy Dist, Andhra Pradesh 501 510",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Vlsi System Design",
+    "Embedded Systems",
+    "Electrical Power Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence",
+    "Data Sciences",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business Systems",
+    "Information Technology",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

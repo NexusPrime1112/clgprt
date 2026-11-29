@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638689953",
+  "name": "Government Engineering College Lakhisarai",
+  "state": "Bihar",
+  "city": "Purnia",
+  "address": "Government Engineering College Lakhisarai, Shivsona, Halsi, Lakhisarai, Bihar 811311",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

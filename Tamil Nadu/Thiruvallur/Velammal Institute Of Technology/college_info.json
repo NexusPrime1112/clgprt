@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641308940",
+  "name": "Velammal Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Chennai - Kolkatta High Way Pancheeti Village Ponneri Taluk Thiruvallur District Pin 601 204",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Mechatronics",
+    "Artificial Intelligence And Data Science"
+  ]
+}

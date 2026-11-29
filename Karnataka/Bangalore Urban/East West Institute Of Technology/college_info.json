@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642893259",
+  "name": "East West Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Sy. No.63, Off Magadi Main Road, Vishwaneedam Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Digital Electronics",
+    "Computer Science And Engineering",
+    "Machine Design",
+    "Structural Engineering",
+    "Geotechnical Engineering",
+    "Masters In Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Computer Engineering"
+  ]
+}

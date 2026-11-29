@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640041236",
+  "name": "Konark Institute Of Science And Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Po. Box No. 21, Technopark, Jatni, Bhubaneswar.",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Thermal And Fluid Engineering",
+    "Civil Engineering",
+    "Power Engineering And Energy Systems"
+  ]
+}

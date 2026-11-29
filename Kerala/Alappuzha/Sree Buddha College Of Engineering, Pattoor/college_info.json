@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643359800",
+  "name": "Sree Buddha College Of Engineering, Pattoor",
+  "state": "Kerala",
+  "city": "Alappuzha",
+  "address": "Pattoor. Post (Via) Padanilam Alappuzha District Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology And Biochemical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Embedded Systems",
+    "Mechanical(Computer Integrated Manufacturing)",
+    "Structural Engineering",
+    "Electrical Machines",
+    "Artificial Intelligence And Machine Learning",
+    "Food Technology",
+    "Electronics And Computer Engineering"
+  ]
+}

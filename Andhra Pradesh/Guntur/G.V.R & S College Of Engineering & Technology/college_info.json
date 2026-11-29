@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643149442",
+  "name": "G.V.R & S College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Ganginenipuram, Near Budampadu, Guntur - 522 013.",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

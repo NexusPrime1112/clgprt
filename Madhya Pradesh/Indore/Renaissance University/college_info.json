@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44637347797",
+  "name": "Renaissance University",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Gram Revti, Behind Aurobindo Hospital, Sanwer Ujjain Road, Indore",
+  "institution_type": "State Private University",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Data Sciences",
+    "Information Technology",
+    "Computer Science And Information Technology",
+    "Electronics And Communication Engineering",
+    "Cloud Computing"
+  ]
+}

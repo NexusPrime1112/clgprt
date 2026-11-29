@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643555508",
+  "name": "Kamala Institute Of Technology & Science",
+  "state": "Telangana",
+  "city": "Karimnagar",
+  "address": "Singapur Village, Huzurabad Mandal Karimnagar Dist Ap",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

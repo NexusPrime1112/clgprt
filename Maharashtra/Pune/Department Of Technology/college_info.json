@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638501511",
+  "name": "Department Of Technology",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Savitribai Phule Pune University",
+  "institution_type": "Government",
+  "university": "Savitribai Phule Pune University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical And Biotechnology",
+    "Electronics And Electrical Technology",
+    "Mechanical And Materials Technology",
+    "Computer And Information Technology",
+    "Civil And Environmental Technology",
+    "Information Security",
+    "Data Sciences"
+  ]
+}

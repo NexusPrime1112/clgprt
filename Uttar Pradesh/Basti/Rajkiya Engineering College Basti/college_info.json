@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44644942791",
+  "name": "Rajkiya Engineering College Basti",
+  "state": "Uttar Pradesh",
+  "city": "Basti",
+  "address": "Bansi Road, Basti",
+  "institution_type": "Government",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics Engineering"
+  ]
+}

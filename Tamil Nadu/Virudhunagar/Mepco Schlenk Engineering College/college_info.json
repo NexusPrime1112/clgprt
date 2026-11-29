@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643663020",
+  "name": "Mepco Schlenk Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "Sivakasi, Mepco Engineering College Post - 626 005 Virudhunagar District, Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Biotechnology",
+    "Structural Engineering",
+    "Communication Systems",
+    "Industrial Safety",
+    "Masters In Computer Applications",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643105024",
+  "name": "Hi-Tech Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "766, 26Th Km, Delhi-Hapur Bypass, Nh-24",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Electrical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

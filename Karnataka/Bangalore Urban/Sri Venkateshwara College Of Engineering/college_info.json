@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642243544",
+  "name": "Sri Venkateshwara College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Vidyanagar, Bengaluru International Airport Road,Bettahalasur Post, Bengaluru North,Bengaluru - 562 157",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

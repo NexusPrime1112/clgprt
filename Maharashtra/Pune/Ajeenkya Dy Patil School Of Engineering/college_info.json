@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638187122",
+  "name": "Ajeenkya Dy Patil School Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Dr. D. Y. Patil Knoweldge City, S. No. 136, Charholi (Bk), Via Lohegaon, Tal.- Haveli",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Electronics And Communication Engineering (Vlsi And Embedded Systems)",
+    "Mechanical (Design Engineering)",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Structural Engineering",
+    "Construction Management"
+  ]
+}

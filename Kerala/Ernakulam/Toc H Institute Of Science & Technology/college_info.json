@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643167176",
+  "name": "Toc H Institute Of Science & Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Arakkunnam P.O., Mulanthuruthy Ernakulam 682313",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Safety And Fire Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Construction Engineerng And Management",
+    "Robotics And Automation",
+    "Electrical And Computer Engineering",
+    "Data Sciences"
+  ]
+}

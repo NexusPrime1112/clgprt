@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638115808",
+  "name": "Sir Issac Newton College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Nagapattinam",
+  "address": "Andhanapeetai Post, Pappakoil, Nagapattinam 611 102",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Applied Electronics",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Cad/Cam",
+    "Artificial Intelligence And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

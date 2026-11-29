@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638709074",
+  "name": "Bishop Jerome Institute",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Fatima College Road, Kollam - 691001",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

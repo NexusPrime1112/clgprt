@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640671817",
+  "name": "Vaigai College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Therkutheru, Melur Taluk, Madurai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering"
+  ]
+}

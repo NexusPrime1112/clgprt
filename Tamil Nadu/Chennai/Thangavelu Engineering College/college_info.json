@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643422125",
+  "name": "Thangavelu Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "Rajiv Gandhi Salai Karapakkam Chennai - 600 097",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Aided Design",
+    "Power Electronics And Drives",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Communication Systems",
+    "Artificial Intelligence And Data Science"
+  ]
+}

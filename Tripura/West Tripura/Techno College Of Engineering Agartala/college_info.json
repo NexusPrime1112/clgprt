@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640190697",
+  "name": "Techno College Of Engineering Agartala",
+  "state": "Tripura",
+  "city": "West Tripura",
+  "address": "Maheshkhola, Po:Anandanagar, Ps: Amtali,",
+  "institution_type": "Private-Self Financing",
+  "university": "Tripura University, Agartala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Electrical And Computer Engineering",
+    "Microelectronics And Vlsi Design"
+  ]
+}

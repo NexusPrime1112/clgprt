@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44640137795",
+  "name": "Malla Reddy Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Maisammguda,Gundlapochampally (Village), Medchal (Mandal) Ranga Reddy (Dist) Secunderabad - 500 014",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Malla Reddy (Mr) Deemed To Be University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Power Systems",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Thermal Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Biotechnology",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Applied Mathematics",
+    "Construction Engineering And Management"
+  ]
+}

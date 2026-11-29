@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643346248",
+  "name": "Sri Manakula Vinayagar Engineering College",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "No.24 Mariamman Koil Street Madagadipet Puducherry",
+  "institution_type": "Private-Self Financing",
+  "university": "Pondicherry University, Pondicherry",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Instrumentation And Control Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Manufacturing Engineering",
+    "Vlsi And Embedded Systems",
+    "Mechatronics Engineering",
+    "Biomedical Engineering",
+    "Computer Science And Engineering And Business Systems",
+    "Computer And Communication Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science Engineering (Big Data Analytics)"
+  ]
+}

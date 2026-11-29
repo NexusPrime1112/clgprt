@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641474317",
+  "name": "Velammal College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Velammal Nagar, Viraganoor, Madurai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Manufacturing Engineering",
+    "Communication Systems",
+    "Network Engineering",
+    "Power Systems",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643787925",
+  "name": "Central University Of Karnataka",
+  "state": "Karnataka",
+  "city": "Gulbarga",
+  "address": "Kadaganchi, Aland Road",
+  "institution_type": "Central University",
+  "university": "Central University Of Karnataka, Karnataka",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Mathematics And Computing",
+    "Radio Frequency And Microwave Engineering",
+    "Power And Energy System"
+  ]
+}

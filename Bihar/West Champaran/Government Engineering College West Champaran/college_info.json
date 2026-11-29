@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638510444",
+  "name": "Government Engineering College West Champaran",
+  "state": "Bihar",
+  "city": "West Champaran",
+  "address": "Temporary Campus Motihari College Of Engineering, Motihari, Nh 28A, Furshatpur Bariyarpur, Motihari, Bihar 845401",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication (Signal Processing And Vlsi Technology)"
+  ]
+}

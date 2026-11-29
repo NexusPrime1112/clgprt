@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641882432",
+  "name": "Jct College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Pichanur, Coimbatore South Taluk, Coimbatore - 641105.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Food Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Petrochemical Technology",
+    "Power Electronics And Drives",
+    "Structural Engineering",
+    "Petroleum Engineering",
+    "Biotechnology And Biochemical Engineering",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

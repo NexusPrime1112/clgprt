@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44643024383",
+  "name": "Udaya School Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Udaya Nagar Vellamadi Junction, Ammandivilai Post, Kanyakumari District, Tamil Nadu, India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Communication Systems",
+    "Biotechnology",
+    "Electronics & Communication Engg",
+    "Biomedical Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Embedded Systems Technologies",
+    "Nano Science And Technology",
+    "Computer Aided Design And Manufacture",
+    "Civil Engineering",
+    "Power Systems Engineering",
+    "Aeronautical Engineering",
+    "Agricultural Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Robotics And Automation"
+  ]
+}

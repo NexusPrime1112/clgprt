@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642908548",
+  "name": "Loyola Institute Of Technology & Science",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "P.Bo.No.2, Thovalai - Rajavoor Road, Loyola Nagar, Theroor Village, Thovalai, Kanyakumari Dt.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Applied Electronics",
+    "Electrical And Electronics Engineering",
+    "Biomedical Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

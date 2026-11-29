@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642758060",
+  "name": "N.B.K.R.Institute Of Science & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Nellore",
+  "address": "Vidyanagar Kota Mandal Spsr Nellore Dist. Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Robotics And Artificial Intelligence",
+    "Vlsi System Design"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643454022",
+  "name": "St. John College Of Engineering And Management",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "St. John Technical Education Complex, Vevoor, Manor Road, Palghar (E), Thane District",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Computer Science",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

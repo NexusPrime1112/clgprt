@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642257663",
+  "name": "Bharati Vidyapeeth College Of Engineering, Navi Mumbai",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Sector-7, C.B.D., Belapur, Navi Mumbai-400614",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering-Product Design And Development",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Instrumentation Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Chemical Engineering"
+  ]
+}

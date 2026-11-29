@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641201866",
+  "name": "Sant Longowal Institute Of Engineering And Technology Sliet Deemed To Be University",
+  "state": "Punjab",
+  "city": "Sangrur",
+  "address": "Longowal",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Welding And Sheet Metal Engineering",
+    "Electronics & Communication Engg",
+    "Instrumentation And Control Engineering",
+    "Food Engineering And Technology",
+    "Manufacturing Systems Engineering",
+    "Chemical Engineering",
+    "Food Technology",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

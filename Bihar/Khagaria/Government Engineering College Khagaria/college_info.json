@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638790163",
+  "name": "Government Engineering College Khagaria",
+  "state": "Bihar",
+  "city": "Khagaria",
+  "address": "Government Engineering College Khagaria, At- Ranu, Post- Alauli, Block- Alauli, District- Khagaria",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

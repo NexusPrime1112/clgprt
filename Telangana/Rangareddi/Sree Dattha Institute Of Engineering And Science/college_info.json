@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642092007",
+  "name": "Sree Dattha Institute Of Engineering And Science",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Sheriguda(V), Ibrahimpatnam (M), R.R. District 501510",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics",
+    "Structural Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

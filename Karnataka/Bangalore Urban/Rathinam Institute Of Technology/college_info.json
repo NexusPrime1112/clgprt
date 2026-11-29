@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44796446933",
+  "name": "Rathinam Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Survey No. 137, Doddakammanahalli Village, Begur Hobli, Banglore South Bangalore 560076",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Science And Engineering",
+    "Electronics And Communication Engineering (Industry Integrated)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering"
+  ]
+}

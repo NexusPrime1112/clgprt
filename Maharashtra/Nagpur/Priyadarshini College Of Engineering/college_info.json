@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44641581627",
+  "name": "Priyadarshini College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Near C.R.P.F. Campus, Hingna Road, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Computer Technology",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Mechanical Engineering Design",
+    "Industrial Drives And Control",
+    "Vlsi",
+    "Electrical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Biotechnology",
+    "Chemical Engineering",
+    "Robotics And Artificial Intelligence",
+    "Industrial Iot",
+    "Structural Engineering"
+  ]
+}

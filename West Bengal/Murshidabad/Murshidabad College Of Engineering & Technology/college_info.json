@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643051188",
+  "name": "Murshidabad College Of Engineering & Technology",
+  "state": "West Bengal",
+  "city": "Murshidabad",
+  "address": "Banjetia, Berhampore Murshidabad",
+  "institution_type": "Govt aided",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering"
+  ]
+}

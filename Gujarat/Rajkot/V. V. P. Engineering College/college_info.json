@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642485642",
+  "name": "V. V. P. Engineering College",
+  "state": "Gujarat",
+  "city": "Rajkot",
+  "address": "Virda-Vajadi, Kalawad Road Rajkot",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Information Technology",
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Biotechnology"
+  ]
+}

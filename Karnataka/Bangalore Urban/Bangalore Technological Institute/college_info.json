@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638262765",
+  "name": "Bangalore Technological Institute",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Sy No.66/6,66/5,67/6,&67/5, Kodathi Village, Varthoor Hobli,Bangalore East Tq Bangalore Urban District",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics And Artificial Intelligence",
+    "Computer Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Information Science And Engineering"
+  ]
+}

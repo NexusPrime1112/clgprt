@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44642238760",
+  "name": "Abes Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Campus - 2, 19Th Km Stone, National Highway - 24, Vijay Nagar, Ghaziabad (Up)",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence )"
+  ]
+}

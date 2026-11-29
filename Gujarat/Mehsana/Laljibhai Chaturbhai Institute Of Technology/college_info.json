@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641676837",
+  "name": "Laljibhai Chaturbhai Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Mehsana",
+  "address": "Mehsana-Unjha State Highway",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Electronics And Communication(Vlsi System Design)",
+    "Computer Engineering(Software Engineering)",
+    "Mechanical(I.C. Engine And Automobile Engineering)",
+    "Machine Design",
+    "Power Electronics And Electrical Drives"
+  ]
+}

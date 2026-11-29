@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44641876621",
+  "name": "Rajasthan Institute Of Engineering & Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Bhankrota, Ajmer Road, Jaipur-302026",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Digital Communications",
+    "Power Systems",
+    "Vlsi",
+    "Production Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Software Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Design",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

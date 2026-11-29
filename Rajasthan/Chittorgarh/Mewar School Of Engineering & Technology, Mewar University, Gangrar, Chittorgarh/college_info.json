@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638841979",
+  "name": "Mewar School Of Engineering & Technology, Mewar University, Gangrar, Chittorgarh",
+  "state": "Rajasthan",
+  "city": "Chittorgarh",
+  "address": "Mewar University, Nh-79, Gangrar, Chittorgarh",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Chemical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

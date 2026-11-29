@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638832460",
+  "name": "Aurangabad College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "Gat No 52, Tuljapur Shivar,",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

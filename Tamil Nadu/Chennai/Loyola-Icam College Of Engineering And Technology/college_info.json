@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638825212",
+  "name": "Loyola-Icam College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "Loyola College Campus",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

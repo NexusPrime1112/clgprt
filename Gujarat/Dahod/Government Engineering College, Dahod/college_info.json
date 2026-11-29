@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643467113",
+  "name": "Government Engineering College, Dahod",
+  "state": "Gujarat",
+  "city": "Dahod",
+  "address": "Governemnt Engineering College, Zalod Road, Dahod-389151",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil(Structural Engineering)",
+    "Computer Aided Design Manufacture And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Engineering"
+  ]
+}

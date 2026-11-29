@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643182198",
+  "name": "Krishnasamy College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Cuddalore",
+  "address": "Nellikuppam Main Road, S. Kumarapuram, Cuddalore, Tamil Nadu, South India",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Embedded Systems Technologies",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

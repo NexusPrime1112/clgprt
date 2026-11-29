@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642833093",
+  "name": "Rajiv Gandhi College Of Engineering, Research And Technology",
+  "state": "Maharashtra",
+  "city": "Chandrapur",
+  "address": "Ballarpur Road, Babupeth",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mining Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

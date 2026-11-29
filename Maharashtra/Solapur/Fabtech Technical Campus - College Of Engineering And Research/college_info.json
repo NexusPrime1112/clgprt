@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639455494",
+  "name": "Fabtech Technical Campus - College Of Engineering And Research",
+  "state": "Maharashtra",
+  "city": "Solapur",
+  "address": "Pandharpur Road, Gat No. 565/1, Sangola, Taluka - Sangola,",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Telecommunications Engineering",
+    "Geotechnical Engineering",
+    "Computer Science And Engineering"
+  ]
+}

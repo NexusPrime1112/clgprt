@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642235710",
+  "name": "Jspm'S Rajarshi Shahu College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "S. No. 80, Pune-Mumbai Bypass Highway, Tathawade, Pune-411033",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Design Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Vlsi And Embedded Systems",
+    "Electrical Engineering",
+    "Computer Science And Business Systems",
+    "Automation And Robotics"
+  ]
+}

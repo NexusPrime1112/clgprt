@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643251601",
+  "name": "Saroj Institute Of Management And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Chand Sarai, Near Gosaiganj, Sultanpur Raod, Lucknow",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44640551266",
+  "name": "Karpaga Vinayaga College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Gst Road, Chinna Kolambakkam, Palayanoor Po, Madurantagam Tk,Kancheepuram Dist-603308 Tamilnadu, India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Automobile Engineering",
+    "Civil Engineering",
+    "Manufacturing Technology",
+    "Biomedical Engineering",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Big Data Analytics",
+    "Biometrics & Cyber Security",
+    "Computer Science And Engineering (Networks)"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640454710",
+  "name": "Avs Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Military Road, Ammapet, Salem",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Power Electronics And Drives",
+    "Engineering Design",
+    "Artificial Intelligence And Data Science",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

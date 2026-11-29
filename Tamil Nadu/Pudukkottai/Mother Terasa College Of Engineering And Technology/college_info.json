@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642618403",
+  "name": "Mother Terasa College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Mettusalai, Illuppur (Post & Taluk), Pudukkottai - Dist, Pin-622102.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems Engineering",
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Vlsi Design",
+    "Manufacturing Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems",
+    "Robotics And Automation"
+  ]
+}

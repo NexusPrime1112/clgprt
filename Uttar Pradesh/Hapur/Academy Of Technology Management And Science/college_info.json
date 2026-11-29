@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44754098183",
+  "name": "Academy Of Technology Management And Science",
+  "state": "Uttar Pradesh",
+  "city": "Hapur",
+  "address": "49 Km Mile Stone Village Acchejja",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science",
+    "Computer Science And Information Technology",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

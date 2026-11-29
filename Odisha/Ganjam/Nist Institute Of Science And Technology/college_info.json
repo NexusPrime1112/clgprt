@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641498450",
+  "name": "Nist Institute Of Science And Technology",
+  "state": "Odisha",
+  "city": "Ganjam",
+  "address": "Palur Hills, Berhampur, Orissa - 761008",
+  "institution_type": "State Private University",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Mechanical And Automation Engineering"
+  ]
+}

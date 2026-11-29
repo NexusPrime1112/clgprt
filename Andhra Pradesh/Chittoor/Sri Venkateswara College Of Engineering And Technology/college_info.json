@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44641924447",
+  "name": "Sri Venkateswara College Of Engineering And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "R.V.S Nagar, Tirupathi Road, Chittoor-517127 Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Power Electronics And Electrical Drives",
+    "Cad Cam",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Business Systems",
+    "Artificial Intelligence (Ai)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

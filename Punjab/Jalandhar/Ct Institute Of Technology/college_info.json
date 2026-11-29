@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44643760211",
+  "name": "Ct Institute Of Technology",
+  "state": "Punjab",
+  "city": "Jalandhar",
+  "address": "Vill. Shahpur, P.O. Udopur, Via Jamsher Khas, Distt. Jalandhar Pin-144020",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Iot)",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638520255",
+  "name": "Padmashri Dr. V.B. Kolte College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Buldhana",
+  "address": "Malkapur-443 101, Distt. Buldana.",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Computer Engineering",
+    "Mechanical Cad/Cam",
+    "Electrical Engineering (Electronics And Power)",
+    "Computer Aided Structural Engineering"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44753119674",
+  "name": "Sathyabama Institute Of Science And Technology Sriperumbudur Campus",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Vadamangalam, Sriperumbudur",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Sathyabama Institute Of Science And Technology, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Communication Engineering",
+    "Information Technology"
+  ]
+}

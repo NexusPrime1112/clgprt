@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44642677429",
+  "name": "Arunai Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tiruvannamalai",
+  "address": "Chitoor - Cuddalore Road, Mathur, Tiruvannamalai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Biotechnology",
+    "Information Technology",
+    "Chemical Engineering",
+    "Power Electronics And Drives",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Agricultural Engineering"
+  ]
+}

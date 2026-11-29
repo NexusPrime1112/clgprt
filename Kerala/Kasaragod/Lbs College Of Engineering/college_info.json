@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641782805",
+  "name": "Lbs College Of Engineering",
+  "state": "Kerala",
+  "city": "Kasaragod",
+  "address": "Povval, Muliyar Po, Kasaragod, Kerala, 671542",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Computer Science And Information Security",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Business Systems"
+  ]
+}

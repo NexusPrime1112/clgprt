@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640456631",
+  "name": "St.Thomas College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "Sivapuram P.O, Mattannur (Via), Kannur",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

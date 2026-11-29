@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641739908",
+  "name": "Swami Vivekanand Institute Of Engg. & Tech.",
+  "state": "Punjab",
+  "city": "Patiala",
+  "address": "Sector 8, Ramnagar, Banur, Tehsil Rajpura, Distt. Patiala",
+  "institution_type": "Private-Self Financing",
+  "university": "I.K. Gujral Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Computer Science And Design",
+    "Artificial Intelligence (Ai)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643081607",
+  "name": "Gojan School Of Business And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "80-Feet Road, Edapalayam, Red Hills, Chennai-52",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Aeronautical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Medical Electronics Engineering",
+    "Mechanical And Automation Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer And Communication Engineering",
+    "Computer Science And Business Systems",
+    "Pharmaceutical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Robotics And Automation",
+    "Biotechnology"
+  ]
+}

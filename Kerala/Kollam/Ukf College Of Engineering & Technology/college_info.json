@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641524483",
+  "name": "Ukf College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Meenambalam, Puthenkulam P.O. Parippally (Via) Kollam - 691 302 Kerala State",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Power Systems",
+    "Environmental Engineering And Management",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

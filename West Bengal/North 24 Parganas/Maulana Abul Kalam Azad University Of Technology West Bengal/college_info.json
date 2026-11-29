@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642432060",
+  "name": "Maulana Abul Kalam Azad University Of Technology West Bengal",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "Nh-12 (Old Nh-34), Simhat, Haringhata, Nadia, West Bengal, Pin - 741249",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Micro Electronics And Vlsi Technology",
+    "Bioinformatics",
+    "Software Engineering",
+    "Biotechnology",
+    "Industrial Engineering And Management",
+    "Data Sciences",
+    "Artificial Intelligence",
+    "Renewable Energy",
+    "Information Security",
+    "Internet Of Things",
+    "Embedded System And Vlsi",
+    "Geo Informatics",
+    "Material Science And Technology",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

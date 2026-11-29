@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642229957",
+  "name": "Tkr College Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Survey.No8/A, Medbowli, Meerpet, Hyderabad.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Power Electronics",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

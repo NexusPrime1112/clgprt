@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642437289",
+  "name": "Tamilnadu College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Palanisame Ravi Nagar Karumathampatti Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Instrumentation And Control Engineering",
+    "Computer Science And Engineering",
+    "Automobile Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

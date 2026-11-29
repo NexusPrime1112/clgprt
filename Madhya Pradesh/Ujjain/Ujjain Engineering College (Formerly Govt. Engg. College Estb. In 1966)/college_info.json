@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642552621",
+  "name": "Ujjain Engineering College (Formerly Govt. Engg. College Estb. In 1966)",
+  "state": "Madhya Pradesh",
+  "city": "Ujjain",
+  "address": "Ujjain Engineering College Sanwer Road, Ujjain (M.P) - 456 010",
+  "institution_type": "Government",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Chemical Engineering",
+    "Computer Science And Engineering",
+    "Computer Aided Structural Analysis And Design",
+    "Industrial Engineering And Management",
+    "Environmental Management",
+    "Digital Communications"
+  ]
+}

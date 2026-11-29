@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641480781",
+  "name": "Jeppiaar Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Jeppiaar Nagar, Kunnam Village, Sriperumbudur Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642489350",
+  "name": "Sobhasaria Group Of Institutions, Sikar",
+  "state": "Rajasthan",
+  "city": "Sikar",
+  "address": "Nh-11, Gokulpura, Sikar",
+  "institution_type": "Private-Self Financing",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Power Systems",
+    "Renewable Energy Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

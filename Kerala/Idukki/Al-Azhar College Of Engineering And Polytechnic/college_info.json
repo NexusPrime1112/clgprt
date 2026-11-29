@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638632273",
+  "name": "Al-Azhar College Of Engineering And Polytechnic",
+  "state": "Kerala",
+  "city": "Idukki",
+  "address": "Perumpillichira P.O,Thodupuzha,Pin-685605,Idukki (Dt), Kerala State",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)",
+    "Biomedical Engineering"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643322771",
+  "name": "Aalim Muhammed Salegh College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Nizara Educational Campus, Muthapudupet, Avadi-Iaf,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

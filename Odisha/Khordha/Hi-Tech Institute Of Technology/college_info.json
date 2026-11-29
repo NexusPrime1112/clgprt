@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642501291",
+  "name": "Hi-Tech Institute Of Technology",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Industrial Estate,Khurda, Bhubaneswar",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Drives",
+    "Vlsi And Embedded Systems Design",
+    "Structural Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639780859",
+  "name": "Priyadarshini Bhagwati College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Harpur Nagar, Umrer Road, Nagpur - 440009",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence"
+  ]
+}

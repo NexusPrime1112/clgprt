@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642453927",
+  "name": "Patel College Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Ratibad",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Digital Communications",
+    "Software Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

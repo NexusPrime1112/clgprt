@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642662875",
+  "name": "Sri Indu Institute Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Khalsa Ibrahimpatnam, Ibrahimpatnam, Rr District.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Iot)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640900930",
+  "name": "Dav Institute Of Engineering & Technology",
+  "state": "Punjab",
+  "city": "Jalandhar",
+  "address": "Kabir Nagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Master Of Computer Applications",
+    "Civil (Structural Engineering)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

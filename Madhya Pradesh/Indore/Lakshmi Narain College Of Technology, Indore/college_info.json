@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641403033",
+  "name": "Lakshmi Narain College Of Technology, Indore",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Village Bhawrasala, Sanwer Road, Indore (M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Power System",
+    "Computer Aided Design Manufacture And Engineering",
+    "Mechanical Engineering (Thermal Engg)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643103570",
+  "name": "Shri Mata Vaishno Devi University",
+  "state": "Jammu And Kashmir",
+  "city": "Reasi",
+  "address": "Sub Post Office, Katra 182320, Dist.Reasi, Jammu And Kashmir",
+  "institution_type": "State Government University",
+  "university": "None",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Smart Manufacturing",
+    "Artificial Intelligence",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Energy Systems",
+    "Electrical Engineering",
+    "Mathematics And Computing",
+    "Biotechnology",
+    "Robotics And Artificial Intelligence"
+  ]
+}

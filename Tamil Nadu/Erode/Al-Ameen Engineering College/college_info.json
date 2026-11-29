@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643672026",
+  "name": "Al-Ameen Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Karundevanpalayam, Nanjai Uthukkuli (Post) Erode, Erode District, Pincode-638104 Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Industrial Safety And Engineering"
+  ]
+}

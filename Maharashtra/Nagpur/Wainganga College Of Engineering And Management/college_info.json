@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642475959",
+  "name": "Wainganga College Of Engineering And Management",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Dongargaon, Near Gumgaon Rly. Station, Post-Gumgaon, Wardha Road, Nagpur.441114.",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Software Systems",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Electronics Engineering",
+    "Civil Engineering",
+    "Power Electronics And Power Systems",
+    "Cad/Cam",
+    "Artificial Intelligence And Data Science",
+    "Computer Aided Structural Engineering"
+  ]
+}

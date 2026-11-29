@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44641893684",
+  "name": "Kiit College Of Engineering",
+  "state": "Haryana",
+  "city": "Gurgaon",
+  "address": "Kiit Campus, Sohna Road, Gurgaon",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharshi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg"
+  ]
+}

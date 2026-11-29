@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641800834",
+  "name": "P.T.R. College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Thanapandiyan Nagar, Madurai - Tirumangalam Road, Madurai - 625 008",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business System"
+  ]
+}

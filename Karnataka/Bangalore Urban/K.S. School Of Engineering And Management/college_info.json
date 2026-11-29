@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638623550",
+  "name": "K.S. School Of Engineering And Management",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "#15/1, Mallasandra, Off Kanakapura Road, Bangalore - 560062",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

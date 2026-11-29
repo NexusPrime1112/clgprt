@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638272788",
+  "name": "Maharishi Markandeshwar Engineering College",
+  "state": "Haryana",
+  "city": "Ambala",
+  "address": "Village Mullana, Tehsil- Barara, District- Ambala Haryana-133003",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Biotechnology"
+  ]
+}

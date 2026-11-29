@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642201866",
+  "name": "S J M Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Chitradurga",
+  "address": "P B No 73, Nh -4 Bye Pass, Chitradurga",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

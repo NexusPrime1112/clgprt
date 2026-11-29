@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642087324",
+  "name": "Dr. Akhilesh Das Gupta Institute Of Professional Studies",
+  "state": "Delhi",
+  "city": "North West Delhi",
+  "address": "Fc-26, Shastri Park,",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Computer Science",
+    "Computer Science And Technology"
+  ]
+}

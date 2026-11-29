@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642444732",
+  "name": "Mar Baselios Christian College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Idukki",
+  "address": "Pallikkunnu P.O Kuttikkanam, Peermade Idukki Dist. Kerala Pin- 685 531",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electrical And Computer Engineering",
+    "Electronics And Computer Engineering"
+  ]
+}

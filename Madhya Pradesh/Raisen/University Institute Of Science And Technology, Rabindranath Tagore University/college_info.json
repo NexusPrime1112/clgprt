@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642579759",
+  "name": "University Institute Of Science And Technology, Rabindranath Tagore University",
+  "state": "Madhya Pradesh",
+  "city": "Raisen",
+  "address": "Bhopal, Chiklod Road Near Bangrasiya, Vill- Mendua, Distt- Raisen, M.P.-464993",
+  "institution_type": "State Private University",
+  "university": "Rabindranath Tagore University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Wireless And Mobile Communications",
+    "Power Systems",
+    "Production Engineering",
+    "Vlsi",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

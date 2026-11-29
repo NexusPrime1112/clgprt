@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640539943",
+  "name": "Pollachi Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "S.F.No:107/1, Poosaripatti Village Pollachi To Dharapuram Road, Poosaripatti(Post) Pollachi 642205",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

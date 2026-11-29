@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640341194",
+  "name": "Institute Of Techonology Gopeshwar",
+  "state": "Uttarakhand",
+  "city": "Chamoli",
+  "address": "Kothiyalsain, Chamoli",
+  "institution_type": "Government",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg"
+  ]
+}

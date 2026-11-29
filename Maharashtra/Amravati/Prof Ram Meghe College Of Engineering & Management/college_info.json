@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642942900",
+  "name": "Prof Ram Meghe College Of Engineering & Management",
+  "state": "Maharashtra",
+  "city": "Amravati",
+  "address": "New Express Highway, Badnera-Amravati",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Electrical Engineering",
+    "Electrical Engineering (Electronics And Power)",
+    "Construction Engineerng And Management",
+    "Digital Electronics",
+    "Information Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

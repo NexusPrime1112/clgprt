@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642678219",
+  "name": "Vidyaa Vikas College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Varahoorampatti Village, Tiruchengode Taluk, Namakkal District, Tamilnadu. Pin: 637214",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

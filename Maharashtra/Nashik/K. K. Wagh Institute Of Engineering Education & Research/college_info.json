@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44639492892",
+  "name": "K. K. Wagh Institute Of Engineering Education & Research",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "Hirabai Haridas Vidyanagari, Amrutdham, Panchavati, Nashik",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Structural Engineering",
+    "Vlsi And Embedded Systems",
+    "Masters In Computer Applications",
+    "Power Systems",
+    "Artificial Intelligence And Data Science",
+    "Robotics And Automation",
+    "Computer Science And Design"
+  ]
+}

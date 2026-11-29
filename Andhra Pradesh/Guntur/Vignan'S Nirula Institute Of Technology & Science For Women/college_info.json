@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641854079",
+  "name": "Vignan'S Nirula Institute Of Technology & Science For Women",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Vignan Avenue Palakaluru Road Guntur Tehsil, Guntur - 522 005",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Digital Electronics And Communication Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

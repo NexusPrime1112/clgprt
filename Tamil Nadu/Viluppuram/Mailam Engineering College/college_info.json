@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642602943",
+  "name": "Mailam Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Mailam, Tindivanam Taluk, Villupuram Dist. Pin : 604 304.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Engineering Design",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

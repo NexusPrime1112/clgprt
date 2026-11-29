@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642213988",
+  "name": "S B Jain Institute Of Technology, Management And Research",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Behind Asaram Bapu Ashram, Gram -Yerala, Katol Road, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics Engineering",
+    "Computer Science And Engineering(Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Information Technology"
+  ]
+}

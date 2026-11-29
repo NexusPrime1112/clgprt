@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643491705",
+  "name": "Impact College Of Engineering And Applied Sciences",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Kodigehalli Sahakaranagar South Bangalore",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Automation And Robotics",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

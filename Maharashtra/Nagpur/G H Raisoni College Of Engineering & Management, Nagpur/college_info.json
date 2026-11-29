@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642815824",
+  "name": "G H Raisoni College Of Engineering & Management, Nagpur",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "37-39/1, Shradha Park, Hariganga, Hingana - Wadi Link Road, Nagpur-16",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Vlsi",
+    "Artificial Intelligence",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Cad/Cam",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology"
+  ]
+}

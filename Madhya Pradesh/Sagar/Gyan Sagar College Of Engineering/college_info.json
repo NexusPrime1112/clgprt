@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642816737",
+  "name": "Gyan Sagar College Of Engineering",
+  "state": "Madhya Pradesh",
+  "city": "Sagar",
+  "address": "N.H.26 Narsinghpur Road Vill. Sironja Sagar(M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

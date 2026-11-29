@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643170458",
+  "name": "Acropolis Institute Of Technology And Research",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Acropolis Institute Of Technology And Research Mangliya Square ,Bypass Road Indore 453771",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Information Technology",
+    "Artificial Intelligence And Data Science",
+    "Internet Of Things(Iot)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44639998065",
+  "name": "Radical Technical Institute",
+  "state": "Punjab",
+  "city": "Amritsar",
+  "address": "V.P.O.Thande , Khaperkheri Dist.Amritsar",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Board Of Technical Education",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

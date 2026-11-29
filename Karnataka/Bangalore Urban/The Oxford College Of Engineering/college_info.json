@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44640976298",
+  "name": "The Oxford College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Hosur Road, Bommanahalli,",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Biotechnology",
+    "Civil Engineering",
+    "Mechatronics",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Electronics & Communication Engg",
+    "Structural Engineering",
+    "Power Electronics",
+    "Vlsi And Embedded Systems Design",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Data Science"
+  ]
+}

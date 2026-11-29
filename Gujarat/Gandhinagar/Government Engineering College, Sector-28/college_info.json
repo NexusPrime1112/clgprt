@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641852157",
+  "name": "Government Engineering College, Sector-28",
+  "state": "Gujarat",
+  "city": "Gandhinagar",
+  "address": "Nr-Animal Vaccine Institute, Sector-28, Gandhinagar",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Instrumentation & Control",
+    "Biomedical Engineering",
+    "Metallurgy",
+    "Information Technology",
+    "Computer Engineering(Software Engineering)",
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Robotics And Automation",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

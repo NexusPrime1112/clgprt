@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640810410",
+  "name": "St.Joseph College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Trinity Campus, Nemili B Beemanthangal Village, Sriperumbudur, Kancheepuram District-602105.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

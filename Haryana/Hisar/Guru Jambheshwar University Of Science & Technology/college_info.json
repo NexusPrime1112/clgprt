@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44640956817",
+  "name": "Guru Jambheshwar University Of Science & Technology",
+  "state": "Haryana",
+  "city": "Hisar",
+  "address": "Delhi-Sirsa Road",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electronics And Biomedical Engineering",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Information Technology",
+    "Printing Technology",
+    "Packaging Technology",
+    "Environmental Science And Engineering",
+    "Geo Informatics",
+    "Food Technology",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Engineering"
+  ]
+}

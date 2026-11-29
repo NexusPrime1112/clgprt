@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642226319",
+  "name": "Kmea Engineering College",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Kuzhivelipady Edathala.P.O Aluva Ernakulam (Dist) Kerala.683561",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Aided Structural Engineering",
+    "Power Electronics",
+    "Robotics And Automation",
+    "Safety And Fire Engineering",
+    "Artificial Intelligence And Data Science",
+    "Industrial Engineering And Management"
+  ]
+}

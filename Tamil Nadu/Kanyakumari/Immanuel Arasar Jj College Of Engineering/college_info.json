@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44640135127",
+  "name": "Immanuel Arasar Jj College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Edavilagam Nattalam Marthandam",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Marine Engineering",
+    "Applied Electronics",
+    "Computer Science & Engineering",
+    "Cad/Cam",
+    "Structural Engineering",
+    "Aeronautical Engineering",
+    "Robotics And Automation",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Biomedical Engineering",
+    "Agricultural Engineering",
+    "Food Technology",
+    "Cyber Security",
+    "Internet Of Things (Iot)"
+  ]
+}

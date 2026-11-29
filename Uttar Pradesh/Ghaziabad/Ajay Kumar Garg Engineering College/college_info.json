@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640999101",
+  "name": "Ajay Kumar Garg Engineering College",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "27 Km Stone, Delhi-Hapur Bypass Road,Adhyatmik Nagar,Ghaziabad, U.P",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science And Information Technology",
+    "Computer Science",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Masters In Computer Applications"
+  ]
+}

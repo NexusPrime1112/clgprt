@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643579885",
+  "name": "Sreenidhi Institute Of Science & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Yamnampet, Ghatkesar, Hyderabad.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical Power Engineering",
+    "Digital Systems And Computer Electronics",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

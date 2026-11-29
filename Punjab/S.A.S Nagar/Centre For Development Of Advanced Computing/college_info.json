@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643471765",
+  "name": "Centre For Development Of Advanced Computing",
+  "state": "Punjab",
+  "city": "S.A.S Nagar",
+  "address": "Centre For Development Of Advanced Computing A-34 Phase Viii Industrail Area Mohali",
+  "institution_type": "Government",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi Design",
+    "Embedded Systems",
+    "Electronics Product Design And Technology",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

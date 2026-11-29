@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642641420",
+  "name": "Aravali Institute Of Technical Studies",
+  "state": "Rajasthan",
+  "city": "Udaipur",
+  "address": "Umarda Udaipur Rajasthan",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Software Engineering",
+    "Power Electronics And Electrical Drives",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Master Of Computer Applications",
+    "Thermal Engineering",
+    "Production Engineering",
+    "Digital Communications",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

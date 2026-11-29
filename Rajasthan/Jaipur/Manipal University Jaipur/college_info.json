@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44638398160",
+  "name": "Manipal University Jaipur",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Dehmi Kalan , Jaipur Ajmer Expressway, Jaipur 303007",
+  "institution_type": "State Private University",
+  "university": "Manipal University Jaipur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Mechatronics",
+    "Electronics And Communication Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Master Of Computer Applications",
+    "Industrial Automation And Robotics",
+    "Structural Engineering",
+    "Data Science",
+    "Vlsi And Embedded Systems Design",
+    "Electrical And Computer Engineering",
+    "Biotechnology",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Biosciences",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Robotics And Artificial Intelligence",
+    "Cyber Security",
+    "Computer Science And Engineering"
+  ]
+}

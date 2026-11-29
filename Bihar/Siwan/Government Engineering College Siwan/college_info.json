@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638506831",
+  "name": "Government Engineering College Siwan",
+  "state": "Bihar",
+  "city": "Siwan",
+  "address": "Government Engineering College Siwan, Mairwa Road, Old Suta Mill Factory, Bhada Khurd, Siwan 841226 (Bihar)",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science & Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

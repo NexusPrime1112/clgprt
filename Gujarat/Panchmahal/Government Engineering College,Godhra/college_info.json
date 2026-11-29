@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44643357539",
+  "name": "Government Engineering College,Godhra",
+  "state": "Gujarat",
+  "city": "Panchmahal",
+  "address": "Opp Civil Hospital, Godhra",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642648492",
+  "name": "Anjuman Institute Of Technology And Management",
+  "state": "Karnataka",
+  "city": "Uttara Kannada",
+  "address": "Anjumanabad, Bhatkal (U K Dist), Karnataka Pin 581320",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

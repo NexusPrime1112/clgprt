@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640558485",
+  "name": "Cambridge Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "K R Puram",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

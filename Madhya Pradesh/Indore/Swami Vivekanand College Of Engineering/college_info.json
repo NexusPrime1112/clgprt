@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643222893",
+  "name": "Swami Vivekanand College Of Engineering",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Khandwa Road Near Toll Naka Indore ( M.P.) 452 020 Madhya Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Design Of Mechanical Systems",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Computer Science & Engineering"
+  ]
+}

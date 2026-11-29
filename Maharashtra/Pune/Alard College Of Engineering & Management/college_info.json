@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642654154",
+  "name": "Alard College Of Engineering & Management",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Survay No. 50, Near Rajeev Gandhi Infotech Park, Phase Ii(Hinjewadi), Marunje, Pune - 411057",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

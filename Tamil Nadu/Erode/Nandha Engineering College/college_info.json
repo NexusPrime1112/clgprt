@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642217179",
+  "name": "Nandha Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "28, Chennimalaipalayam Road, Pitchandampalayam (Po), Erode",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Vlsi",
+    "Information Technology",
+    "Civil Engineering",
+    "Master Of Computer Applications",
+    "Engineering Design",
+    "Structural Engineering",
+    "Agricultural Engineering",
+    "Chemical Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

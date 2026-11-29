@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642423460",
+  "name": "Rewa Engineering College Rewa (Mp)",
+  "state": "Madhya Pradesh",
+  "city": "Rewa",
+  "address": "University Road Rewa (Mp)-486001",
+  "institution_type": "Government",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Transportation Engineering",
+    "Thermal Engineering",
+    "Power Systems"
+  ]
+}

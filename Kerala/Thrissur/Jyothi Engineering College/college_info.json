@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640838012",
+  "name": "Jyothi Engineering College",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Jyothi Hills, Panjal Road, Vettikkattiri(Po), Cheruthuruthy,",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Mechatronics Engineering",
+    "Transportation Engineering",
+    "Industrial Automation And Robotics",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

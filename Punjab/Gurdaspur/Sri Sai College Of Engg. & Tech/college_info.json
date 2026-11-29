@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639900121",
+  "name": "Sri Sai College Of Engg. & Tech",
+  "state": "Punjab",
+  "city": "Gurdaspur",
+  "address": "V.P.O. Badhani , District Gurdaspur- 145001 Pathankot Punjab",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Soil Mechanics And Foundation Engineering",
+    "Production Engineering",
+    "Power Systems",
+    "Structural Design"
+  ]
+}

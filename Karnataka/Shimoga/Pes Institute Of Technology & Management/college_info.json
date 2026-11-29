@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639740288",
+  "name": "Pes Institute Of Technology & Management",
+  "state": "Karnataka",
+  "city": "Shimoga",
+  "address": "Guddadaarakere Kotegangoor Sagar Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Design",
+    "Computer Engineering"
+  ]
+}

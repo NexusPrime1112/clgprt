@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641452139",
+  "name": "Eluru College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Duggirala (V), Pedavegi(M), West Godavari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi Design",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Digital Electronics And Communication Systems",
+    "Power Electronics",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

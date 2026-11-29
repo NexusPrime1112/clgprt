@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642660007",
+  "name": "Dr.Rajendra Gode Institute Of Technology And Research,Amravati",
+  "state": "Maharashtra",
+  "city": "Amravati",
+  "address": "University Mardi Road, Opp.Heart Hospital,Amravati",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Transportation Engineering And Management",
+    "Thermal Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Information Technology"
+  ]
+}

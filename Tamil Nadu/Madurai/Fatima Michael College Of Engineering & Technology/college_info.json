@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642841253",
+  "name": "Fatima Michael College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Madurai",
+  "address": "Senkottai Village, Kalimangalam Panchayat, Sivaganga Main Road, Madurai - 20",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Thermal Engineering",
+    "Computer Science & Engineering",
+    "Embedded Systems Technologies",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

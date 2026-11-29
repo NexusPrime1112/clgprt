@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643387576",
+  "name": "St.Mother Theresa Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "Vagaikulam Mudivaithanendal Post Tuticorin District Pin Code - 628102",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

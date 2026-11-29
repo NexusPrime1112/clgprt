@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639701443",
+  "name": "Thdc Institute Of Hydro Power Engineering And Technology",
+  "state": "Uttarakhand",
+  "city": "Tehri Garhwal",
+  "address": "C/O Uttarakhand Technical University,Sudhowala,Dehradun And Thdc Campus,Bhagirathi Puram ,Ehri Garhwal",
+  "institution_type": "Government",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

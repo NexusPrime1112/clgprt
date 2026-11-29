@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640564013",
+  "name": "College Of Technology And Engineering",
+  "state": "Rajasthan",
+  "city": "Udaipur",
+  "address": "University Campus Mpuat",
+  "institution_type": "Government",
+  "university": "Maharana Pratap University Of Agriculture And Technology, Udaipur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

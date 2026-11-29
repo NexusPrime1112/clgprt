@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643747086",
+  "name": "Vivekanand Education Society'S Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Mumbai Suburban",
+  "address": "Hashu Advani Memorial Complex, Collector'S Colony, R.C. Marg, Chembur, Mumbai - 400074",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Computer Science",
+    "Computer Engineering",
+    "Automation And Robotics",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Vlsi And Embedded Systems",
+    "Master Of Computer Applications",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642595247",
+  "name": "Engineering College Bikaner",
+  "state": "Rajasthan",
+  "city": "Bikaner",
+  "address": "Karni Industrial Area, Pugal Road, Bikaner",
+  "institution_type": "Government",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Software Engineering",
+    "Power Systems",
+    "Thermal Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Electronic Instrumentation And Control Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Master Of Computer Applications"
+  ]
+}

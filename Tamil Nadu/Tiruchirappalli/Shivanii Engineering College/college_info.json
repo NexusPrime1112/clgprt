@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643414288",
+  "name": "Shivanii Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Poolangulathupatti, Poolangulathupatti(P.O), Srirangam(T.K),",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Communication Engineering",
+    "Information Technology"
+  ]
+}

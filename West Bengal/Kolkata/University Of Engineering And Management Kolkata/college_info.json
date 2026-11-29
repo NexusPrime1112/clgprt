@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44638712515",
+  "name": "University Of Engineering And Management Kolkata",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Y-11,Y-12, Y-24, D-1, Salt Lake Sector V, 700091, Kolkata Saltlake Electronics Complex, Sector V, Kolkata, 700091, West Bengal, University Area, Plot No. Iii Ã¢Â¬Â B/5, New Town, Action Area Ã¢Â¬Â Iii, Kolkata, 700160, West Bengal,",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Biotechnology",
+    "Masters In Computer Applications",
+    "Computer Science And Technology",
+    "Computer Science And Information Technology",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Business System",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Networks)",
+    "Robotics And Artificial Intelligence"
+  ]
+}

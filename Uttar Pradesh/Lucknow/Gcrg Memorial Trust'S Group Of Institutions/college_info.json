@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642561944",
+  "name": "Gcrg Memorial Trust'S Group Of Institutions",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Village-Parvatpur, Chandrika Devi Road, Post-Kathwara Bakshi Ka Talab Distt.-Lucknow Uttar Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Biotechnology",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

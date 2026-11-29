@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642491748",
+  "name": "Avn Institute Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Koheda Road, M.P. Patelguda, Ragannaguda Post, Ibrahimpatnam (M) Ranga Reddy Distt - 501 510",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Vlsi And Embedded Systems",
+    "Structural Engineering",
+    "Advanced Manufacturing Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638485650",
+  "name": "Isabella Thoburn College (Professional Studies)",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Isabella Thoburn College Society, 7, Faizabad Road, Lucknow",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Information Technology",
+    "Computer Science",
+    "Bioinformatics"
+  ]
+}

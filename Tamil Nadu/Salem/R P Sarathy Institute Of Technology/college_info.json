@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643311987",
+  "name": "R P Sarathy Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Poosaripatty (Po), Omalur Taluk, Salem",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi Design",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

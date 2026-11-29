@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643802613",
+  "name": "Alwar College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Visakhapatnam",
+  "address": "Alwar College Of Engineering Mvp Colony,Plot No-10,Sector-7",
+  "institution_type": "Private-Self Financing",
+  "university": "Andhra University, Visakhapatnam",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence (Ai)",
+    "Electronics And Computer Engineering"
+  ]
+}

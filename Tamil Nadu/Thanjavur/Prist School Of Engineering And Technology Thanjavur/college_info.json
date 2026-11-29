@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638269908",
+  "name": "Prist School Of Engineering And Technology Thanjavur",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Thanjavur -Trichy Highways, Vallam, Thanjavur-613403",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Communication Systems",
+    "Power Systems",
+    "Structural Engineering",
+    "Manufacturing Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Automobile Engineering"
+  ]
+}

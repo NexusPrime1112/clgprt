@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642576488",
+  "name": "Sudharsan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Sathiyamangalam Kulathur Taluk Pudkkottai District 622501",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Information Technology"
+  ]
+}

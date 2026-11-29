@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643630460",
+  "name": "Prestige Institute Of Engineering Management & Research",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Scheme No 74-C, Sector-D, Vijay Nagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Cad/Cam Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Automation And Robotics",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Logistics",
+    "Electrical And Power Engineering",
+    "Civil Engineering With Computer Application"
+  ]
+}

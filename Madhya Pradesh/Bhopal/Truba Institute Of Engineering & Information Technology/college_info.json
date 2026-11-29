@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643128830",
+  "name": "Truba Institute Of Engineering & Information Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Karond-Gandhi Nagar, By Pass Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Thermal Engineering",
+    "Structural Engineering",
+    "Energy Technology",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641914888",
+  "name": "Sigma Institute Of Engineering",
+  "state": "Gujarat",
+  "city": "Vadodara",
+  "address": "Sigma Institute Of Technology & Engineering Campus Ajwa-Nimeta Road, Bakrol , Ta: Waghodia, Dist: Vadodara",
+  "institution_type": "Private-Self Financing",
+  "university": "Sigma University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Engineering(Software Engineering)",
+    "Chemical Engineering",
+    "Mechanical Engineering (Thermal Engineering)"
+  ]
+}

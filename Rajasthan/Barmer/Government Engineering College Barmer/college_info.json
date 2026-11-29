@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638126366",
+  "name": "Government Engineering College Barmer",
+  "state": "Rajasthan",
+  "city": "Barmer",
+  "address": "Jodhpur Road ,Uttarlai , Barmer (Rajasthan )",
+  "institution_type": "Government",
+  "university": "Mbm University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Electronics And Communication Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Petroleum Engineering",
+    "Chemical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

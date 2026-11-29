@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638925383",
+  "name": "Vikas Group Of Institutions",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Nunna Village, Vijayawada Rural Mandal, Krishna Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Thermal Engineering",
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Data Sciences"
+  ]
+}

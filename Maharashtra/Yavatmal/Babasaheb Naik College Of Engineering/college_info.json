@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642694117",
+  "name": "Babasaheb Naik College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Yavatmal",
+  "address": "Kakadati, Karla Road, Pusad Dist.Yavatmal (Ms)",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Structural Engineering",
+    "Digital Electronics",
+    "Cad Cam",
+    "Computer Science & Engineering",
+    "Electrical, Electronics And Power",
+    "Artificial Intelligence And Data Science"
+  ]
+}

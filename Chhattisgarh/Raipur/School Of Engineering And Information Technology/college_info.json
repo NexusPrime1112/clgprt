@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643717206",
+  "name": "School Of Engineering And Information Technology",
+  "state": "Chhattisgarh",
+  "city": "Raipur",
+  "address": "Gullu, Aarang-Kharora Highway, Aarang, Raipur Chhattisgarh 493441",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Aeronautical Engineering",
+    "Mining Engineering",
+    "Turbo Machinery",
+    "Master Of Computer Applications",
+    "Civil Engineering (Computer Aided Structural Engineering)"
+  ]
+}

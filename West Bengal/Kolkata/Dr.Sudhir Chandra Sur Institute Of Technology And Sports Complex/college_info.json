@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643082441",
+  "name": "Dr.Sudhir Chandra Sur Institute Of Technology And Sports Complex",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Mouza-- Kalidaha, P.S.- Dumdum, Kolkata, West Bengal",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Computer Science"
+  ]
+}

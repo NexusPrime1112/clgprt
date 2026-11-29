@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643489728",
+  "name": "Visakha Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Vishakhapatnam",
+  "address": "57Th Division, Narava, Visakhapatnam",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Vlsi And Embedded Systems",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Cad Cam",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

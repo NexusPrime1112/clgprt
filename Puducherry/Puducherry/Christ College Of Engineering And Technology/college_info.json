@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642771271",
+  "name": "Christ College Of Engineering And Technology",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "Pitchaveeranpet, Moolakulam, Oulgaret Municipality,",
+  "institution_type": "Private-Self Financing",
+  "university": "Pondicherry University, Pondicherry",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

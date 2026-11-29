@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643217197",
+  "name": "Nigam Insitute Of Engineering & Technology",
+  "state": "Odisha",
+  "city": "Cuttack",
+  "address": "Baranga Cuttack",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Metallurgical Engineering",
+    "Automobile Engineering",
+    "Thermal Engineering",
+    "Power Electronics And Drives",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

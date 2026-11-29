@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642228029",
+  "name": "Govt. Mahila Engineering College Ajmer",
+  "state": "Rajasthan",
+  "city": "Ajmer",
+  "address": "Nasirabad Road Makhupura Ajmer",
+  "institution_type": "Government",
+  "university": "Bikaner Technical University, Bikaner",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Power Systems",
+    "Digital Communication",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

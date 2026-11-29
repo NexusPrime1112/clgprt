@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44644941704",
+  "name": "Rajkiya Engineering College Pratapgarh",
+  "state": "Uttar Pradesh",
+  "city": "Pratapgarh",
+  "address": "Pratapgarh",
+  "institution_type": "Government",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

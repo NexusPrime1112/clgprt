@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642298977",
+  "name": "Babulal Tarabai Institute Of Research & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Sagar",
+  "address": "N.H. 26, Narsinghpur Road, Gram-Sironja",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Industrial Engineering And Management",
+    "Construction Technology And Management",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Digital Communication",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643918038",
+  "name": "Dhanalakshmi Srinivasan University Perambalur Campus",
+  "state": "Tamil Nadu",
+  "city": "Perambalur",
+  "address": "274C, Thuraiyur Road, Perambalur",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agriculture Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Biomedical Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642314304",
+  "name": "New Prince Shri Bhavani College Of Engg & Tech",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Vengaivasal Main Road, Gowrivakkam, Chennai - 600 073.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Computer Applications",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

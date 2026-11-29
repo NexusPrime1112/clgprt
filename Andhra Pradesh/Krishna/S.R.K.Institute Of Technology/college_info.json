@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640194448",
+  "name": "S.R.K.Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "3-41,Enikepadu, Vijayawada",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication (Vlsi Design)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

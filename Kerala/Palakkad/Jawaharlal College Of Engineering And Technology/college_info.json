@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643120704",
+  "name": "Jawaharlal College Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Palakkad",
+  "address": "Lakkidi,Mangalam .P.O ,Palaghat,Kerlala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Mechanical Engineering (Industry Integrated)",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering With Computer Application",
+    "Applied Electronics & Communication Sytsems",
+    "Communication Engineering And Signal Processing",
+    "Agriculture Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

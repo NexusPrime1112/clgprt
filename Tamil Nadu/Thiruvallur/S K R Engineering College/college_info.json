@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642676652",
+  "name": "S K R Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Agarmel, Poonamallee, Chennai - 600123",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Biomedical Engineering",
+    "Computer Science And Business Systems"
+  ]
+}

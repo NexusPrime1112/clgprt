@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643163606",
+  "name": "Kakatiya Institute Of Technology & Science",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Opp: Yerragattu Hillock Bheemaram Village Hasanparthy Mandal Warangal District - 506015",
+  "institution_type": "Private-Self Financing",
+  "university": "Kakatiya University, Warangal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Software Engineering",
+    "Structural Engineering And Construction",
+    "Design Engineering",
+    "Civil Engineering",
+    "Power Electronics",
+    "Electronics Communication And Instrumentation Engineering",
+    "Computer Science And Engineering(Networks)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Communication Engineering And Signal Processing",
+    "Data Science",
+    "Computer Science And Engineering (Iot)",
+    "Embedded System And Vlsi",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

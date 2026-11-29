@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638474754",
+  "name": "Visvesvaraya Technological University Department Of Pg Studies",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "Visvesvaraya Technological University, Jnana Sangama, Machhe, Belagavi",
+  "institution_type": "Government",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Master Of Computer Applications",
+    "Product Design And Manufacturing",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Business System",
+    "Robotics And Automation",
+    "Water Resources And Environmental Engineering",
+    "Electronics And Computer Engineering",
+    "Geoinformatics",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Aided Design Of Structures",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Structural Engineering",
+    "Computer Network Engineering"
+  ]
+}

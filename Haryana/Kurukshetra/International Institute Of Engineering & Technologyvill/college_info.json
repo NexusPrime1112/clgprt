@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639523513",
+  "name": "International Institute Of Engineering & Technologyvill",
+  "state": "Haryana",
+  "city": "Kurukshetra",
+  "address": "Village Samani Kurukshetra",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering"
+  ]
+}

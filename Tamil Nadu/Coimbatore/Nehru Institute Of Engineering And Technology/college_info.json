@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643080295",
+  "name": "Nehru Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "\"Nehru Gardens\"Thirumalayampalayam (Po) Coimbatore-641105",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Computer Science And Engineering",
+    "Mechatronics",
+    "Communication Systems",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business System",
+    "Information Technology",
+    "Cad/Cam"
+  ]
+}

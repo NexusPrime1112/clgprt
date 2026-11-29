@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638215100",
+  "name": "University Institute Of Technology Rgpv",
+  "state": "Madhya Pradesh",
+  "city": "Shivpuri",
+  "address": "Near Police Station Satanwada, Gwalior Road Shivpuri",
+  "institution_type": "Government",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering"
+  ]
+}

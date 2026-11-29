@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642115189",
+  "name": "Modi Instiutte Of Technology, Kota",
+  "state": "Rajasthan",
+  "city": "Kota",
+  "address": "Naya Gaon, Rawatbhata Road, P.O. Borabas, Kota",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Digital Communication",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

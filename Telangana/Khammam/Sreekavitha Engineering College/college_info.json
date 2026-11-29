@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643104392",
+  "name": "Sreekavitha Engineering College",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Karepalli, Khammam. Pin No. 507 122",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

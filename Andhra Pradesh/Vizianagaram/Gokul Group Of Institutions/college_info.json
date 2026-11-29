@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638546285",
+  "name": "Gokul Group Of Institutions",
+  "state": "Andhra Pradesh",
+  "city": "Vizianagaram",
+  "address": "Piridi - Village,",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Power Systems",
+    "Thermal Engineering",
+    "Geotechnical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

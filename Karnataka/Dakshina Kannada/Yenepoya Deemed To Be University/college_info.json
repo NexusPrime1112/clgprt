@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638686172",
+  "name": "Yenepoya Deemed To Be University",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "University Road Deralakatte",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Yenepoya University, Mangalore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Information Technology",
+    "Computer Engineering (Software Engineering)",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)"
+  ]
+}

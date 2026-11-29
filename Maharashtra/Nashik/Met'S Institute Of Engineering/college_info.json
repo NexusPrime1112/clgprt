@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642818850",
+  "name": "Met'S Institute Of Engineering",
+  "state": "Maharashtra",
+  "city": "Nashik",
+  "address": "Bhujbal Knowledge City, Adgaon",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Mechanical (Computer Aided Design, Manufacture & Engineering)",
+    "Computer Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Engineering"
+  ]
+}

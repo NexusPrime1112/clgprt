@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641250167",
+  "name": "Chandigarh Engineering College Jhanjeri",
+  "state": "Punjab",
+  "city": "Mohali",
+  "address": "Village Jhanjeri",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering"
+  ]
+}

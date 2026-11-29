@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642312777",
+  "name": "Ngf College Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Palwal",
+  "address": "71 Km Stone, Nh-2, Village Aurangabad,",
+  "institution_type": "Private-Self Financing",
+  "university": "Ymca University Of Science And Technology, Faridabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Fashion And Apparel Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

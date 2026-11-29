@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643639332",
+  "name": "Siddaganga Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Tumkur",
+  "address": "B.H.Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Science And Engineering",
+    "Computer Science And Engineering",
+    "Biotechnology",
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Electronics & Telecommunication Engg.",
+    "Transportation Engineering And Management",
+    "Industrial Engineering And Management",
+    "Mechanical Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Structural Engineering",
+    "Vlsi Design And Embedded Systems",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

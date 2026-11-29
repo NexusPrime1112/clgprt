@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643209999",
+  "name": "Rajeev College Of Professional Education",
+  "state": "Bihar",
+  "city": "Sitamarhi",
+  "address": "Vill-Dhanhara, Po-Manik Chowk,Ps-Runnisaidpur,Dist-Sitamarhi Bihar 843323",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronic Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering"
+  ]
+}

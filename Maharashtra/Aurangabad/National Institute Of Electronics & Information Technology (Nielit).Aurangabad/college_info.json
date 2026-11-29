@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643137584",
+  "name": "National Institute Of Electronics & Information Technology (Nielit).Aurangabad",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "Doeacc Centre Aurangabad Dr. B.A.M. University Campus Aurangabad",
+  "institution_type": "Government",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded System And Vlsi Design",
+    "Electronic Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence"
+  ]
+}

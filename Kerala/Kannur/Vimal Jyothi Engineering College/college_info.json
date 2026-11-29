@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639601845",
+  "name": "Vimal Jyothi Engineering College",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "Chemperi P.O., Kannur - 670632, Kerala State",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Design",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering And Business Systems"
+  ]
+}

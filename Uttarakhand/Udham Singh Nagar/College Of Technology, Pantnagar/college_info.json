@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44642031332",
+  "name": "College Of Technology, Pantnagar",
+  "state": "Uttarakhand",
+  "city": "Udham Singh Nagar",
+  "address": "G. B. Pant University Of Agriculture & Technology, Pantnagar, Udham Singh Nagar, Uttarakhand Pin Code- 263145",
+  "institution_type": "Government",
+  "university": "G.B.Pant University Of Agriculture And Technology, Udham Singh Nagar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Industrial And Production Engineering",
+    "Farm Machinery",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Hydraulics Engineering",
+    "Soil Mechanics And Foundation Engineering",
+    "Structural Engineering",
+    "Design And Production",
+    "Thermal Engineering",
+    "Processing And Food Engineering",
+    "Electrical Energy Systems",
+    "Agricultural Engineering",
+    "Irrigation And Drainage Engineering",
+    "Soil And Water Conservation Engineering",
+    "Information Technology",
+    "Manufacturing Engineering And Management",
+    "Transportation Engineering"
+  ]
+}

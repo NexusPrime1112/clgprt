@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642073701",
+  "name": "Arya College Of Engineering & Information Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Sp- 42 Kukas, Riico, Jaipur Rajasthan 302028",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Information Technology",
+    "Digital Communication",
+    "Power Systems",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

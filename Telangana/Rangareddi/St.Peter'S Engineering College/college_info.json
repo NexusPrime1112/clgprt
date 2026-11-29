@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643188261",
+  "name": "St.Peter'S Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Opp A.P.Forest Academy Maisammaguda (Hamlet) Gundlapochampally (V), Dhulapally(P) Medchal (M) R.R.Dist",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Power Systems",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

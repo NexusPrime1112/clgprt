@@ -1,0 +1,682 @@
+{
+  "country": "India",
+  "tier_scope": "Tier 2 & Tier 3 Technical Colleges",
+  "total_states": 34,
+  "total_cities": 468,
+  "total_colleges": 3515,
+  "excluded_tier1": 34,
+  "states": {
+    "Andaman And Nicobar Islands": {
+      "total_cities": 1,
+      "total_colleges": 1,
+      "cities": {
+        "Port Blair": 1
+      }
+    },
+    "Andhra Pradesh": {
+      "total_cities": 15,
+      "total_colleges": 323,
+      "cities": {
+        "Anantapur": 17,
+        "Chittoor": 33,
+        "East Godavari": 33,
+        "Guntur": 47,
+        "Khammam": 1,
+        "Krishna": 38,
+        "Kurnool": 15,
+        "Nellore": 23,
+        "Prakasam": 19,
+        "Srikakulam": 6,
+        "Visakhapatnam": 3,
+        "Vishakhapatnam": 26,
+        "Vizianagaram": 12,
+        "West Godavari": 21,
+        "Ysr District": 29
+      }
+    },
+    "Arunachal Pradesh": {
+      "total_cities": 1,
+      "total_colleges": 3,
+      "cities": {
+        "Papum Pare": 3
+      }
+    },
+    "Assam": {
+      "total_cities": 12,
+      "total_colleges": 27,
+      "cities": {
+        "Cachar": 1,
+        "Darrang": 1,
+        "Dhemaji": 1,
+        "Dibrugarh": 3,
+        "Golaghat": 2,
+        "Jorhat": 3,
+        "Kamrup": 3,
+        "Kamrup Metropolitan": 5,
+        "Karimganj": 1,
+        "Kokrajhar": 3,
+        "Nagaon": 1,
+        "Sonitpur": 3
+      }
+    },
+    "Bihar": {
+      "total_cities": 34,
+      "total_colleges": 80,
+      "cities": {
+        "Araria": 2,
+        "Aurangabad": 2,
+        "Banka": 2,
+        "Begusarai": 1,
+        "Bhagalpur": 1,
+        "Bhojpur": 1,
+        "Buxar": 1,
+        "Darbhanga": 2,
+        "East Champaran": 1,
+        "Gaya": 6,
+        "Gopalganj": 1,
+        "Jamui": 1,
+        "Katihar": 1,
+        "Khagaria": 1,
+        "Kishanganj": 3,
+        "Madhepura": 1,
+        "Madhubani": 1,
+        "Munger": 1,
+        "Muzaffarpur": 2,
+        "Nalanda": 5,
+        "Nawada": 1,
+        "Patna": 20,
+        "Purnia": 4,
+        "Rohtas": 2,
+        "Saharsa": 1,
+        "Samastipur": 1,
+        "Saran": 2,
+        "Sheikhpura": 1,
+        "Sheohar": 1,
+        "Sitamarhi": 2,
+        "Siwan": 2,
+        "Supaul": 1,
+        "Vaishali": 4,
+        "West Champaran": 2
+      }
+    },
+    "Chandigarh": {
+      "total_cities": 1,
+      "total_colleges": 7,
+      "cities": {
+        "Chandigarh": 7
+      }
+    },
+    "Chhattisgarh": {
+      "total_cities": 11,
+      "total_colleges": 43,
+      "cities": {
+        "Bastar": 1,
+        "Bilaspur": 8,
+        "Durg": 10,
+        "Janjgir-Champa": 1,
+        "Jashpur": 1,
+        "Kawardha": 1,
+        "Korba": 1,
+        "Raigarh": 3,
+        "Raipur": 14,
+        "Rajnandgaon": 2,
+        "Surguja": 1
+      }
+    },
+    "Daman And Diu": {
+      "total_cities": 1,
+      "total_colleges": 1,
+      "cities": {
+        "Daman": 1
+      }
+    },
+    "Delhi": {
+      "total_cities": 8,
+      "total_colleges": 24,
+      "cities": {
+        "Central Delhi": 1,
+        "East Delhi": 1,
+        "New Delhi": 1,
+        "North Delhi": 2,
+        "North West Delhi": 6,
+        "South Delhi": 4,
+        "South West Delhi": 5,
+        "West Delhi": 4
+      }
+    },
+    "Goa": {
+      "total_cities": 2,
+      "total_colleges": 5,
+      "cities": {
+        "North Goa": 3,
+        "South Goa": 2
+      }
+    },
+    "Gujarat": {
+      "total_cities": 23,
+      "total_colleges": 146,
+      "cities": {
+        "Ahmedabad": 24,
+        "Amreli": 1,
+        "Anand": 15,
+        "Banaskantha": 1,
+        "Bharuch": 2,
+        "Bhavnagar": 5,
+        "Dahod": 1,
+        "Gandhinagar": 14,
+        "Gir Somnath": 1,
+        "Jamnagar": 3,
+        "Junagadh": 5,
+        "Kheda": 3,
+        "Kutch": 3,
+        "Mehsana": 12,
+        "Navsari": 5,
+        "Panchmahal": 3,
+        "Patan": 3,
+        "Porbandar": 1,
+        "Rajkot": 9,
+        "Sabarkantha": 5,
+        "Surat": 19,
+        "Vadodara": 8,
+        "Valsad": 3
+      }
+    },
+    "Haryana": {
+      "total_cities": 20,
+      "total_colleges": 119,
+      "cities": {
+        "Ambala": 6,
+        "Bhiwani": 4,
+        "Faridabad": 16,
+        "Gurgaon": 13,
+        "Hisar": 4,
+        "Jhajjar": 7,
+        "Jind": 1,
+        "Kaithal": 1,
+        "Karnal": 3,
+        "Kurukshetra": 9,
+        "Mahendergarh": 4,
+        "Mewat": 1,
+        "Palwal": 8,
+        "Panchkula": 2,
+        "Panipat": 4,
+        "Rewari": 4,
+        "Rohtak": 8,
+        "Sirsa": 3,
+        "Sonepat": 14,
+        "Yamuna Nagar": 7
+      }
+    },
+    "Himachal Pradesh": {
+      "total_cities": 8,
+      "total_colleges": 20,
+      "cities": {
+        "Bilaspur": 1,
+        "Hamirpur": 1,
+        "Kangra": 7,
+        "Mandi": 2,
+        "Shimla": 3,
+        "Sirmaur": 1,
+        "Solan": 3,
+        "Una": 2
+      }
+    },
+    "Jammu And Kashmir": {
+      "total_cities": 10,
+      "total_colleges": 19,
+      "cities": {
+        "Bandipora": 1,
+        "Baramulla": 2,
+        "Ganderbal": 1,
+        "Jammu": 5,
+        "Kathua": 1,
+        "Pulwama": 1,
+        "Rajauri": 2,
+        "Reasi": 1,
+        "Samba": 1,
+        "Srinagar": 4
+      }
+    },
+    "Jharkhand": {
+      "total_cities": 16,
+      "total_colleges": 30,
+      "cities": {
+        "Bokaro": 3,
+        "Deoghar": 1,
+        "Dhanbad": 2,
+        "Dumka": 1,
+        "East Singhabhum": 3,
+        "Garhwa": 1,
+        "Godda": 1,
+        "Hazaribag": 2,
+        "Koderma": 1,
+        "Palamu": 3,
+        "Purbi Singhbhum": 1,
+        "Ramgarh": 1,
+        "Ranchi": 6,
+        "Sareikela And Kharsawan": 1,
+        "Seraikela-Kharsawan": 2,
+        "West Singhbhum": 1
+      }
+    },
+    "Karnataka": {
+      "total_cities": 32,
+      "total_colleges": 258,
+      "cities": {
+        "Bagalkot": 2,
+        "Bangalore Rural": 16,
+        "Bangalore Urban": 95,
+        "Belgaum": 14,
+        "Bellary": 4,
+        "Bidar": 5,
+        "Bijapur": 4,
+        "Chamarajnagar": 1,
+        "Chikaballapur": 2,
+        "Chikmagalur": 1,
+        "Chitradurga": 2,
+        "Coorg": 1,
+        "D Kannada(Dk)": 2,
+        "Dakshina Kannada": 18,
+        "Davanagere": 5,
+        "Dharwad": 4,
+        "Gadag": 4,
+        "Gulbarga": 8,
+        "Hassan": 7,
+        "Haveri": 2,
+        "Kodagu": 1,
+        "Kolar": 2,
+        "Koppal": 3,
+        "Mandya": 7,
+        "Mysore": 18,
+        "Raichur": 3,
+        "Ramanagara": 6,
+        "Shimoga": 3,
+        "Tumkur": 8,
+        "Udupi": 6,
+        "Uttara Kannada": 3,
+        "Yadgir": 1
+      }
+    },
+    "Kerala": {
+      "total_cities": 14,
+      "total_colleges": 181,
+      "cities": {
+        "Alappuzha": 10,
+        "Ernakulam": 44,
+        "Idukki": 7,
+        "Kannur": 9,
+        "Kasaragod": 3,
+        "Kollam": 15,
+        "Kottayam": 12,
+        "Kozhikode": 9,
+        "Malappuram": 9,
+        "Palakkad": 7,
+        "Pathanamthitta": 6,
+        "Thiruvananthapuram": 33,
+        "Thrissur": 16,
+        "Wayanad": 1
+      }
+    },
+    "Madhya Pradesh": {
+      "total_cities": 29,
+      "total_colleges": 206,
+      "cities": {
+        "Balaghat": 3,
+        "Barwani": 1,
+        "Betul": 1,
+        "Bhopal": 72,
+        "Burhanpur": 1,
+        "Chhatarpur": 2,
+        "Chhindwara": 1,
+        "Damoh": 1,
+        "Datia": 1,
+        "Dewas": 2,
+        "Gwalior": 13,
+        "Indore": 45,
+        "Jabalpur": 18,
+        "Jhabua": 1,
+        "Khandwa": 2,
+        "Khargone": 3,
+        "Morena": 2,
+        "Neemuch": 1,
+        "Raisen": 4,
+        "Ratlam": 3,
+        "Rewa": 4,
+        "Sagar": 7,
+        "Satna": 4,
+        "Sehore": 2,
+        "Seoni": 1,
+        "Shahdol": 1,
+        "Shivpuri": 1,
+        "Ujjain": 8,
+        "Vidisha": 1
+      }
+    },
+    "Maharashtra": {
+      "total_cities": 33,
+      "total_colleges": 465,
+      "cities": {
+        "Ahilyanagar": 1,
+        "Ahmednagar": 18,
+        "Akola": 2,
+        "Amravati": 12,
+        "Aurangabad": 19,
+        "Beed": 7,
+        "Bhandara": 3,
+        "Buldhana": 8,
+        "Chandrapur": 6,
+        "Dhule": 12,
+        "Jalgaon": 13,
+        "Jalna": 2,
+        "Kolhapur": 26,
+        "Latur": 8,
+        "Mumbai City": 16,
+        "Mumbai Suburban": 18,
+        "Nagpur": 35,
+        "Nanded": 7,
+        "Nandurbar": 4,
+        "Nashik": 25,
+        "Osmanabad": 4,
+        "Parbhani": 2,
+        "Pune": 103,
+        "Raigad": 16,
+        "Ratnagiri": 5,
+        "Sangli": 11,
+        "Satara": 12,
+        "Sindhudurg": 3,
+        "Solapur": 21,
+        "Thane": 34,
+        "Wardha": 7,
+        "Washim": 1,
+        "Yavatmal": 4
+      }
+    },
+    "Manipur": {
+      "total_cities": 2,
+      "total_colleges": 2,
+      "cities": {
+        "Imphal East": 1,
+        "Imphal West": 1
+      }
+    },
+    "Meghalaya": {
+      "total_cities": 2,
+      "total_colleges": 4,
+      "cities": {
+        "East Khasi Hills": 3,
+        "Ri Bhoi": 1
+      }
+    },
+    "Mizoram": {
+      "total_cities": 1,
+      "total_colleges": 2,
+      "cities": {
+        "Aizawl": 2
+      }
+    },
+    "Nagaland": {
+      "total_cities": 2,
+      "total_colleges": 2,
+      "cities": {
+        "Dimapur": 1,
+        "Kohima": 1
+      }
+    },
+    "Odisha": {
+      "total_cities": 18,
+      "total_colleges": 114,
+      "cities": {
+        "Angul": 1,
+        "Balasore": 7,
+        "Bargarh": 2,
+        "Bhadrak": 1,
+        "Cuttack": 5,
+        "Dhenkanal": 2,
+        "Ganjam": 10,
+        "Jajpur": 1,
+        "Jharsuguda": 1,
+        "Kalahandi": 1,
+        "Kendujharâ (Keonjhar)": 1,
+        "Khordha": 60,
+        "Koraput": 2,
+        "Mayurbhanj": 2,
+        "Puri": 2,
+        "Rayagada": 7,
+        "Sambalpur": 4,
+        "Sundergarh": 5
+      }
+    },
+    "Puducherry": {
+      "total_cities": 2,
+      "total_colleges": 15,
+      "cities": {
+        "Karaikal": 1,
+        "Puducherry": 14
+      }
+    },
+    "Punjab": {
+      "total_cities": 20,
+      "total_colleges": 94,
+      "cities": {
+        "Amritsar": 7,
+        "Barnala": 1,
+        "Bathinda": 6,
+        "Fatehgarh Sahib": 2,
+        "Firozpur": 2,
+        "Gurdaspur": 8,
+        "Hoshiarpur": 2,
+        "Jalandhar": 10,
+        "Kapurthala": 2,
+        "Ludhiana": 8,
+        "Mansa": 2,
+        "Moga": 2,
+        "Mohali": 9,
+        "Mukatsar": 2,
+        "Patiala": 10,
+        "Rupnagar": 4,
+        "S.A.S Nagar": 7,
+        "Sangrur": 7,
+        "Shahid Bhagat Singh Nagar": 2,
+        "Taran Taran": 1
+      }
+    },
+    "Rajasthan": {
+      "total_cities": 26,
+      "total_colleges": 116,
+      "cities": {
+        "Ajmer": 6,
+        "Alwar": 6,
+        "Banswara": 1,
+        "Baran": 1,
+        "Barmer": 1,
+        "Bharatpur": 2,
+        "Bhilwara": 1,
+        "Bikaner": 3,
+        "Bundi": 1,
+        "Chittorgarh": 2,
+        "Dausa": 2,
+        "Dholpur": 1,
+        "Ganganagar": 2,
+        "Jaipur": 41,
+        "Jhalawar": 1,
+        "Jhunjhunu": 4,
+        "Jodhpur": 14,
+        "Karauli": 1,
+        "Kota": 5,
+        "Pali": 2,
+        "Rajsamand": 2,
+        "Sawai Madhopur": 1,
+        "Sikar": 6,
+        "Sirohi": 1,
+        "Tonk": 1,
+        "Udaipur": 8
+      }
+    },
+    "Sikkim": {
+      "total_cities": 1,
+      "total_colleges": 1,
+      "cities": {
+        "East Sikkim": 1
+      }
+    },
+    "Tamil Nadu": {
+      "total_cities": 32,
+      "total_colleges": 574,
+      "cities": {
+        "Ariyalur": 3,
+        "Chennai": 24,
+        "Coimbatore": 73,
+        "Cuddalore": 7,
+        "Dharmapuri": 8,
+        "Dindigul": 14,
+        "Erode": 21,
+        "Kanchipuram": 74,
+        "Kanyakumari": 34,
+        "Karur": 5,
+        "Krishnagiri": 7,
+        "Madurai": 17,
+        "Nagapattinam": 7,
+        "Namakkal": 27,
+        "Nilgiris": 1,
+        "Perambalur": 6,
+        "Pudukkottai": 12,
+        "Ramanathapuram": 4,
+        "Salem": 24,
+        "Sivaganga": 8,
+        "Thanjavur": 20,
+        "Theni": 5,
+        "Thiruvallur": 42,
+        "Thiruvarur": 4,
+        "Thoothukudi": 12,
+        "Tiruchirappalli": 28,
+        "Tirunelveli": 21,
+        "Tiruppur": 6,
+        "Tiruvannamalai": 10,
+        "Vellore": 19,
+        "Viluppuram": 16,
+        "Virudhunagar": 15
+      }
+    },
+    "Telangana": {
+      "total_cities": 13,
+      "total_colleges": 231,
+      "cities": {
+        "Adilabad": 2,
+        "Bhadradri Kothagudem": 1,
+        "Hyderabad": 54,
+        "Karimnagar": 12,
+        "Khammam": 12,
+        "Mahabubnagar": 6,
+        "Medak": 5,
+        "Medchal-Malkajgiri": 1,
+        "Nalgonda": 12,
+        "Nizamabad": 4,
+        "Rangareddi": 107,
+        "Warangal": 14,
+        "Yadadri Bhuvanagiri": 1
+      }
+    },
+    "Tripura": {
+      "total_cities": 1,
+      "total_colleges": 5,
+      "cities": {
+        "West Tripura": 5
+      }
+    },
+    "Uttar Pradesh": {
+      "total_cities": 50,
+      "total_colleges": 271,
+      "cities": {
+        "Agra": 8,
+        "Aligarh": 9,
+        "Allahabad": 10,
+        "Ambedkar Nagar": 1,
+        "Azamgarh": 2,
+        "Balrampur": 1,
+        "Banda": 2,
+        "Barabanki": 4,
+        "Bareilly": 11,
+        "Basti": 1,
+        "Bijnor": 6,
+        "Bulandshahar": 2,
+        "Etawah": 1,
+        "Faizabad": 2,
+        "Firozabad": 1,
+        "Gautam Buddha Nagar": 29,
+        "Gautham Buddha Nagar": 5,
+        "Ghaziabad": 32,
+        "Ghazipur": 1,
+        "Gonda": 1,
+        "Gorakhpur": 7,
+        "Hapur": 1,
+        "Hathras": 1,
+        "J P Nagar": 2,
+        "Jaunpur": 2,
+        "Jhansi": 5,
+        "Jyotiba Phule Nagar": 2,
+        "Kannauj": 1,
+        "Kanpur Nagar": 19,
+        "Kaushambi": 2,
+        "Lucknow": 33,
+        "Maharajganj": 1,
+        "Mainpuri": 1,
+        "Mathura": 7,
+        "Meerut": 26,
+        "Mirzapur": 1,
+        "Moradabad": 3,
+        "Muzaffarnagar": 5,
+        "Pratapgarh": 1,
+        "Rae Bareli": 1,
+        "Ramabai Nagar (Kanpur Dehat)": 1,
+        "Rampur": 1,
+        "Saharanpur": 2,
+        "Sant Ravidas Nagar": 1,
+        "Shahjahanpur": 1,
+        "Sitapur": 2,
+        "Sonbhadra": 1,
+        "Sultanpur": 4,
+        "Unnao": 2,
+        "Varanasi": 6
+      }
+    },
+    "Uttarakhand": {
+      "total_cities": 10,
+      "total_colleges": 30,
+      "cities": {
+        "Almora": 2,
+        "Chamoli": 1,
+        "Champawat": 1,
+        "Dehradun": 11,
+        "Haridwar": 9,
+        "Nainital": 1,
+        "Pauri Garhwal": 1,
+        "Pithoragarh": 1,
+        "Tehri Garhwal": 2,
+        "Udham Singh Nagar": 1
+      }
+    },
+    "West Bengal": {
+      "total_cities": 17,
+      "total_colleges": 96,
+      "cities": {
+        "Bankura": 2,
+        "Bardhaman": 11,
+        "Birbhum": 3,
+        "Cooch Behar": 2,
+        "Darjeeling": 4,
+        "Hooghly": 8,
+        "Howrah": 3,
+        "Jalpaiguri": 2,
+        "Kolkata": 17,
+        "Malda": 2,
+        "Murshidabad": 4,
+        "Nadia": 7,
+        "North 24 Parganas": 15,
+        "Paschim Medinipur": 2,
+        "Purba Medinipur": 2,
+        "Purulia": 1,
+        "South 24 Parganas": 11
+      }
+    }
+  }
+}

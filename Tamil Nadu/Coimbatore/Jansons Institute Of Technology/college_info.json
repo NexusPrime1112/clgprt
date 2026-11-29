@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44639663096",
+  "name": "Jansons Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sf.No 443/1,2, 442/1A & 442/1B Karumathampatty, Coimbatore - 641659",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Vlsi Design And Embedded Systems",
+    "Computer Aided Design"
+  ]
+}

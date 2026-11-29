@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642490128",
+  "name": "C.V. Raman Global University",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "Bidyanagar Mahura Janla Bhubaneswar - 752054",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication(Signal Processing And Communication)",
+    "Mechatronics",
+    "Heat Power Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Information Technology",
+    "Marine Engineering",
+    "Mechanical Engineering",
+    "Chemical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Artificial Intelligence And Data Science",
+    "Robotics And Artificial Intelligence"
+  ]
+}

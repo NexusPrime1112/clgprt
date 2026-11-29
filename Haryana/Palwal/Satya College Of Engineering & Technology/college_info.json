@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642601789",
+  "name": "Satya College Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Palwal",
+  "address": "72 Km Stone, Delhi-Mathura Road, Villege Mitrol, Teh Hodal, Dist. Palwal, Haryana",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharishi Dayanand University, Rohtak",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Sceince And Engineering"
+  ]
+}

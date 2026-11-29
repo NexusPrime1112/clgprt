@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642071178",
+  "name": "Mookambigai College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Srinivasa Nagar, Kalamavur(Po)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Information Technology",
+    "Communication Systems",
+    "Manufacturing Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

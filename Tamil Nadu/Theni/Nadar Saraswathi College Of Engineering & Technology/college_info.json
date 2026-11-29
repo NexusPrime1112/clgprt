@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638414103",
+  "name": "Nadar Saraswathi College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Theni",
+  "address": "Vadapudupatti, Annanji (Po)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Manufacturing Engineering",
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

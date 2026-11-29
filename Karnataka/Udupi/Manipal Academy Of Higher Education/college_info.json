@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44637278596",
+  "name": "Manipal Academy Of Higher Education",
+  "state": "Karnataka",
+  "city": "Udupi",
+  "address": "Madhava Nagar, Manipal",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Big Data Analytics)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design)",
+    "Computer Science And Engineering (Embedded Systems)",
+    "Computer Science And Engineering (Cloud Computing)",
+    "Computer Science And Engineering(Cyber Security)",
+    "Electronics Engineering (Micro Electronics And Vlsi Technology)",
+    "Computer Science And Engineering",
+    "Master Of Computer Application (Mca)"
+  ]
+}

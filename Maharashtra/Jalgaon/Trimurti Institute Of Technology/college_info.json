@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44640777621",
+  "name": "Trimurti Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Jalgaon",
+  "address": "Survey No. 227/2, Paldhi Bk. , Near North Maharashtra University, Opp. Hotel Govind,",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering"
+  ]
+}

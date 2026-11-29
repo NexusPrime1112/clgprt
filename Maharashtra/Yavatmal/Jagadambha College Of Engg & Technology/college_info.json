@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641889989",
+  "name": "Jagadambha College Of Engg & Technology",
+  "state": "Maharashtra",
+  "city": "Yavatmal",
+  "address": "Survey No:167/1,167/2, 163 Arni Road,Kinhi Yavatmal-445001",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

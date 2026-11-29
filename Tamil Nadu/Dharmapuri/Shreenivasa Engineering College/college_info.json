@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638927302",
+  "name": "Shreenivasa Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Dharmapuri",
+  "address": "B.Pallipatti, Bommidi, Pappireddipatti Taluk, Dharmapuri District Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics And Communication Engineering"
+  ]
+}

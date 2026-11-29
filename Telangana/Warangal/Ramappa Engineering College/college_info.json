@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643604057",
+  "name": "Ramappa Engineering College",
+  "state": "Telangana",
+  "city": "Warangal",
+  "address": "Shayampet Hunter Road Warangal - 506001",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Embedded Systems"
+  ]
+}

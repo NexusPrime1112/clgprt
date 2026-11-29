@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642231943",
+  "name": "Jis College Of Engineering",
+  "state": "West Bengal",
+  "city": "Nadia",
+  "address": "Block-A,Phase-Iii,Kalyani,Nadia",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Communication Engineering (Vlsi And Embedded Systems)",
+    "Information Technology",
+    "Electrical Engineering",
+    "Electrical Devices And Power Systems",
+    "Biomedical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Agricultural Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642791770",
+  "name": "Siddhartha Academy Of Higher Education",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Vasantha Nagar Kanuru Vijayawada - 7 Ap, India",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Masters In Computer Applications",
+    "Vlsi Design And Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Automated Manufacturing Systems",
+    "Cyber Security",
+    "Artificial Intelligence And Data Science",
+    "Signal Processing And Communications"
+  ]
+}

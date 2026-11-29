@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641869590",
+  "name": "Narayanaguru College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Chittadavu, Manjalumoodu Vilavancode Taluk, Kanyakumari Dist, Pin - 629151",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Applications",
+    "Applied Electronics",
+    "Manufacturing Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

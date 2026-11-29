@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44637279835",
+  "name": "University Teaching Department Csvtu Bhilai",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Chhattisgarh Swami Vivekanand Technical University Bhilai Newai Newai District Durg Chhattisgarh India",
+  "institution_type": "State Government University",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil (Structural Engineering)",
+    "Environment And Water Resource Engineering",
+    "Energy And Environmental Engineering",
+    "Micro Electronics And Vlsi Design",
+    "Biomedical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Civil Engineering"
+  ]
+}

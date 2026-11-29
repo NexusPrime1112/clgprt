@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643374239",
+  "name": "Vel Tech High Tech Dr.Rangarajan Dr.Sakunthala Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "No-60,Veltech Road,Avadi",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

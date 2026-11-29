@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643404809",
+  "name": "Engineering College, Bharatpur",
+  "state": "Rajasthan",
+  "city": "Bharatpur",
+  "address": "Village Shyorana Near National Highway 11 Bharatpur",
+  "institution_type": "Government",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

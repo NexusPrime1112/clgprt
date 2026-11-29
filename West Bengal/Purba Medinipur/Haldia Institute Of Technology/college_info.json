@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44643702209",
+  "name": "Haldia Institute Of Technology",
+  "state": "West Bengal",
+  "city": "Purba Medinipur",
+  "address": "Icare Complex; Hit Campus",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Applied Electronics And Instrumentation Engineering",
+    "Chemical Engineering",
+    "Biotechnology",
+    "Food Technology",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Electronics And Communication Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Agricultural Engineering",
+    "Structural Engineering",
+    "Power Systems"
+  ]
+}

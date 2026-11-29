@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44640169585",
+  "name": "Bfit Technical Campus Dehradun",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "Sudhowala, Chakrata Road Dehradun",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering"
+  ]
+}

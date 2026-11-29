@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639501729",
+  "name": "Arasu Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Chennai Main Road Thiruvisanallur - Village, Kumbakonam-612501, Thiruvidaimaruthur - Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Vlsi Design",
+    "Power Electronics And Drives",
+    "Biomedical Engineering",
+    "Thermal Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

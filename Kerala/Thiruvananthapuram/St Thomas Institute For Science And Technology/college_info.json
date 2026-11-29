@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44638301355",
+  "name": "St Thomas Institute For Science And Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Mar Chrysostom Nagar, Kattaikonam P O",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Geotechnical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

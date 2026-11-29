@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638739280",
+  "name": "Nirmala College Of Engineering Technology And Management",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Kunnappilly Po",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Mechatronics",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics & Communication Engg"
+  ]
+}

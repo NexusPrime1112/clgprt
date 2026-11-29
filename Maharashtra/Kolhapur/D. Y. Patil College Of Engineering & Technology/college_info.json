@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641787619",
+  "name": "D. Y. Patil College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Kolhapur",
+  "address": "Kasaba - Bavada, Kolhapur.",
+  "institution_type": "Private-Self Financing",
+  "university": "Shivaji University, Kolhapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

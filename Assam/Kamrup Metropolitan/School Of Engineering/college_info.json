@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638580531",
+  "name": "School Of Engineering",
+  "state": "Assam",
+  "city": "Kamrup Metropolitan",
+  "address": "Tetelia Road,Jalukbari,Guwahati,Assam,Pin Code-781013",
+  "institution_type": "Government",
+  "university": "Assam Science And Technology University, Guwahati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Energy Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering"
+  ]
+}

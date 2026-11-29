@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44638634121",
+  "name": "Shri Ramswaroop Memorial College Of Engineering And Management",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Tewariganj, Faizabad Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Environmental Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

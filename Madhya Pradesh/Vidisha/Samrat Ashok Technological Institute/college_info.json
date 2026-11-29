@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643741031",
+  "name": "Samrat Ashok Technological Institute",
+  "state": "Madhya Pradesh",
+  "city": "Vidisha",
+  "address": "Civil Lines, Netaji Subhash Marg",
+  "institution_type": "Govt aided",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Advanced Production Systems",
+    "Construction Technology And Management",
+    "Transportation Engineering",
+    "Power Electronics",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Master Of Computer Applications",
+    "Computer Science And Engineering(Block Chain)",
+    "Information Technology",
+    "Electronics And Instrumentation Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

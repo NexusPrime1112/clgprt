@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640476407",
+  "name": "University B D T College Of Engineering",
+  "state": "Karnataka",
+  "city": "Davanagere",
+  "address": "P J Extension Hadadi Road",
+  "institution_type": "State Government University",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Production Engineering System Technology",
+    "Robotics And Artificial Intelligence"
+  ]
+}

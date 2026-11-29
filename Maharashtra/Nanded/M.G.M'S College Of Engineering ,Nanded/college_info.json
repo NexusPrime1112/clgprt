@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643495280",
+  "name": "M.G.M'S College Of Engineering ,Nanded",
+  "state": "Maharashtra",
+  "city": "Nanded",
+  "address": "Near Airport,Hingoli,Road,Nanded-431 605",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Manufacturing Process",
+    "Information Technology",
+    "Artificial Intelligence And Machine Learning",
+    "Automation And Robotics"
+  ]
+}

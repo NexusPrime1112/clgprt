@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639976735",
+  "name": "Arulmurugan College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Karur",
+  "address": "Karvazhi Road Thennilai Aravakurichy Taluk Karur-639206",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Industrial Safety And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640776506",
+  "name": "New Horizon Institute Of Technology & Management",
+  "state": "Maharashtra",
+  "city": "Thane",
+  "address": "Anand Nagar, Kavesar, Off Ghodbandar Road, Thane (West) 400615",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechatronics Engineering(Sandwich)",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Design",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642900761",
+  "name": "College Of Engineering And Management Punnapra",
+  "state": "Kerala",
+  "city": "Alappuzha",
+  "address": "College Of Engineering And Management,Punnapra Vadackal P.O Alappuzha District Pin-688003 Kerala",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Business System",
+    "Electrical And Computer Engineering"
+  ]
+}

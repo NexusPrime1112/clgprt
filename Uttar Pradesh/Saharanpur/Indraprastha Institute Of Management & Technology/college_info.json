@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643136277",
+  "name": "Indraprastha Institute Of Management & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Saharanpur",
+  "address": "Vill: Umahi (Kota),Saharanpur Muzzafar Nagar State Highway,Saharanpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

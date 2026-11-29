@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643506149",
+  "name": "Sri Vasavi Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Pedatadepalli, Tadepalligudem",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Embedded System And Vlsi",
+    "Computer Science",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics And Power Systems",
+    "Thermal Engineering",
+    "Computer Science And Technology",
+    "Electronics And Communication Technology",
+    "\"Computer Science And Engineering (Artificial Intelligence )\"",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

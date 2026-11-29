@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642948653",
+  "name": "Global Academy Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Ideal Homes Township Rajarajeshwarinagar Bangalore-560098",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Aeronautical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

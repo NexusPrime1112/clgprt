@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641889320",
+  "name": "Techno Njr Institute Of Technology",
+  "state": "Rajasthan",
+  "city": "Udaipur",
+  "address": "Plot Spl T Bhamashah Industrial Area Kaladwas",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

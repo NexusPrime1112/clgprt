@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44638545381",
+  "name": "Vels Institute Of Science Technology And Advanced Studies",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Velan Nagar, P.V.Vaithiyalingam Road,",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology(Cloud & Mobile Based Application Development)",
+    "Biotechnology",
+    "Biomedical Engineering",
+    "Naval Architecture And Offshore Engineering",
+    "Construction Engineerng And Management",
+    "Computer Integrated Manufacturing",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Electronics And Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Robotics And Artificial Intelligence",
+    "Civil (Structural Engineering)"
+  ]
+}

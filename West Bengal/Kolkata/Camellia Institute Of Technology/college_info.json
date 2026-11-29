@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641186601",
+  "name": "Camellia Institute Of Technology",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Digberia, Badu Road, Madhyamgram, Kolkata - 700129",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

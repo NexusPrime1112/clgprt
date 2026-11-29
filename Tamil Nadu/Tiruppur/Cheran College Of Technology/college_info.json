@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642521611",
+  "name": "Cheran College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruppur",
+  "address": "Cheran Nagar, Thittuparai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

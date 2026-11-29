@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44640010229",
+  "name": "Keystone School Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Sr. No. 305/7, 306, 307/5 & 308/21 Uruli Devachi, Pune - 412308",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

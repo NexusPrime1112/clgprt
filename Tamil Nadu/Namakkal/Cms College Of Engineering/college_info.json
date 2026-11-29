@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642415114",
+  "name": "Cms College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Cms Nagar, Eranapuram Post,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

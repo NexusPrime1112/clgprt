@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641262638",
+  "name": "Bhopal Institute Of Technology & Science",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Bangrasia Chouraha, Bhojpur Road, Bhopal (M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Power Systems"
+  ]
+}

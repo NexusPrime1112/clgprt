@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641687073",
+  "name": "J.P. Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Lucknow Model Institute Of Technology & Management 4.0 K.M. Stone Mohanlalganj - Kanpur Road Bypass Village: Bhasanda, Pargana - Nigoha Tehsil: Mohanlalganj Janpad Lucknow, U.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering"
+  ]
+}

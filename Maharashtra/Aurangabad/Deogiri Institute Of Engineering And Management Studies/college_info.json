@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640401763",
+  "name": "Deogiri Institute Of Engineering And Management Studies",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "Deogiri College Campus, Station Road, Aurangabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Civil Engineering (Computer Aided Structural Engineering)",
+    "Automotive Technology"
+  ]
+}

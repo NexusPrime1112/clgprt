@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44641960830",
+  "name": "Mangalmay Institute Of Management & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Gautam Buddha Nagar",
+  "address": "Plot No 8 & 9 , Knowledge Park-Ii , Greater Noida",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Data Science",
+    "Artificial Intelligence"
+  ]
+}

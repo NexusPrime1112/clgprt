@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642630151",
+  "name": "Cambridge Institute Of Technology",
+  "state": "Jharkhand",
+  "city": "Ranchi",
+  "address": "Cambridge Village, Tatisilwai, Ranchi -835103",
+  "institution_type": "Private-Self Financing",
+  "university": "Jharkhand University Of Technology",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering"
+  ]
+}

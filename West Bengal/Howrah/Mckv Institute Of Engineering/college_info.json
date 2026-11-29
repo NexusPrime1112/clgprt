@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44639605966",
+  "name": "Mckv Institute Of Engineering",
+  "state": "West Bengal",
+  "city": "Howrah",
+  "address": "243, G.T. Road (North)",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Automobile Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning )",
+    "Power Systems And Renewable Energy"
+  ]
+}

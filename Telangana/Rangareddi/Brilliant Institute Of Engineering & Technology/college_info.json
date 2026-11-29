@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643608735",
+  "name": "Brilliant Institute Of Engineering & Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Abdullapur (V), Hayathnagar (M), R.R.Dist., Hyderabad-501505",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Software Engineering",
+    "Transportation Engineering",
+    "Electronics And Communications Engineering",
+    "Vlsi",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Power Electronics",
+    "Embedded Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Engineering(Software Engineering)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

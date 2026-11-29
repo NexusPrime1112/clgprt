@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643854227",
+  "name": "Alliance University",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Chikkahagade Cross, Chandapura - Anekal Main Road, Anekal",
+  "institution_type": "State Private University",
+  "university": "Alliance University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Aerospace Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Block Chain Technologies",
+    "Cloud Computing",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Full Stack Development",
+    "Data Analytics",
+    "Augumented Reality/Virtural Reality"
+  ]
+}

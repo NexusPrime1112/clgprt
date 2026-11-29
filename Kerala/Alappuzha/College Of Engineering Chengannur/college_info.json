@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642987621",
+  "name": "College Of Engineering Chengannur",
+  "state": "Kerala",
+  "city": "Alappuzha",
+  "address": "Chengannur, Alappuzha Dist., Kerala - 689 121",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

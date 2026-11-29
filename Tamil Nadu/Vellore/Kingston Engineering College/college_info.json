@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643556733",
+  "name": "Kingston Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Chittoor Main Road, Christianpet Village, Mettukulam Panchayat, Katpadi Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Power Systems Engineering",
+    "Applied Electronics",
+    "Engineering Design",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

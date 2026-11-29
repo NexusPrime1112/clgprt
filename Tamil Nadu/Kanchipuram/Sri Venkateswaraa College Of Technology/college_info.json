@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638380411",
+  "name": "Sri Venkateswaraa College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Sirukulathur,Vadakal Village,Mathur Post Sriperumbhudur",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Communication Systems",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Business System",
+    "Information Technology",
+    "Computer Science And Design"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638093562",
+  "name": "Vns Group Of Institutions",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Vns Campus, Vidya Vihar, Nathuberkheda, Neelbud",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mining Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Structural Engineering"
+  ]
+}

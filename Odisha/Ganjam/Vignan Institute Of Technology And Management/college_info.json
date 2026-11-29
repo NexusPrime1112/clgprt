@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642857998",
+  "name": "Vignan Institute Of Technology And Management",
+  "state": "Odisha",
+  "city": "Ganjam",
+  "address": "Bhairavi Vihar, Haradanga Village, Po: Mantridi, Via: Golanthara, Berhampur, Ganjam District, Orissa Pin: 761008",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Applied Electronics And Instrumentation Engineering",
+    "Civil Engineering"
+  ]
+}

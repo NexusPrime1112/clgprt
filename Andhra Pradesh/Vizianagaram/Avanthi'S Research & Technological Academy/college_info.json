@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642644940",
+  "name": "Avanthi'S Research & Technological Academy",
+  "state": "Andhra Pradesh",
+  "city": "Vizianagaram",
+  "address": "Avanthi'S Research & Technological Academy Basavapalem Village, Bhogapuram Mandalam, Vizianagaram District.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlalâ Â Nehru Technological University - Gurajada, Vizianagaram (Jntugv)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Power Electronics",
+    "Cad/Cam",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

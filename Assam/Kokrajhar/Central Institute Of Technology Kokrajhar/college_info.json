@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638704901",
+  "name": "Central Institute Of Technology Kokrajhar",
+  "state": "Assam",
+  "city": "Kokrajhar",
+  "address": "Balagaon, Bodoland Territorial Council, Kokrajhar, Assam-783370",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Civil Engineering",
+    "Food Engineering And Technology",
+    "Instrumentation Engineering",
+    "Water Resources And Hydraulic Engineering",
+    "Green Energy Technology"
+  ]
+}

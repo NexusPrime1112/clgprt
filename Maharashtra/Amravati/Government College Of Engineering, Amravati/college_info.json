@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643546651",
+  "name": "Government College Of Engineering, Amravati",
+  "state": "Maharashtra",
+  "city": "Amravati",
+  "address": "Gadge Nagar, Vmv Road, Near Kathora Naka",
+  "institution_type": "Government",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Structural Engineering",
+    "Environmental Engineering",
+    "Geotechnical Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Instrumentation Engineering",
+    "Electrical Power System",
+    "Electronics Systems And Communication",
+    "Thermal Engineering",
+    "Electrical Power Engineering",
+    "Advanced Electronics",
+    "Production Engineering"
+  ]
+}

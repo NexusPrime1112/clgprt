@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642113313",
+  "name": "Mina Institute Of Enginering Technology For Women",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "Near Fire Station, Ramachandragudem,Miryalaguda. Dist:Nalgonda, Pin : 508207 , State : A.P",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Vlsi System Design",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "B. Tech - Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

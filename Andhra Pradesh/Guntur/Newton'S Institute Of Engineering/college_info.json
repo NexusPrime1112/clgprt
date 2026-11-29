@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643352402",
+  "name": "Newton'S Institute Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Aluguraju Pally Village Koppunoru Post Macherla Guntur Dt",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Masters In Computer Applications",
+    "Computer Science & Engineering",
+    "Electrical Machines And Drives",
+    "Communication Systems",
+    "Computer Science And Engineering",
+    "Embedded System And Vlsi Design",
+    "Software Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44639503539",
+  "name": "Rajiv Gandhi College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Ahmednagar",
+  "address": "Vitthal Nagar ,Kokate Vasti, At Post-Karjule Harya,Tal-Parner,Dist-Ahmednagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Engineering",
+    "Electrical Engineering"
+  ]
+}

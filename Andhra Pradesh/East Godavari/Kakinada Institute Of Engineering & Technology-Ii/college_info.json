@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643688243",
+  "name": "Kakinada Institute Of Engineering & Technology-Ii",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Yanam Road ,Korangi Village , Tallarevu Mandal , E.G Dist,Ap",
+  "institution_type": "Private-Self Financing",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence )"
+  ]
+}

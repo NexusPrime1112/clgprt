@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642488719",
+  "name": "Faculty Of Engineering And Technology Bharti Vishwavidyalaya",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Pulgaon Chowk, Durg (C.G.)",
+  "institution_type": "State Private University",
+  "university": "Bharti Vishwavidyalaya, Durg",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering Production",
+    "Civil (Structural Engineering)",
+    "Electrical Power System"
+  ]
+}

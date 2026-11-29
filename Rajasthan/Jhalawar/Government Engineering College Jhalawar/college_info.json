@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641985113",
+  "name": "Government Engineering College Jhalawar",
+  "state": "Rajasthan",
+  "city": "Jhalawar",
+  "address": "Village Chandlai Sunel Road, Jhalarapatan City District Jhalawar",
+  "institution_type": "Government",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering"
+  ]
+}

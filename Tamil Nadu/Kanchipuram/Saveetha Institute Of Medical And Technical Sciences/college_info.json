@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44638851661",
+  "name": "Saveetha Institute Of Medical And Technical Sciences",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Saveetha Nagar, Sriperumbudur Taluk, Chennai, Tamilnadu-602105",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biomedical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Biotechnology",
+    "Computer Science & Engineering",
+    "Structural Engineering",
+    "Bioinformatics",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Biosciences",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)",
+    "Molecular Medicine",
+    "Biomaterial Science And Engineering",
+    "Dental Technology"
+  ]
+}

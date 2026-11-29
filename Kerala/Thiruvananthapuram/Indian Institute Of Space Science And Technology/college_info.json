@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44638812067",
+  "name": "Indian Institute Of Space Science And Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Valiamala P.O.",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aerospace Engineering",
+    "Control Systems",
+    "Materials Science And Technology",
+    "Digital Signal Processing",
+    "Radio Frequency And Microwave Engineering",
+    "Power Electronics",
+    "Optical Engineering",
+    "Thermal And Propulsion",
+    "Structures And Design",
+    "Aerodynamics And Flight Mechanics",
+    "Quantum Technology",
+    "Geoinformatics",
+    "Electronics And Communication Engineering (Avionics)",
+    "Vlsi And Microsystems",
+    "Engineering Physics",
+    "Machine Learning And Computing",
+    "Earth System Science",
+    "Manufacturing Technology",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

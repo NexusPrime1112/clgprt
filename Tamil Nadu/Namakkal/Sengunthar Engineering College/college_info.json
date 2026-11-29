@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643186616",
+  "name": "Sengunthar Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Kosavampalayam Kumaramangalam (Po) Namakkal(Dist) 637 205",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Structural Engineering",
+    "Medical Electronics",
+    "Information Technology",
+    "Medical Electronics Engineering",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Pharmaceutical Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640762153",
+  "name": "Mgm College Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Pampakuda",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Industrial Instrumentation And Control",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

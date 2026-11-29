@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44642829025",
+  "name": "Narasaraopeta Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Kotappa Konda Road, Yellamanda Post, Narasaraopet - 522 601 Guntur Dist. Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Digital Electronics And Communication Systems",
+    "Digital Systems And Computer Electronics",
+    "Masters In Computer Applications",
+    "Power And Industrial Drives",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Thermal Engineering",
+    "Machine Design",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Vlsi And Embedded Systems"
+  ]
+}

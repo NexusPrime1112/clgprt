@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640618322",
+  "name": "Ksk College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Ksk College Of Engineering And Technology, Thanjavur Main Road,Ammapet (Village),Dharasuram Post, Kumbakonam Taluk, Thanjavur District, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Biomedical Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

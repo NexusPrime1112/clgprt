@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638393909",
+  "name": "National Institute Of Technical Teachers Training And Research",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "Taramani Chennai",
+  "institution_type": "Deemed to be University(Govt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Infrastructure Engineering And Management",
+    "Vlsi Design And Embedded Systems",
+    "Mechatronics",
+    "Power Electronics And Drives",
+    "Engineering Education",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Augmented And Virtual Reality"
+  ]
+}

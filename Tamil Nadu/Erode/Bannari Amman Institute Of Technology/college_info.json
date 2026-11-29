@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643011512",
+  "name": "Bannari Amman Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Sathy-Bhavani State Highway Alathukombai-Post Sathyamangalam-638401 Erode District Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Industrial Safety And Engineering",
+    "Biotechnology",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Mechatronics Engineering",
+    "Agricultural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

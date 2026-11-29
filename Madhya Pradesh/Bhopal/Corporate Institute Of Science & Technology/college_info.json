@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642614191",
+  "name": "Corporate Institute Of Science & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Hataikheda, Near Patel Nagar, Raisen Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Thermal Engineering",
+    "Power Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

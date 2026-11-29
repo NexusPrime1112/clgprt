@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44641035284",
+  "name": "University College Of Engineering Kakinada",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Pithapuram Road Jntu K Kakinada",
+  "institution_type": "Government",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering (Thermal Engineering)",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Soil Mechanics And Foundation Engineering",
+    "Structural Engineering",
+    "Advanced Electrical Power System",
+    "High Voltage Engineering",
+    "Machine Design",
+    "Cad Cam",
+    "Vlsi And Embedded Systems",
+    "Computer And Communication",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Chemical Engineering",
+    "Petroleum Engineering",
+    "Cyber Security",
+    "Power Electronics And Drives",
+    "Communication Engineering And Signal Processing",
+    "Water Resource Engineering"
+  ]
+}

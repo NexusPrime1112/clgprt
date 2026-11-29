@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643047565",
+  "name": "Yagyavalkya Institute Of Technology",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "Ip-1, Phase-Iv, Riico Industrial Area, Sitapura, Tonk Road, Jaipur.",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Computer Science",
+    "Structural Engineering",
+    "Digital Communication",
+    "Mechanical Engineering",
+    "Power Systems",
+    "Production Engineering"
+  ]
+}

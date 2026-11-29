@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641194266",
+  "name": "Mysore College Of Engineering And Management",
+  "state": "Karnataka",
+  "city": "Mysore",
+  "address": "Chikahalli, Varuna Hobali, Near Big Banyan Tree, Tn Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

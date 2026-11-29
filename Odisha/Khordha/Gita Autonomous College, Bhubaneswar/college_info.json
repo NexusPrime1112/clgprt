@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44641674067",
+  "name": "Gita Autonomous College, Bhubaneswar",
+  "state": "Odisha",
+  "city": "Khordha",
+  "address": "At: Badaraghunathpur, Po: Madanpur Via: Jaanla",
+  "institution_type": "Private-Self Financing",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Power Systems Engineering",
+    "Thermal Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Production Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Defence Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Water Resource Engineering",
+    "Cyber Security",
+    "Electronics And Communication (Vlsi Design)",
+    "Electronics And Communication (Advanced Communication Technology)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

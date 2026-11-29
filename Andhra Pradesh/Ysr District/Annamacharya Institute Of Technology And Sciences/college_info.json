@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44638611875",
+  "name": "Annamacharya Institute Of Technology And Sciences",
+  "state": "Andhra Pradesh",
+  "city": "Ysr District",
+  "address": "Back Side Of Rto Office Mulavanka Rayachoty Road Chintakomma Dinne Village & Post Kadapa - 516 003",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Vlsi System Design",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Electrical Power Systems",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643378775",
+  "name": "Seacom Engineering College",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Jaladhulagori Sankrail Po: Andul Mouri Howrah-711302",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering And Business Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

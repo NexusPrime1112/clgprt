@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640534847",
+  "name": "John Cox Memorial Csi Institute Of Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "John Cox Memorial Csi Institute Of Technology, Kannammoola, Thiruvananthapuram , Pin 695011, Kerala. Phone 0471 3075512 , Fax 0471-2446949.",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Biomedical And Robotic Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

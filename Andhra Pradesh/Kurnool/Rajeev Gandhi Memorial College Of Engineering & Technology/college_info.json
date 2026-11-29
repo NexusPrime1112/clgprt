@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643380014",
+  "name": "Rajeev Gandhi Memorial College Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Kurnool",
+  "address": "N.H. - 18 Nandyal Kurnool Dist. A.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Aided Structural Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical Drives And Control",
+    "Energy Engineering",
+    "Vlsi Design",
+    "Computer Science",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

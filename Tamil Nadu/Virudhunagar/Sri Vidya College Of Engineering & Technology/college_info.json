@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643263784",
+  "name": "Sri Vidya College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "Sivakasi Main Road, P.Kumaralingapuram, Virudhunagar-626005 Tamil Nadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

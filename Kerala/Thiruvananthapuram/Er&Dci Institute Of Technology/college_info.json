@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44643387106",
+  "name": "Er&Dci Institute Of Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Cdac Campus, Vellayambalam, Trivandrum 695033",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi And Embedded Systems",
+    "Advanced Electronics And Communication Engineering",
+    "Computer Networks And Information Security",
+    "Cyber Forensics And Information Security"
+  ]
+}

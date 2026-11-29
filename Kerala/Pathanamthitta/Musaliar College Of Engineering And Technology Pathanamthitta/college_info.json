@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643386433",
+  "name": "Musaliar College Of Engineering And Technology Pathanamthitta",
+  "state": "Kerala",
+  "city": "Pathanamthitta",
+  "address": "Musaliar College.P.O Pathanamthitta",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

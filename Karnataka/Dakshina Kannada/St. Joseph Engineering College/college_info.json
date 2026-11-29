@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643507841",
+  "name": "St. Joseph Engineering College",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Mangalore",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Master Of Computer Applications",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

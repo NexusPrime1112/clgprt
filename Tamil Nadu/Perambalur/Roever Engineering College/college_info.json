@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643074040",
+  "name": "Roever Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Perambalur",
+  "address": "Elambalur(Post) Perambalur",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Masters In Computer Applications",
+    "Cad Cam",
+    "Vlsi Design",
+    "Biotechnology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

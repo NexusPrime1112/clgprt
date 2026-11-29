@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642774627",
+  "name": "Jei Mathaajee College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "No. 124, Vishakandikuppam Village, Siruvakkam Post Kanchipuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Automobile Engineering",
+    "Communication Systems"
+  ]
+}

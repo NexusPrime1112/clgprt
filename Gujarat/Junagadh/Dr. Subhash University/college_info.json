@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638343530",
+  "name": "Dr. Subhash University",
+  "state": "Gujarat",
+  "city": "Junagadh",
+  "address": "Khamdhrol Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Subhash University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering"
+  ]
+}

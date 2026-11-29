@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44641750115",
+  "name": "Rajagiri School Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Rajagiri Valley P.O Kakkanad Kochi-682039 Kerala State",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Applied Electronics And Instrumentation Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Computer Science And Information System",
+    "Vlsi And Embedded Systems",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems",
+    "Data Sciences",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

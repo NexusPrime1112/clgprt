@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642284864",
+  "name": "P. R. Pote Patil College Of Engineering And Management, Amravati",
+  "state": "Maharashtra",
+  "city": "Amravati",
+  "address": "Kathora Road Amravati",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Electrical Power Systems",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

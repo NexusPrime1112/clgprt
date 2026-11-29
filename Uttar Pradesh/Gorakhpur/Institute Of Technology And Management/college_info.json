@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641690596",
+  "name": "Institute Of Technology And Management",
+  "state": "Uttar Pradesh",
+  "city": "Gorakhpur",
+  "address": "Al-1 Sector-7, Gida Gorakhpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

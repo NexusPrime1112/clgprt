@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642613058",
+  "name": "T.J.S.Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Peruvoyal , Near Kavaraipettai, Gummidipoondi Taluk, Thiruvallur District - 601 206. Tamil Nadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Information Technology"
+  ]
+}

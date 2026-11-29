@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642363097",
+  "name": "A1 Global Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Prakasam",
+  "address": "Markapur, Prakasam District, Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Aided Structural Analysis And Design",
+    "Cad/Cam",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Embedded System And Vlsi",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

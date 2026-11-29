@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639424616",
+  "name": "Yashoda Technical Campus Satara",
+  "state": "Maharashtra",
+  "city": "Satara",
+  "address": "S. N. 242/1 At Post - Wadhe, Tal Dist - Satara",
+  "institution_type": "Private-Self Financing",
+  "university": "Shivaji University, Kolhapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering",
+    "Mechatronics Engineering",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

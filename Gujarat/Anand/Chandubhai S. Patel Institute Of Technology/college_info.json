@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639772141",
+  "name": "Chandubhai S. Patel Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Anand",
+  "address": "Education Campus At & Po: Changa Ta:Petlad Dist:Anand Pin:388421",
+  "institution_type": "Private-Self Financing",
+  "university": "Charotar University Of Science And Technology, Anand",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Advanced Manufacturing Technology",
+    "Civil Engineering",
+    "Thermal Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

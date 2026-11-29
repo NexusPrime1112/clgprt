@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643498969",
+  "name": "Stanley College Of Engineering & Technology For Women",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "# 5-9-78 To 82, B-1-80 & 5-9-81, Chapel Road, Abids, Hyderabad - 500001",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Computer Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44641396927",
+  "name": "Mangalam College Of Engineering",
+  "state": "Kerala",
+  "city": "Kottayam",
+  "address": "Mangalam Hills Vettimukal .P.O Ettumanoor",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Industrial Engineering And Management",
+    "Vlsi And Embedded Systems",
+    "Power Electronics And Power Systems",
+    "Chemical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Computer Engineering",
+    "Safety And Fire Engineering",
+    "Computer Science And Business Systems"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643600195",
+  "name": "Chhatrapati Shivaji Institute Of Technology",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Shivaji Nagar, Balod Road Kolihapuri, Post Pisegaon Durg",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechatronics",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

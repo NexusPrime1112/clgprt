@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639444593",
+  "name": "Guru Nanak Institute Of Engineering & Management",
+  "state": "Punjab",
+  "city": "Hoshiarpur",
+  "address": "Naushehra, Dalewal, Distt. Hoshiarpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Mechanical Engineering"
+  ]
+}

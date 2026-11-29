@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638498317",
+  "name": "Star Lion College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "Main Road, Manankorai",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

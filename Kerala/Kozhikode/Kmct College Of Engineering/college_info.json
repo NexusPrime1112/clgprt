@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643307696",
+  "name": "Kmct College Of Engineering",
+  "state": "Kerala",
+  "city": "Kozhikode",
+  "address": "Kmct College Of Engineering Kalanthode, Manassery Post Mukkam (Via) Kozhikode Kerala Pin:673602",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Automobile Engineering",
+    "Digital Signal Processing",
+    "Manufacturing Engineering",
+    "Master Of Computer Applications",
+    "Civil Engineering",
+    "Computer Science & Engineering"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642853539",
+  "name": "Sagar Institute Of Research & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Opp. Sagar Estates, Ayodhya Bypass Road,Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Information Technology",
+    "Data Science",
+    "Computer Science And Engineering",
+    "Vlsi And Microelectronics",
+    "Electronics & Communication Engg",
+    "Thermal Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering(Cyber Security)",
+    "Computer Science And Business Systems"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642600531",
+  "name": "Sai Vidya Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Rural",
+  "address": "Rajanukunte Doddballapura Road Via: Yelahanka",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

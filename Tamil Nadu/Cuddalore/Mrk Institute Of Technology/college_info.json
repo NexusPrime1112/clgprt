@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641994080",
+  "name": "Mrk Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Cuddalore",
+  "address": "Nattarmangalam & Post, Kattumannarkoil, Pin:608301",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Thermal Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science",
+    "Biomedical Engineering"
+  ]
+}

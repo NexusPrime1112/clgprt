@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642700515",
+  "name": "Syed Ammal Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Ramanathapuram",
+  "address": "Dr.E.M.Abdullah Campus Lanthai,Achunthanvayal Post,",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Embedded Systems Technologies",
+    "Vlsi Design",
+    "Manufacturing Engineering",
+    "Computer Science And Business Systems",
+    "Artificial Intelligence And Data Science",
+    "Biomedical Engineering",
+    "Information Technology"
+  ]
+}

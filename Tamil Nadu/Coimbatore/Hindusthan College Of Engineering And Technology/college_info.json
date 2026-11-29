@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44641759947",
+  "name": "Hindusthan College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Othakkalmandapam Village,Coimbatore South Taulk, Coimbatore District- 641032.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Aeronautical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Communication Systems",
+    "Computer Aided Design And Manufacture",
+    "Mechatronics",
+    "Electronics And Instrumentation Engineering",
+    "Masters In Computer Applications",
+    "Biomedical Engineering",
+    "Agricultural Engineering",
+    "Food Technology",
+    "Chemical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Embedded Systems",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Business Systems"
+  ]
+}

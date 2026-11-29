@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641000719",
+  "name": "Sri Sivasubrmaniya Nadar College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Rajiv Gandhi Salai (Omr) Kalavakkam - 603 110 Kanchipuram Dist Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Environmental Science And Technology",
+    "Medical Electronics",
+    "Biomedical Engineering",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Vlsi Design",
+    "Civil Engineering",
+    "Manufacturing Engineering",
+    "Energy Engineering"
+  ]
+}

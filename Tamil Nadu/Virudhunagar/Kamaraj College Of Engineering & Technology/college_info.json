@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642671950",
+  "name": "Kamaraj College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Virudhunagar",
+  "address": "S.P.G.C.Nagar Post Box 12 K. Vellakulam Virudhunagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechatronics Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Biotechnology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Communication And Networking",
+    "Power Systems Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

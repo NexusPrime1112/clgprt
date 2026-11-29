@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638124016",
+  "name": "Government Engineering College Madhubani",
+  "state": "Bihar",
+  "city": "Madhubani",
+  "address": "Government Engineering College, Madhubani; At- Sagarpur, Pandaul, Ps- Sakri, Po- Pandaul",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Iot)"
+  ]
+}

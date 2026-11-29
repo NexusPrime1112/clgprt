@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642746607",
+  "name": "Sree Chitra Thirunal College Of Engineering",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Pappanamcode Thiruvananthapuram",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Biotechnology And Biochemical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering (Automobile)",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Automotive Electronics"
+  ]
+}

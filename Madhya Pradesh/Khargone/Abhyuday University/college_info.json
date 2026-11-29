@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643199556",
+  "name": "Abhyuday University",
+  "state": "Madhya Pradesh",
+  "city": "Khargone",
+  "address": "Gawadi Fata, Khandwa Road, Magariya, Khargone",
+  "institution_type": "State Private University",
+  "university": "Self",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Cloud Computing",
+    "Information Technology",
+    "Computer Science And Information Technology",
+    "Electronics And Communication Engineering",
+    "Data Sciences"
+  ]
+}

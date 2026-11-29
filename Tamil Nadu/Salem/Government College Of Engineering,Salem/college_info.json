@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643366124",
+  "name": "Government College Of Engineering,Salem",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Goverment College Of Engineering Bangalore Highways Salem-11",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Metallurgical Engineering",
+    "Computer Science And Engineering",
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Computer Aided Design",
+    "Welding Technology",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

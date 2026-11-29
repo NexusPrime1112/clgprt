@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638590343",
+  "name": "Government Engineering College Baran",
+  "state": "Rajasthan",
+  "city": "Baran",
+  "address": "Government Polytechnic College Baran Nh27 Village Batavadi Tehsil Antah",
+  "institution_type": "Government",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science & Engineering"
+  ]
+}

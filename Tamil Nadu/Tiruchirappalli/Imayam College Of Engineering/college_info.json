@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643451879",
+  "name": "Imayam College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Kannanur, Thuraiyur(T.K), Trichy(D.T), 621 206.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Biomedical Engineering"
+  ]
+}

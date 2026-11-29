@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642963064",
+  "name": "Saraswati Institute Of Engineering And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Sharda Puram , Sagda ,Jabalpur Madhya Pradesh (India)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Agriculture Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

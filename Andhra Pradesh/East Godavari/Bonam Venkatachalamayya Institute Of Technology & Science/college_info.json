@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642251668",
+  "name": "Bonam Venkatachalamayya Institute Of Technology & Science",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Batlapalem Amalapuram (Mandal) East Godavari District Andhra Pradesh 533221",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Vlsi",
+    "Computer Science And Engineering(Artificial Intelligence And Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Information Technology"
+  ]
+}

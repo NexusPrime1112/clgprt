@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638197080",
+  "name": "Seacom Skills University School Of Engineering",
+  "state": "West Bengal",
+  "city": "Birbhum",
+  "address": "Vill-Kendradangal, Po- Sattore, Ps- Panrui, Dist- Birbhum",
+  "institution_type": "State Private University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security",
+    "Data Sciences",
+    "Artificial Intelligence",
+    "Computer Science Engineering (Big Data Analytics)"
+  ]
+}

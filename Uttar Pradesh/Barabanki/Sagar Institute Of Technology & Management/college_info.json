@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639421385",
+  "name": "Sagar Institute Of Technology & Management",
+  "state": "Uttar Pradesh",
+  "city": "Barabanki",
+  "address": "6Th Km Stone, Faizabad Road, Barabanki.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

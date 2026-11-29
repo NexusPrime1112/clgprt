@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642794425",
+  "name": "Lakshmi Narain College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Kalchuri Nagar Raisen Road Bhopal 462021",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Thermal Engineering",
+    "Power Electronics",
+    "Construction Technology And Management",
+    "Vlsi",
+    "Structural Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

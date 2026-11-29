@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44638288349",
+  "name": "Srm Institute Of Science And Technology Ramapuram Part Campus",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "1, Jawaharlal Nehru Salai (100 Feet Road), Vadapalani, Chennai 600 026.",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering With Specialisation In Artificial Intelligence & Machine Learning",
+    "Computer Science & Business System",
+    "Mechanical Engineering With Specialisation In Artificial Intelligence And Machine Learning",
+    "Computer Science & Engineering With Specialiation In Big Data Analytics",
+    "Electronics & Communication Engineering With Specialisation In Data Science",
+    "Vlsi Design",
+    "Computer Science And Engineering With Specialisation In Cyber Security",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

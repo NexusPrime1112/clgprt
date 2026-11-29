@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638407666",
+  "name": "Government Polytechnic Narendra Nagar",
+  "state": "Uttarakhand",
+  "city": "Tehri Garhwal",
+  "address": "Government Polytechnic Narendra Nagar",
+  "institution_type": "Government",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Food Technology",
+    "Artificial Intelligence (Ai)"
+  ]
+}

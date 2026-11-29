@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641439280",
+  "name": "Yaduvanshi College Of Engineering & Technology",
+  "state": "Haryana",
+  "city": "Mahendergarh",
+  "address": "V.P.O Patikara, Tehsil Narnaul, Distt. Mahendergarh 123001",
+  "institution_type": "Private-Self Financing",
+  "university": "Indira Gandhi University, Meerpur, Rewari",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering"
+  ]
+}

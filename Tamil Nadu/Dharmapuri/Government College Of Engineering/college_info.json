@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639543665",
+  "name": "Government College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Dharmapuri",
+  "address": "Chettikarai P.O Dharmapuri-636704",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology"
+  ]
+}

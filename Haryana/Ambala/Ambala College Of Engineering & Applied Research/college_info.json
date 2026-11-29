@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639535878",
+  "name": "Ambala College Of Engineering & Applied Research",
+  "state": "Haryana",
+  "city": "Ambala",
+  "address": "Devsthali (Near Mithapur), Po Sambhalkha, Ambala",
+  "institution_type": "Private-Self Financing",
+  "university": "Kurukshetra University, Kurukshetra",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Biotechnology",
+    "Automation And Robotics",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

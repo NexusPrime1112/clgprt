@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641225635",
+  "name": "Ace College Of Engineering",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Plappattivila,Karinkadamugal, Thiruvallam, Thiruvananthapuram 695027",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Aeronautical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering",
+    "Mechatronics Engineering"
+  ]
+}

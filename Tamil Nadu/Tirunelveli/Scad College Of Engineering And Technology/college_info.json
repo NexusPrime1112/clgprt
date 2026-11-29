@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642627924",
+  "name": "Scad College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Scad College Of Engineering And Technology Scad Nagar Cheranmahadevi Tirunelveli",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

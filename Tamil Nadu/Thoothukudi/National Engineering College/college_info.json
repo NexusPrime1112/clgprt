@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643669645",
+  "name": "National Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "K.R.Nagar, Nalattinputhur, Kovilpatti, Tuticorin District, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "High Voltage Engineering",
+    "Civil Engineering",
+    "Embedded Systems Technologies",
+    "Information Technology(Information And Cyber Warfare)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641643847",
+  "name": "Padre Conceicao College Of Engineering",
+  "state": "Goa",
+  "city": "South Goa",
+  "address": "Agnel Ganv, Verna, Goa - 403722",
+  "institution_type": "Private-Self Financing",
+  "university": "Goa University, Goa",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Computer Engineering",
+    "Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

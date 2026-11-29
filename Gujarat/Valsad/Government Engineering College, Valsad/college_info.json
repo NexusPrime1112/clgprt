@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639945530",
+  "name": "Government Engineering College, Valsad",
+  "state": "Gujarat",
+  "city": "Valsad",
+  "address": "Between B.K.M.Science College And Government Polytechnic, Tithal Road, Valsad",
+  "institution_type": "Government",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Environmental Engineering",
+    "Energy Engineering",
+    "Chemical Engineering"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643749338",
+  "name": "Bhilai Institute Of Technology",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Bhilai House G. E. Road Durg",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Environmental Science And Engineering",
+    "Computer Applications",
+    "Mechanical Engineering",
+    "Electrical Power And Energy System",
+    "Data Sciences",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Electronics And Computer Science",
+    "Electric Vehicle Technology",
+    "Computer Science And Technology"
+  ]
+}

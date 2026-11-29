@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44641649121",
+  "name": "Dr Babasaheb Ambedkar Technological University Lonere",
+  "state": "Maharashtra",
+  "city": "Raigad",
+  "address": "Dr Babasaheb Ambedkar Technological University Lonere",
+  "institution_type": "State Government University",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Petrochemical Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Environment Engineering",
+    "Thermal And Fluid Engineering",
+    "Manufacturing Engineering",
+    "Power Systems",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Cyber Security",
+    "Remote Sensing And Gis",
+    "Electronics And Communication (Vlsi Design)",
+    "Electronics And Communication (Advanced Communication Technology)",
+    "Artificial Intelligence And Data Science"
+  ]
+}

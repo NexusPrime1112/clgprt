@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643317673",
+  "name": "Dvr&Dr.Hs Mic College Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Dvr & Dr Hs Mic College Of Technology Kanchikacherla-521 180 Krishna District Andha Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Machine Design",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Electronics And Drives",
+    "Vlsi And Embedded Systems",
+    "Information Technology",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

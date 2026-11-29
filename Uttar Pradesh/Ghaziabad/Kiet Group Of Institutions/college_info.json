@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44638706486",
+  "name": "Kiet Group Of Institutions",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "13 Km Stone Ghaziabad- Meerut Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Computer Science",
+    "Computer Science And Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "\"Computer Science And Engineering (Artificial Intelligence )\"",
+    "Electrical And Computer Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Communication Engineering (Vlsi Design & Technology)",
+    "Advanced Mechatronics And Industrial Automation"
+  ]
+}

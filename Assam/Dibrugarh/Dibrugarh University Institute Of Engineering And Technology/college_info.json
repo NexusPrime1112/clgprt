@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641445115",
+  "name": "Dibrugarh University Institute Of Engineering And Technology",
+  "state": "Assam",
+  "city": "Dibrugarh",
+  "address": "Dibrugarh University Campus",
+  "institution_type": "State Government University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Petroleum Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Thermal And Fluid Engineering",
+    "Iot And Sensor Systems",
+    "Civil Engineering"
+  ]
+}

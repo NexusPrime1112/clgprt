@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44645458331",
+  "name": "Manav Institute Of Technology And Mana",
+  "state": "Haryana",
+  "city": "Hisar",
+  "address": "Vpo, Jevra, Barwala Road , Distt. Hisar",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Jambheshwar University Of Science And Technology, Hisar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Agricultural Engineering",
+    "Aeronautical Engineering",
+    "Computer Sceince & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640918579",
+  "name": "Parala Maharaja Engineering College",
+  "state": "Odisha",
+  "city": "Ganjam",
+  "address": "Sitalapalli Po-Tanganapalli Berhampur Pin-761003",
+  "institution_type": "Government",
+  "university": "Biju Patnaik University Of Technology, Bhubaneswar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical System Design",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Metallurgical And Materials Engineering",
+    "Thermal Engineering",
+    "Production Engineering",
+    "Structural Engineering",
+    "Power Systems Engineering"
+  ]
+}

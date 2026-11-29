@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642963630",
+  "name": "Ranippettai Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "Thenkadapanthangal - 632513, Wallajah Taluk, Vellore District, Tamilnadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Communication Systems",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Electronics And Drives"
+  ]
+}

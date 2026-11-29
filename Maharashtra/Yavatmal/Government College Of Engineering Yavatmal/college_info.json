@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641155972",
+  "name": "Government College Of Engineering Yavatmal",
+  "state": "Maharashtra",
+  "city": "Yavatmal",
+  "address": "Dhamangaon Road,Yavatmal",
+  "institution_type": "Government",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Civil Engineering"
+  ]
+}

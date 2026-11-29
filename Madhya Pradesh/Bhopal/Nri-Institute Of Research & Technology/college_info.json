@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641917932",
+  "name": "Nri-Institute Of Research & Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "4, Sajjan Singh Nagar, Opp. Patel Nagar, Raisen Road, Bhopal (M.P.) India Pin 462 021",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design And Robotics",
+    "Electrical Power Systems",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Building Construction Technology",
+    "Thermal Engineering",
+    "Computer Science And Engineering (Cyber Security )",
+    "Mining Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)"
+  ]
+}

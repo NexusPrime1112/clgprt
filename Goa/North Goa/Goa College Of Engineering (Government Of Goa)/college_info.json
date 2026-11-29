@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44643572001",
+  "name": "Goa College Of Engineering (Government Of Goa)",
+  "state": "Goa",
+  "city": "North Goa",
+  "address": "Farmagudi, Ponda-Goa Pin-403401",
+  "institution_type": "Government",
+  "university": "Goa University, Goa",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Computer Engineering",
+    "Information Technology And Engineering",
+    "Mining Engineering",
+    "Geotechnical Engineering",
+    "Power And Energy Engineering",
+    "Electronics Communication And Instrumentation Engg",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Industrial Engineering",
+    "Industrial Automation And Robotics",
+    "Structural Engineering",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

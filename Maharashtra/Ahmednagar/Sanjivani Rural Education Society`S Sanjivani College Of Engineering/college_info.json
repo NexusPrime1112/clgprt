@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44639804706",
+  "name": "Sanjivani Rural Education Society`S Sanjivani College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Ahmednagar",
+  "address": "At: Sahajanandnagar Post- Shingnapur Tal:-Kopargaon Dist: Ahmedanagr-423 603",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Computer Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Machine Design",
+    "Digital Systems",
+    "Electrical Engineering",
+    "Mechatronics Engineering",
+    "Structural Engineering",
+    "Cyber Security"
+  ]
+}

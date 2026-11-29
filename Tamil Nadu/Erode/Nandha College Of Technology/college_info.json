@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643145287",
+  "name": "Nandha College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "235, Chennimalaipalayam Road Pitchandampalayam Post Veppampalayam Village Erode - 638 052",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Communication Systems",
+    "Artificial Intelligence And Data Science"
+  ]
+}

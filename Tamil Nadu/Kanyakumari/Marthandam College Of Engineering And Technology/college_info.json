@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643246432",
+  "name": "Marthandam College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "P.M. Village Road, Kuttakuzhi, Veeyannoor Post, Kanyakumari District, Tamil Nadu.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Power Electronics And Drives",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

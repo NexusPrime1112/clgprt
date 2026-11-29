@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643466364",
+  "name": "School Of Studies Of Engineering And Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur",
+  "state": "Chhattisgarh",
+  "city": "Bilaspur",
+  "address": "Institute Of Technology, Guru Ghasidas Vishwavidyalaya",
+  "institution_type": "Central University",
+  "university": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering",
+    "Industrial And Production Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering - Structural Engineering",
+    "Cad/Cam-Robotics",
+    "Electrical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Animation And Vfx"
+  ]
+}

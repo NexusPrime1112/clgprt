@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640433652",
+  "name": "Einstein College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Sir.C.V.Raman Nagar Seethaparpanallur Tirunelveli-627012 Tamil Nadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Computer Science And Engineering",
+    "Engineering Design",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics And Drives",
+    "Construction Engineerng And Management",
+    "Artificial Intelligence And Data Science"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638463461",
+  "name": "Srinivas University Institute Of Engineering & Technology",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Srinivas Campus Mukka Mangaluru",
+  "institution_type": "Private-Self Financing",
+  "university": "Srinivas University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

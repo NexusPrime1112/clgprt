@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642984094",
+  "name": "S. E. A. College Of Engineering & Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Ekta Nagar, Basavanapura, Virgo Nagar Post, Bangalore - 560 049.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Artificial Intelligence And Machine Learning",
+    "Agricultural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Vlsi Design And Embedded Systems"
+  ]
+}

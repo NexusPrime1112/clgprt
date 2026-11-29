@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641644444",
+  "name": "Godavari College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Jalgaon",
+  "address": "Plot No. P-51, Addl Midc, Bhusawal Road, Dr. Ulhas Patil Nagar,",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Thermal Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

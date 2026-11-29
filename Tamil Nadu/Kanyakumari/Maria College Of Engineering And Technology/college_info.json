@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643066039",
+  "name": "Maria College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Attoor Puliyamoodu Junction Thiruvattar P.O",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Thermal Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Power Systems Engineering",
+    "Embedded Systems Technologies",
+    "Computer Science & Engineering",
+    "Automobile Engineering",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Information Technology",
+    "Civil Engineering (Construction Engineering And Management)"
+  ]
+}

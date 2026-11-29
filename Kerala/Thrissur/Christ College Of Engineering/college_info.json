@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641153837",
+  "name": "Christ College Of Engineering",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Christ College Of Engineering Irinjalakuda Thrissur 680125 Kerala, India",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Business Systems",
+    "Structural Engineering And Construction Management",
+    "Computer Science And Engineering"
+  ]
+}

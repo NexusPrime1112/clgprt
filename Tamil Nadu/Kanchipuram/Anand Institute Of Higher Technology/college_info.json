@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643174659",
+  "name": "Anand Institute Of Higher Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Kalasalingam Nagar, Old Mahabalipuram Road, Kazhipattur Village, Chengalpattu Taluk Kancheepuram District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Vlsi",
+    "Embedded Systems Technologies",
+    "Artificial Intelligence And Data Science",
+    "Biotechnology",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

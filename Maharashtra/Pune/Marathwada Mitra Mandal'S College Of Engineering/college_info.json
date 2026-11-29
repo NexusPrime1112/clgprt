@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643404057",
+  "name": "Marathwada Mitra Mandal'S College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Sr.No 18, Plot No.5/3,Karvenagar, Pune 411 052",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Electronics And Telecommunications Engineering",
+    "Electrical Engineering",
+    "Artificial Intelligence And Data Science",
+    "Design Engineering",
+    "Vlsi And Embedded Systems",
+    "Data Sciences",
+    "Power Electronics And Drives"
+  ]
+}

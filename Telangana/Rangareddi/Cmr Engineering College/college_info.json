@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638806142",
+  "name": "Cmr Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Kandlakoya (V) Medchal (M)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Vlsi System Design",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

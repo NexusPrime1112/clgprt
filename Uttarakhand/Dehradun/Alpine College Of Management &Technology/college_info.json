@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44639722213",
+  "name": "Alpine College Of Management &Technology",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "Nanda Ki Chowki ,Premnagar,Dehradun-248007",
+  "institution_type": "Private-Self Financing",
+  "university": "Directorate Of Technical Education, Srinagar(Garhwal)",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

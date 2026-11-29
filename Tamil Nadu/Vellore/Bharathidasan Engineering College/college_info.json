@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642309440",
+  "name": "Bharathidasan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Vellore",
+  "address": "K Bandarapalli Post Nattrampalli Vellore Dist - 635 854",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Artificial Intelligence And Data Science"
+  ]
+}

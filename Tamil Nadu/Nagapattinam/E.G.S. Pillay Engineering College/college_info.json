@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641117906",
+  "name": "E.G.S. Pillay Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Nagapattinam",
+  "address": "Old Nagore Road, Nagore Post, Nagapattinam Dt Tamil Nadu State Pin: 611 002",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Manufacturing Engineering",
+    "Computer Science & Engineering",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Environmental Engineering",
+    "Biomedical Engineering",
+    "Computer Science And Business System",
+    "Masters In Computer Applications",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

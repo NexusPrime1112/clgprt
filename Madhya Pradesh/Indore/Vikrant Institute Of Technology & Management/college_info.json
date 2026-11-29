@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643473062",
+  "name": "Vikrant Institute Of Technology & Management",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Behind Veterinary Collage, Gram-Borkhedi, P.O.Harsola, Teh.-Mhow, Dist.Indore (M.P.)",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Production Engineering",
+    "Cyber Security",
+    "Fire Technology And Safety"
+  ]
+}

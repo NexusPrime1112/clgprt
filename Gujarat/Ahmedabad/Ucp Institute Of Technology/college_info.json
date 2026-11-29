@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44753582863",
+  "name": "Ucp Institute Of Technology",
+  "state": "Gujarat",
+  "city": "Ahmedabad",
+  "address": "Chimanbhai Patel Institute Campus, S.G. Highway,, Prahladnagar",
+  "institution_type": "Private-Self Financing",
+  "university": "Sardar Vallabhbhai Global University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Technology",
+    "Computer Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

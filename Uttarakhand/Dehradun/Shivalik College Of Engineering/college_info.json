@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641149954",
+  "name": "Shivalik College Of Engineering",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "Sihniwala, Shimla Road, P.O Sherpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

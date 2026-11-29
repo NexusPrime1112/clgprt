@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643588427",
+  "name": "Alpine Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Ujjain",
+  "address": "Gram: Chandesara, Dewas Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Computer Science And Engineering",
+    "Computer Aided Structural Analysis And Design",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Digital Communication"
+  ]
+}

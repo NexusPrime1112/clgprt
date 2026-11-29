@@ -1,0 +1,32 @@
+{
+  "aicte_id": "1-44641926542",
+  "name": "Maharashtra Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Aurangabad",
+  "address": "Nh-211,Satara Village Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Marathwada University, Aurangabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics Tele Communication",
+    "Mechanical Engineering",
+    "Plastic And Polymer Engineering",
+    "Agricultural Engineering",
+    "Electronics And Computer Engineering",
+    "Food Processing Technology",
+    "Computer Science & Technology",
+    "Computer Science And Design",
+    "Electrical Drives And Control",
+    "Artificial Intelligence And Machine Learning",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Data Science And Analytics)",
+    "Masters In Computer Applications",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics And Telecommunication Engineering",
+    "Mechatronics Engineering",
+    "Polymer Science And Technology"
+  ]
+}

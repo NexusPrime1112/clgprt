@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638357331",
+  "name": "Dr. A.P.J. Abdul Kalam Institute Of Technology",
+  "state": "Uttarakhand",
+  "city": "Champawat",
+  "address": "Village- Aambagh",
+  "institution_type": "Government",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics And Automation"
+  ]
+}

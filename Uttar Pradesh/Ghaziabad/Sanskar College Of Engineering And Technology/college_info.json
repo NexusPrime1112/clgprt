@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642688841",
+  "name": "Sanskar College Of Engineering And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Shree Ganpati Knowledge Park, Opp. Jindal Pipes Ltd., Nh-24, Jindal Nagar, Ghaziabad",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

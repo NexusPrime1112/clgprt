@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643319513",
+  "name": "Modern Institute Of Engineering & Technology",
+  "state": "West Bengal",
+  "city": "Hooghly",
+  "address": "Barol,Malimpur, Rajhat. Bandel-Hooghly, Pin-712123, West Bengal",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

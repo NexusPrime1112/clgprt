@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642604926",
+  "name": "Varuvan Vadivelan Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Dharmapuri",
+  "address": "Nh7 Krishnagiri Main Road Gundalapatty, Dharmapuri. Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Power Electronics And Drives",
+    "Applied Electronics",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

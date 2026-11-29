@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640912688",
+  "name": "Sri Ranganathar Institute Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sf No 162, Athipalayam Village, Thudiyalur - Kovilpalayam Road, Coimbatore 641110",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

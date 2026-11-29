@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44640307109",
+  "name": "Kipm-College Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Gorakhpur",
+  "address": "Plot No. Bl-1 & 2, Sector-9, Gida",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering",
+    "Electronics And Communication Engineering"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642344895",
+  "name": "Siddhant College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gat No. 131 Village : Sudumbare, Talegaon Chakan Road, Taluka : Maval, District : Pune - 412109",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Vlsi And Embedded Systems",
+    "Civil Engineering",
+    "Design Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science",
+    "Internet Of Things (Iot)",
+    "Electronics And Computer Engineering",
+    "Cyber Security",
+    "Electrical Engineering"
+  ]
+}

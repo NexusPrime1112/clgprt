@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642923414",
+  "name": "Dr.Paulraj Engineering College",
+  "state": "Andhra Pradesh",
+  "city": "Khammam",
+  "address": "Lakshmidevi Peta (V) Yetapaka (M), East Godhavari Distt., A.P. Pin 507128 Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Power And Industrial Drives",
+    "Embedded Systems",
+    "Machine Design",
+    "Computer Science",
+    "Electrical Power Systems",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering"
+  ]
+}

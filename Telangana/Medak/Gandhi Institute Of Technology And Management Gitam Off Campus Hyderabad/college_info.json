@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44638924091",
+  "name": "Gandhi Institute Of Technology And Management Gitam Off Campus Hyderabad",
+  "state": "Telangana",
+  "city": "Medak",
+  "address": "Rudraram",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aero Space Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Data Science",
+    "Computer Aided Structural Analysis And Design",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Machine Design And Robotics",
+    "Civil Engineering With Computer Application",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electrical And Computer Engineering",
+    "Robotics And Artificial Intelligence",
+    "Vlsi Design",
+    "Construction Technology And Management",
+    "Geotechnical Engineering"
+  ]
+}

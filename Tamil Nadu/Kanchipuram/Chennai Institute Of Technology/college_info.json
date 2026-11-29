@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44638347699",
+  "name": "Chennai Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Puduper Village,Nandambakkam(Po)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Cad Cam",
+    "Mechatronics Engineering",
+    "Applied Electronics",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Electronics And Communication(Advanced Communication Technology)"
+  ]
+}

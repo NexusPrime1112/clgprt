@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641785286",
+  "name": "Royal College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Royal College Of Engineering & Technology, Akkikavu, Po-Chiramanangadu, Marathancode-Via, Thrissur-Dist, Kerala, Pin-680 604",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638938161",
+  "name": "Adamas University Technical Campus",
+  "state": "West Bengal",
+  "city": "North 24 Parganas",
+  "address": "Adamas Knowledge City, Barasat - Barrackpore Road, P.O.Jagannathpur, P.S. Duttapukur, District. North 24 Parganas, Pin - 700126, West Bengal",
+  "institution_type": "State Private University",
+  "university": "Adamas University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Biotechnology"
+  ]
+}

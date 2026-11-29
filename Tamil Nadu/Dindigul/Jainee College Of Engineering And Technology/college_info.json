@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641613965",
+  "name": "Jainee College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Dindigul-Theni Main Road, (Nhb Extn.), Aathupattiprivu, Veerakkal B P O, N.Panjampatti P. O., Dindigul-624303",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

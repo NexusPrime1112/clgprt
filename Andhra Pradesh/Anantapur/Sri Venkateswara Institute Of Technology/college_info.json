@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643144722",
+  "name": "Sri Venkateswara Institute Of Technology.",
+  "state": "Andhra Pradesh",
+  "city": "Anantapur",
+  "address": "Hampapuram, N.H.44, Rapthadu (Mandal) Anantapur (Dist) - 515 722, A.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Production Engineering",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electrical Power System"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642952359",
+  "name": "Vignan'S Lara Institute Of Technology & Science",
+  "state": "Andhra Pradesh",
+  "city": "Guntur",
+  "address": "Vadlamudi, Chebrolu Mandal, Guntur District - 522 213. Andhra Pradesh, India.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Power Electronics And Electrical Drives",
+    "Thermal Sciences And Energy Systems",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Embedded Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

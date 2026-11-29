@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643036024",
+  "name": "Swarna Bharathi Institute Of Science & Technology",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "# 5-7-200/12 Pakabanda Street Khammam Town Khammam - 507 002",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

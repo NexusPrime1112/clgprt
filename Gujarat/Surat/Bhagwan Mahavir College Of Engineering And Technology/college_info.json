@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642295707",
+  "name": "Bhagwan Mahavir College Of Engineering And Technology",
+  "state": "Gujarat",
+  "city": "Surat",
+  "address": "S. No. 149/B, B/H. Heena Bunglows, Nr. Aashirwad Villa, New City Light Road, Bharthana - Vesu, Surat - 395017.",
+  "institution_type": "Private-Self Financing",
+  "university": "Bhagwan Mahavir University, Surat",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electronics",
+    "Computer Sceince & Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Automobile Engineering"
+  ]
+}

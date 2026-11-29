@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643706263",
+  "name": "Ppg Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Rathnagiri Road, Saravanampatti, Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Engineering Design",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

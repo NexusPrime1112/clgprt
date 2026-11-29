@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641645249",
+  "name": "Apollo Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Kanpur Nagar",
+  "address": "Vill. Sundhela, Block Sarsaul, Kanpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )"
+  ]
+}

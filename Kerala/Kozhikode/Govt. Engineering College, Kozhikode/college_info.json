@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642884184",
+  "name": "Govt. Engineering College, Kozhikode",
+  "state": "Kerala",
+  "city": "Kozhikode",
+  "address": "Kannur Road, West Hill.P.O, Kozhikode.",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Applied Electronics And Instrumentation Engineering",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Signal Processing",
+    "Energy Systems Analysis And Design",
+    "Electronics & Communication Engg",
+    "Computer Aided Process Design",
+    "Computer Science And Design",
+    "Civil Engineering - Structural Engineering",
+    "Electrical And Computer Engineering"
+  ]
+}

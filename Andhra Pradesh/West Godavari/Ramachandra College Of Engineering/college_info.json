@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642099738",
+  "name": "Ramachandra College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Nh-5 Bypass Road,Vatluru (V), Eluru-534007,West Godavari Dt.,Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Machine Design",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Vlsi",
+    "Power Electronics",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

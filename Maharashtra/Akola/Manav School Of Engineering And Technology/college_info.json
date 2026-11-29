@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44640968993",
+  "name": "Manav School Of Engineering And Technology",
+  "state": "Maharashtra",
+  "city": "Akola",
+  "address": "Gut No 1035, Nagpur Surat Highway Nh 6, Vyala",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

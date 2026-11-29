@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642493332",
+  "name": "Vel Tech Multi Tech Dr.Rangarajan Dr.Sakunthala Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "42,Veltech Road,Avadi",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Biomedical Engineering",
+    "Vlsi Design",
+    "Embedded Systems",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

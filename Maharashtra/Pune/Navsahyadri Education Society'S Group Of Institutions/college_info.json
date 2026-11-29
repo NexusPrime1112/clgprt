@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638715531",
+  "name": "Navsahyadri Education Society'S Group Of Institutions",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Gat. N0. 69,70,71, Mouje : Naigaon, Tal. Bhor, Dist. Pune - 412205.",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence And Data Science"
+  ]
+}

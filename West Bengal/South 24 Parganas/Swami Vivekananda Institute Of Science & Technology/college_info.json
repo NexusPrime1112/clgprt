@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641938183",
+  "name": "Swami Vivekananda Institute Of Science & Technology",
+  "state": "West Bengal",
+  "city": "South 24 Parganas",
+  "address": "Dakshin Gobindapur, P.S.- Sonarpur, Kolkata-700145",
+  "institution_type": "Private-Self Financing",
+  "university": "West Bengal State Council Of Technical Education, Kolkata",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

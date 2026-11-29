@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642360494",
+  "name": "Calcutta Institute Of Technology",
+  "state": "West Bengal",
+  "city": "Howrah",
+  "address": "Banitabla, Uluberia, Howrah-711316",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Masters In Computer Applications",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Agricultural Engineering"
+  ]
+}

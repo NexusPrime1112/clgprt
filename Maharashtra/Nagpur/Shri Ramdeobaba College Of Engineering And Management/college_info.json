@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44643172317",
+  "name": "Shri Ramdeobaba College Of Engineering And Management",
+  "state": "Maharashtra",
+  "city": "Nagpur",
+  "address": "Ramdeo Tekdi, Katol Road, Gittikhadan, Nagpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Electronics And Computer Science",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Geotechnical Engineering",
+    "Vlsi",
+    "Structural Engineering",
+    "Power Electronics And Power Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Biomedical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Robotics And Automation"
+  ]
+}

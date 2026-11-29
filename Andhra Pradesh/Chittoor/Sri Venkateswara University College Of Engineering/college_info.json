@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44643401247",
+  "name": "Sri Venkateswara University College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "Sri Venkateswara University College Of Engineering",
+  "institution_type": "Government",
+  "university": "Sri Venkateswara University, Tirupati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Industrial Engineering",
+    "Production Engineering",
+    "Environment Engineering",
+    "Geotechnical Engineering",
+    "Structural Engineering",
+    "Water Resource Engineering",
+    "Electronics & Communication Engg",
+    "Communication Systems",
+    "Electrical And Electronics Engineering",
+    "Power Systems",
+    "Instrumentation & Control",
+    "Signal Processing"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44642163015",
+  "name": "Delhi College Of Technology & Management",
+  "state": "Haryana",
+  "city": "Palwal",
+  "address": "77Th, Km. Stone, Nh2, Gudhrana, Palwal",
+  "institution_type": "Private-Self Financing",
+  "university": "Ymca University Of Science And Technology, Faridabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering Design",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

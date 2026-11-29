@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44788715143",
+  "name": "Government Engineering College Godda",
+  "state": "Jharkhand",
+  "city": "Godda",
+  "address": "Vill.-Chatra, P.S. Poreyahat",
+  "institution_type": "Government",
+  "university": "Jharkhand University Of Technology",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering (Environmental Engineering)",
+    "Mechanical And Mechatronics Engineering (Additive Manufacturing)",
+    "Electrical And Electronics Engineering",
+    "Mining Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Electronics And Telecommunication Engineering"
+  ]
+}

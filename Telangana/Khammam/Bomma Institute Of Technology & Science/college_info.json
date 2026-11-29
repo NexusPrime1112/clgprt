@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643605422",
+  "name": "Bomma Institute Of Technology & Science",
+  "state": "Telangana",
+  "city": "Khammam",
+  "address": "Behind Eenadu Office, Allipuram, Khammam",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Structural Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Vlsi",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electric Power System",
+    "Design For Manufacturing",
+    "Digital Electronics And Communication Systems",
+    "Control Systems",
+    "Highway Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640343691",
+  "name": "A.R College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Kadayam-Alangulam Road, Near Railway Station, Kadayam.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Applied Electronics",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Automobile Engineering",
+    "Power Electronics",
+    "Mechatronics",
+    "Computer Aided Design",
+    "Structural Engineering"
+  ]
+}

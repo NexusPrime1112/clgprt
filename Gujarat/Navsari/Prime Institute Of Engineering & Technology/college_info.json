@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638127462",
+  "name": "Prime Institute Of Engineering & Technology",
+  "state": "Gujarat",
+  "city": "Navsari",
+  "address": "278 Vill. Mangrol,Jalalpore,Navsari(Gujarat)",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Chemical Engineering",
+    "Electrical Engineering",
+    "Computer Engineering"
+  ]
+}

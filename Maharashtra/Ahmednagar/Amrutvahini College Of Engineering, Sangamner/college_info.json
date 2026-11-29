@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641157702",
+  "name": "Amrutvahini College Of Engineering, Sangamner",
+  "state": "Maharashtra",
+  "city": "Ahmednagar",
+  "address": "Amrutnagar, Ghulwadi, Sangamner , Dist - Ahmednagar",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics And Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Computer Engineering",
+    "Information Technology",
+    "Design Engineering",
+    "Structural Design",
+    "Electrical Engineering",
+    "Automation And Robotics",
+    "Artificial Intelligence And Data Science"
+  ]
+}

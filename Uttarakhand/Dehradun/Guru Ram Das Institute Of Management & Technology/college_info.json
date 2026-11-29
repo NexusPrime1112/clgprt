@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643659441",
+  "name": "Guru Ram Das Institute Of Management & Technology",
+  "state": "Uttarakhand",
+  "city": "Dehradun",
+  "address": "214, Rajpur Road Dehradun-248009",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttarakhand Technical University, Dehradun",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Manufacturing Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

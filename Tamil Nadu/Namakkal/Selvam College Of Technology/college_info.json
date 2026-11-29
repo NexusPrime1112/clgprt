@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642891696",
+  "name": "Selvam College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Selvam College Of Technology, Ponnusamy Nagar, Pappinaickenpatti, Salem Road - Nh-7, Namakkal",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Industrial Safety And Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Civil Engineering",
+    "Biotechnology",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

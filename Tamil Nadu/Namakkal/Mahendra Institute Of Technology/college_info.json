@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643285836",
+  "name": "Mahendra Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Namakkal",
+  "address": "Mahendirapuri, Mallasamudram West, Vadugapalayam Post, Tiruchengode Taluk, Namakkal District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Biomedical Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Automobile Engineering",
+    "Energy Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Cad/Cam",
+    "Embedded Systems Technologies"
+  ]
+}

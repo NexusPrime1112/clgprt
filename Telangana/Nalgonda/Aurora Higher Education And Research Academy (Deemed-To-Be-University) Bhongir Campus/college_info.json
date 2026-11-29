@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643704097",
+  "name": "Aurora Higher Education And Research Academy (Deemed-To-Be-University) Bhongir Campus",
+  "state": "Telangana",
+  "city": "Nalgonda",
+  "address": "4-3-596, Tilak Road, Abids, Hyderabad, 500001",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "None",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Embedded Systems",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Artificial Intelligence And Machine Learning",
+    "Artificial Intelligence",
+    "Data Sciences",
+    "Mca (Data Science)",
+    "Computer Science & Engineering (Generative Ai)",
+    "Computer Science & Engg (Full Stack Development)",
+    "Artificial Intelligence And Data Engineering",
+    "Artificial Intelligence And Agentic Ai Engineering",
+    "Computer Science & Engg. (Quantum Engineering)"
+  ]
+}

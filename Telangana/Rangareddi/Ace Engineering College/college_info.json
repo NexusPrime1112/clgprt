@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44640848410",
+  "name": "Ace Engineering College",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Sy.No: 175& 181, Ankushapur(V), Ghatkesar(M), Ranga Reddy (Dt).",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Computer Science And Engineering (Iot)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

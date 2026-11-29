@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643382770",
+  "name": "Misrimal Navajee Munoth Jain Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Chennai",
+  "address": "Guru Marudhar Kesari Building, Jyothi Nagar, Thorapakkam, Chennai - 600097.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Structural Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

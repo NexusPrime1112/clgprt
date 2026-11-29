@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643133992",
+  "name": "Annamacharya University",
+  "state": "Andhra Pradesh",
+  "city": "Ysr District",
+  "address": "New Boyanapalli, Thallapaka Panchayath, Rajampet Mandal Ysr District",
+  "institution_type": "State Private University",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Machine Design",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Masters In Computer Applications",
+    "Electrical Power Systems",
+    "Embedded Systems",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44640074292",
+  "name": "College Of Engineering Munnar",
+  "state": "Kerala",
+  "city": "Idukki",
+  "address": "P.B.No.45 County Hills Munnar",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Electronics",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer And Information Science",
+    "Vlsi And Embedded Systems"
+  ]
+}

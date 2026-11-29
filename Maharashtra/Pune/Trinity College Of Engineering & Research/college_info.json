@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641810960",
+  "name": "Trinity College Of Engineering & Research",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "Kondhawa-Saswad Road, S. No. 25 & 27, Post: Pisoli, Post/Office: Yewalewadi(Bopdev Ghat), Tal: Haveli, Dist: Pune",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Digital Systems",
+    "Heat And Power",
+    "Design Engineering",
+    "Structural Engineering"
+  ]
+}

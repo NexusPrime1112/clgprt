@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44643715006",
+  "name": "Kakinada Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Yanam Road,Korangi Village, Tallarevu Mandal, E.G.Dt ,Ap",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Master Of Computer Applications",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Artificial Intelligence And Data Science"
+  ]
+}

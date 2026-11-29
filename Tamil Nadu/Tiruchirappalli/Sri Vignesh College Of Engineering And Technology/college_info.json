@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639418614",
+  "name": "Sri Vignesh College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Trichy - Chennai Trunk Road, Koothur - Post",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Artificial Intelligence And Data Science",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering"
+  ]
+}

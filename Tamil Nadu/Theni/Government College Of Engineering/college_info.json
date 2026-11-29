@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639937241",
+  "name": "Government College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Theni",
+  "address": "Melachokknathapuram Village, Bodinayakkanur",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

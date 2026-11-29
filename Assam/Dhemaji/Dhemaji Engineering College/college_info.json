@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44638471396",
+  "name": "Dhemaji Engineering College",
+  "state": "Assam",
+  "city": "Dhemaji",
+  "address": "Dhemaji",
+  "institution_type": "Government",
+  "university": "Assam Science And Technology University, Guwahati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering"
+  ]
+}

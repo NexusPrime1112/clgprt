@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641862632",
+  "name": "Institute Of Engineering And Technology",
+  "state": "Madhya Pradesh",
+  "city": "Indore",
+  "address": "Kailod-Kartal, By Pass Road, Rau.",
+  "institution_type": "Private-Self Financing",
+  "university": "Sage University Indore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Information Technology",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Production Engineering And Engineering Design",
+    "Computer Science & Engineering",
+    "Digital Communication",
+    "Automobile Engineering",
+    "Civil (Structural Engineering)"
+  ]
+}

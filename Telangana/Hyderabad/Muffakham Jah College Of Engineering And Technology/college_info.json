@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643607244",
+  "name": "Muffakham Jah College Of Engineering And Technology",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "8-2-249 To 267, Road No. 3, Banjara Hills, Hyderabad - 500155",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Structural Engineering",
+    "Cad Cam",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Embedded System And Vlsi Design",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

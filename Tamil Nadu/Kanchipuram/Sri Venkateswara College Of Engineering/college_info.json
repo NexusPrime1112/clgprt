@@ -1,0 +1,29 @@
+{
+  "aicte_id": "1-44642880880",
+  "name": "Sri Venkateswara College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Post Bag No 3,Pennalur,Sriperumbudur,Tamil Nadupin - 602 117",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Biotechnology",
+    "Chemical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Power Electronics And Drives",
+    "Communication Systems",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Marine Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Industrial Automation And Robotics",
+    "Cyber Forensics And Information Security",
+    "Mechanical And Automation Engineering",
+    "Construction Engineering And Management",
+    "Mechanical Engineering (Automobile)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44640772955",
+  "name": "Jntua College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Anantapur",
+  "address": "Sir M Visweswaraiah Road, Anantapur- 515002",
+  "institution_type": "Government",
+  "university": "Jawaharlal Nehru Technological University, Anantapur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Chemical Engineering",
+    "Computer Science And Engineering",
+    "Structural Engineering",
+    "Electrical Power Systems",
+    "Power And Industrial Drives",
+    "Refrigeration And Air Conditioning",
+    "Advanced Manufacturing Systems",
+    "Digital Electronics And Communication Systems",
+    "Masters In Computer Applications",
+    "Computer Science",
+    "Nano Technology",
+    "Vlsi System Design",
+    "Artificial Intelligence And Machine Learning",
+    "Structural Engineering (Bridges And Tunnels)"
+  ]
+}

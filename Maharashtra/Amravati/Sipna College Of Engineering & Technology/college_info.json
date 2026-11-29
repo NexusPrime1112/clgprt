@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642067701",
+  "name": "Sipna College Of Engineering & Technology",
+  "state": "Maharashtra",
+  "city": "Amravati",
+  "address": "Sipna Campus, Infront Of Nemani Godown, Badnera Road, Amravati",
+  "institution_type": "Private-Self Financing",
+  "university": "Sant Gadge Baba Amravati University, Amravati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Civil (Structural Engineering)",
+    "Mechanical (Computer Integrated Manufacturing)"
+  ]
+}

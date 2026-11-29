@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642885389",
+  "name": "Government College Of Engineering, Tirunelveli",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "The Principal, Government College Of Engineering, Tirunelveli",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Communication Systems",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Power Electronics And Drives",
+    "Engineering Design",
+    "Electronics And Instrumentation Engineering",
+    "Industrial Biotechnology"
+  ]
+}

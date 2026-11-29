@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642614818",
+  "name": "R.K. College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "R.S.No.52,53 ,Navepotavaram Village,Kethana Konda,Ibrahimpatnam 521456,Vijayawada,A.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Machine Design",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Computer Science & Engineering",
+    "Power Electronics And Drives",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Structural Engineering"
+  ]
+}

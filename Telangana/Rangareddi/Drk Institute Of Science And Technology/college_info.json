@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44643063530",
+  "name": "Drk Institute Of Science And Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Bowrampet (V), Via Air Force Academy Qutballapur Mandal Ranga Reddy Dist. 500043",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Vlsi And Embedded Systems",
+    "Vlsi",
+    "Power Electronics",
+    "Cad/Cam",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Transportation Engineering",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

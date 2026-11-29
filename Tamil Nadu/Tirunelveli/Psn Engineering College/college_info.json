@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642733346",
+  "name": "Psn Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Melathediyoor, Palayamkottai Triunelveli",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Marine Engineering",
+    "Structural Engineering",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Networking",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

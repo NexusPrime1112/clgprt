@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641020767",
+  "name": "Jorhat Engineering College",
+  "state": "Assam",
+  "city": "Jorhat",
+  "address": "Garmur Joorhat",
+  "institution_type": "Government",
+  "university": "Assam Science And Technology University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Instrumentation Engineering",
+    "Computer Science & Engineering",
+    "Master Of Computer Applications",
+    "Instrumentation And Control Engineering",
+    "Civil Engineering"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642070592",
+  "name": "Sri Subramanya College Of Engg & Tech",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Sukkamanaickenpatti",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

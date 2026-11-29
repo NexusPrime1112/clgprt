@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641272136",
+  "name": "Bethlahem Institute Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Nadutheri Karungal",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Communication Systems",
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Power Electronics And Drives",
+    "Manufacturing Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Biomedical Engineering"
+  ]
+}

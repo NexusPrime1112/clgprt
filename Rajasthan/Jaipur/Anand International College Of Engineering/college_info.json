@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638936596",
+  "name": "Anand International College Of Engineering",
+  "state": "Rajasthan",
+  "city": "Jaipur",
+  "address": "814, Kanota, Agra Road,",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

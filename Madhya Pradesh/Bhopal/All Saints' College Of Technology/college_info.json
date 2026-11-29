@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643233690",
+  "name": "All Saints' College Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Bhopal",
+  "address": "Nh 12 Gandhi Nagar Bhopal",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Communications",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Thermal Engineering"
+  ]
+}

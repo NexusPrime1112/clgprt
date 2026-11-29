@@ -1,0 +1,33 @@
+{
+  "aicte_id": "1-44642094060",
+  "name": "Jabalpur Engineering College,Jabalpur",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Gokalpur, Ranjhi Jabalpur Mp 482011",
+  "institution_type": "Government",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering",
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Computer Science And Engineering",
+    "Industrial And Production Engineering",
+    "Structural Engineering",
+    "Environmental Engineering",
+    "Geotechnical Engineering",
+    "Heat Power Engineering",
+    "Machine Design",
+    "Control Systems",
+    "High Voltage Engineering",
+    "High Voltage And Power Systems Engineering",
+    "Microwave Engineering",
+    "Communication Systems",
+    "Electronics And Telecommunications Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Mechatronics Engineering"
+  ]
+}

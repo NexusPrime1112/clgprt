@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641222789",
+  "name": "Mar Baselios Institute Of Technology And Science",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Nellimattom P.O. Kothamangalam, Ernakulam District., Kerala - 686693",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering (Cyber Security)",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Aided Structural Engineering",
+    "Computer Integrated Manufacturing",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

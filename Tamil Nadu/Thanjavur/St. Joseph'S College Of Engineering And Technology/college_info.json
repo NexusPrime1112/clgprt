@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44641069697",
+  "name": "St. Joseph'S College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thanjavur",
+  "address": "A. S. Nagar, Ellupatti, Rawasapatti Post, Inathukanpatti Village, Thanjavur - 613 403.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

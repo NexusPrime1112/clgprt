@@ -1,0 +1,30 @@
+{
+  "aicte_id": "1-44640378024",
+  "name": "Birla Institute Of Technology",
+  "state": "Jharkhand",
+  "city": "Ranchi",
+  "address": "Mesra, Ranchi - 835215",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Birla Institute Of Technology, Ranchi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electronics And Communication Engineering",
+    "Electrical Engineering",
+    "Electric Vehicle Technology",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Production And Industrial Engineering",
+    "Biotechnology",
+    "Aerospace Engineering",
+    "Masters In Computer Applications",
+    "Civil Engineering",
+    "Remote Sensing",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Chemical Engineering",
+    "Food Engineering And Technology",
+    "Medical Lab Technology"
+  ]
+}

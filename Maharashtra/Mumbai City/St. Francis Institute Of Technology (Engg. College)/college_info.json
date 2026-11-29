@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639343519",
+  "name": "St. Francis Institute Of Technology (Engg. College)",
+  "state": "Maharashtra",
+  "city": "Mumbai City",
+  "address": "Mt. Poinsur, S.V.P. Road, Mandapeshwar Village, Borivli (W)",
+  "institution_type": "Private-Self Financing",
+  "university": "Mumbai University, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Telecommunication Engineering",
+    "Information Technology",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Computer Science"
+  ]
+}

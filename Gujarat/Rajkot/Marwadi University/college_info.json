@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643863332",
+  "name": "Marwadi University",
+  "state": "Gujarat",
+  "city": "Rajkot",
+  "address": "Rajkot Morbi Highway Near Gauridad Rajkot",
+  "institution_type": "State Private University",
+  "university": "Marwadi University, Rajkot",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Information Technology",
+    "Information And Communication Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Chemical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science & Engineering",
+    "Electrical Engineering",
+    "Bioinformatics",
+    "Electronics & Communication Engg"
+  ]
+}

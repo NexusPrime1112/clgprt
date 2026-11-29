@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642737915",
+  "name": "S. S. E. T'S S. G. Balekundri Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "S. G. Balekundri Institute Of Technology, Shivabasava Nagar, Belgaum - 590010",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Business Systems"
+  ]
+}

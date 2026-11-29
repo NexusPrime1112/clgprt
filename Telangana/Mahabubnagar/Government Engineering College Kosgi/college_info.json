@@ -1,0 +1,15 @@
+{
+  "aicte_id": "1-44641503929",
+  "name": "Government Engineering College Kosgi",
+  "state": "Telangana",
+  "city": "Mahabubnagar",
+  "address": "Near Agriculture Market Yard, Kosgi",
+  "institution_type": "Government",
+  "university": "State Board Of Technical Education And Training, Andhra Pradesh",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44641906623",
+  "name": "Nehru College Of Engineering And Research Centre",
+  "state": "Kerala",
+  "city": "Thrissur",
+  "address": "Pampady,Thiruvilwamala,Thrissur,Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Mechanical Engineering (Industry Integrated)",
+    "Electronics & Communication Engg",
+    "Vlsi Design",
+    "Computer Science And Engineering",
+    "Energy Systems",
+    "Mechatronics",
+    "Electrical And Computer Engineering",
+    "Cyber Security",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

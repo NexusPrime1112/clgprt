@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643087709",
+  "name": "Cape Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Rajakrishnapuram Post, Radhapuram Taluk.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Applied Electronics",
+    "Energy Engineering",
+    "Power Electronics And Drives",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

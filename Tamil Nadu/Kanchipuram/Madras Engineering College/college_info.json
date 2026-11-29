@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44785274693",
+  "name": "Madras Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Tambaram Road, Vellarai (Chennai Metropolitan Area), Sriperumbudur Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Data Science",
+    "Information Technology",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

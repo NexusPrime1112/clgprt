@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640910793",
+  "name": "Amrita Vishwa Vidyapeetham Nagercoil Campus",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Sun Nagar, Erachakulam Post, Nagercoil, Pin-629902",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Amrita Vishwa Vidyapeetham, Coimbatore",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Manufacturing Engineering And Automation",
+    "Automation And Robotics"
+  ]
+}

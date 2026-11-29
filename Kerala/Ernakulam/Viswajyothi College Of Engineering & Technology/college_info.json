@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643009089",
+  "name": "Viswajyothi College Of Engineering & Technology",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Vazhakulam P.O, Muvattupuzha, Kerala - 686670",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Industrial Engineering And Management",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Design",
+    "Electronics And Computer Engineering"
+  ]
+}

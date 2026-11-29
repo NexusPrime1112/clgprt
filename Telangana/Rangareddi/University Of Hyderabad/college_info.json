@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640193569",
+  "name": "University Of Hyderabad",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Central University Post, Hyderabad",
+  "institution_type": "Central University",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science",
+    "Integrated Circuits Technology",
+    "Artificial Intelligence",
+    "Information Technology",
+    "Master Of Computer Applications",
+    "Bioinformatics",
+    "Materials Engineering",
+    "Masters In Business Administration(Health Care And Hospital Management)",
+    "Nano Science And Technology",
+    "Manufacturing Science And Engineering",
+    "Microelectronics And Vlsi Design",
+    "Modeling And Simulation"
+  ]
+}

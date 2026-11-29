@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643682798",
+  "name": "Velalar College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Perundurai Road Thindal Post Erode",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Applied Electronics",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Biomedical Engineering",
+    "Medical Electronics",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

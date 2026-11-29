@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44641837216",
+  "name": "Younus College Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Kollam",
+  "address": "Manakkad, Vadakkevila.P.O., Kollam - 691010",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Network Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Structural Engineering",
+    "Applied Electronics And Instrumentation Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

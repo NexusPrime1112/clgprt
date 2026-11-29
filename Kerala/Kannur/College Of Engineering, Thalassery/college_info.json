@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642395119",
+  "name": "College Of Engineering, Thalassery",
+  "state": "Kerala",
+  "city": "Kannur",
+  "address": "College Of Engineering - Thalassery, Kundoormala, Eranholi, Thalassery",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Embedded System And Vlsi",
+    "Logistics",
+    "Electronics And Computer Engineering"
+  ]
+}

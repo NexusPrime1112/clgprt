@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638334660",
+  "name": "Rajkiya Engineering College Kannauj",
+  "state": "Uttar Pradesh",
+  "city": "Kannauj",
+  "address": "Tirwa, Kannauj",
+  "institution_type": "Government",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics Engineering",
+    "Civil Engineering",
+    "Electrical Engineering"
+  ]
+}

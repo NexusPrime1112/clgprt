@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44638820417",
+  "name": "Jaihind College Of Engineering",
+  "state": "Maharashtra",
+  "city": "Pune",
+  "address": "G. No. 441, Kuran, Tal. Junnar, Dist. Pune",
+  "institution_type": "Private-Self Financing",
+  "university": "University Of Pune, Pune",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Design Engineering",
+    "Signal Processing",
+    "Artificial Intelligence And Data Science",
+    "Civil (Structural Engineering)",
+    "Vlsi Design And Embedded Systems",
+    "Electronics And Computer Engineering"
+  ]
+}

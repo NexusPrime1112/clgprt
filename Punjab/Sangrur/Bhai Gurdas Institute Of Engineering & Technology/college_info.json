@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642568352",
+  "name": "Bhai Gurdas Institute Of Engineering & Technology",
+  "state": "Punjab",
+  "city": "Sangrur",
+  "address": "Main Patiala Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Punjab Technical University, Jalandhar",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Food Technology",
+    "Electrical Engineering",
+    "Computer Science & Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Process And Food Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

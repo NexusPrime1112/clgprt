@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44641622247",
+  "name": "Nikam Institute Of Technology (Polytechnic)",
+  "state": "Maharashtra",
+  "city": "Dhule",
+  "address": "Morane-Gondurbypass Road,Gondur Tal-Dist-Dhule (Ms)",
+  "institution_type": "Private-Self Financing",
+  "university": "Maharashtra State Board Of Technical Education, Mumbai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

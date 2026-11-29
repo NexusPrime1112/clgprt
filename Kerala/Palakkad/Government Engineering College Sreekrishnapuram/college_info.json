@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642162353",
+  "name": "Government Engineering College Sreekrishnapuram",
+  "state": "Kerala",
+  "city": "Palakkad",
+  "address": "Government Engineering College Sreekrishnapuram Palakkad, Mannampatta P.O, Palakkad Dist, Kerala-678633",
+  "institution_type": "Government",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science & Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Internet Of Things(Iot)",
+    "Robotics",
+    "Civil Engineering",
+    "Artificial Intelligence And Data Science",
+    "Electrical Drives And Control",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

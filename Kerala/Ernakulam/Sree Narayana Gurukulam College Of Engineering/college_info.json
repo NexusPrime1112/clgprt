@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44640980839",
+  "name": "Sree Narayana Gurukulam College Of Engineering",
+  "state": "Kerala",
+  "city": "Ernakulam",
+  "address": "Kadayirippu, Kolenchery, Ernakulam District, Kerala",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering And Construction Management",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Cyber Security",
+    "Naval Architecture & Ship Building Engg",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Ocean Technology",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

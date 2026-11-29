@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643429416",
+  "name": "Anjaneya University",
+  "state": "Chhattisgarh",
+  "city": "Raipur",
+  "address": "Knowledge Vilage, Naradaha",
+  "institution_type": "State Private University",
+  "university": "Anjaneya University",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering"
+  ]
+}

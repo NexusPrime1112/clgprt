@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639349865",
+  "name": "Manipur Institute Of Technology",
+  "state": "Manipur",
+  "city": "Imphal West",
+  "address": "Takyelpat, Imphal",
+  "institution_type": "Government",
+  "university": "Manipur University, Imphal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44643477354",
+  "name": "Vedant College Of Engineering & Technology",
+  "state": "Rajasthan",
+  "city": "Bundi",
+  "address": "Village: Tulsi, P.O:- Jakhmund, Distt:- Bundi",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajasthan Technical University, Kota",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Power Systems",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering"
+  ]
+}

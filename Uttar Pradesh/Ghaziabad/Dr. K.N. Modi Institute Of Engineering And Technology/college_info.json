@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642572031",
+  "name": "Dr. K.N. Modi Institute Of Engineering And Technology",
+  "state": "Uttar Pradesh",
+  "city": "Ghaziabad",
+  "address": "Delhi - Meerut Road, Opposite Sbi Main Branchmodinagar, District - Ghaziabadpin - 201201",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Chemical Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai)"
+  ]
+}

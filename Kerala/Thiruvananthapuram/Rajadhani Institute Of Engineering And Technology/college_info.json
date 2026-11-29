@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643119869",
+  "name": "Rajadhani Institute Of Engineering And Technology",
+  "state": "Kerala",
+  "city": "Thiruvananthapuram",
+  "address": "Nedumparambu P O, Nagaroor, Attingal, Thiruvananthapuram",
+  "institution_type": "Private-Self Financing",
+  "university": "Apj Abdul Kalam Technological University, Kerala",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Geotechnical Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Aeronautical Engineering",
+    "Civil Engineering - Structural Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Robotics And Automation",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Biomedical Engineering"
+  ]
+}

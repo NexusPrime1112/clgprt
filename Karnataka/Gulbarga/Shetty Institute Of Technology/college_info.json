@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638961251",
+  "name": "Shetty Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Gulbarga",
+  "address": "5Th Km Rajapur Shahabad Road Gulbarga",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Electronics And Communication Engineering"
+  ]
+}

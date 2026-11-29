@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643758565",
+  "name": "Bhajarang Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Ayathur Village, Veppampattu(R.S)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

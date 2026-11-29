@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643039430",
+  "name": "Institute Of Aeronautical Engineering",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Dundigal Village, Qutubullapur Mandal, Sy.No.483,484 Ranga Reddy District, Hyderabad -500 043. Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Aeronautical Engineering",
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Aero Space Engineering",
+    "Embedded Systems",
+    "Electrical Power Systems",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

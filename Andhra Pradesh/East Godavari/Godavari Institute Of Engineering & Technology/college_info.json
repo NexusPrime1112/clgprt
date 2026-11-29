@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44640178670",
+  "name": "Godavari Institute Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "East Godavari",
+  "address": "Nh-5, Chaitanya Nagar Velugubanda Village Rajanagaram Mandal East Godavari District",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Mining Engineering",
+    "Computer Aided Design And Manufacture",
+    "Power Systems",
+    "Masters In Computer Applications",
+    "Automobile Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Vlsi And Embedded Systems",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

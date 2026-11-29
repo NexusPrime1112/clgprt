@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640284401",
+  "name": "Srm Madurai College For Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Sivaganga",
+  "address": "Pottapalayam Village Manamadurai Taluk Sivagangai District",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Information Technology",
+    "Vlsi Design",
+    "Engineering Design",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

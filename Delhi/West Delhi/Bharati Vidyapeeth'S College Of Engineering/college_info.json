@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642083141",
+  "name": "Bharati Vidyapeeth'S College Of Engineering",
+  "state": "Delhi",
+  "city": "West Delhi",
+  "address": "A-4, Paschim Vihar, Rohtak Road, New Delhi - 110 063.",
+  "institution_type": "Private-Self Financing",
+  "university": "Guru Gobind Singh Indraprastha University, Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Instrumentation And Control Engineering",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642323500",
+  "name": "Ballarpur Institute Of Technology",
+  "state": "Maharashtra",
+  "city": "Chandrapur",
+  "address": "Mauja Bahmni,Rajura Road, Tehsil Ballarpur, Distict Chandrapur.",
+  "institution_type": "Private-Self Financing",
+  "university": "Gondwana University, Gadchiroli",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Masters In Computer Applications",
+    "Mining Engineering",
+    "Structural Engineering And Construction",
+    "Electrical Power Systems",
+    "Food Technology"
+  ]
+}

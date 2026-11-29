@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44639749832",
+  "name": "Guru Gobind Singh Educational Society'S Technical Campus",
+  "state": "Jharkhand",
+  "city": "Bokaro",
+  "address": "Kandra(V)",
+  "institution_type": "Private-Self Financing",
+  "university": "Jharkhand University Of Technology, Ranchi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Fashion Technology"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "aicte_id": "1-44638923392",
+  "name": "Amrita Vishwa Vidyapeetham Bengaluru Campus",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Kasavanahalli, Carmelaram Post, Off Sarjapur Road",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Not Applicable",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Computer Engineering",
+    "Vlsi Design",
+    "Embedded Systems",
+    "Data Sciences",
+    "Power Electronics And Drives",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Robotics And Automation",
+    "Electrical And Computer Engineering",
+    "Robotics And Artificial Intelligence",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

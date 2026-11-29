@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638303542",
+  "name": "Oasys Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "Tiruchirappalli-Thuraiyur Main Road, Pulivalam P.O Musiri Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

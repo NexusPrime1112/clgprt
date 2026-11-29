@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641885787",
+  "name": "Vision Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Kanpur Nagar",
+  "address": "Hathipur, Mahrajpur Nh-2 Knapur",
+  "institution_type": "Private-Self Financing",
+  "university": "Uttar Pradesh Board Of Technical Education, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Agriculture Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

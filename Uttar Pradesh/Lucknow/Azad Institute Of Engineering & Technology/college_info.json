@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643721094",
+  "name": "Azad Institute Of Engineering & Technology",
+  "state": "Uttar Pradesh",
+  "city": "Lucknow",
+  "address": "Azadpuram, Adjacent Crpf Camp, Post Chandrawal, Bijnaur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Distributed Systems",
+    "Instrumentation & Control",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Electronics Engineering",
+    "Mechanical Engineering",
+    "Industrial And Production Engineering",
+    "Power Systems",
+    "Computer Applications",
+    "Biotechnology",
+    "Civil Engineering"
+  ]
+}

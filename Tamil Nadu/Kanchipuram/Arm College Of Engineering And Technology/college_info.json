@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44643706866",
+  "name": "Arm College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Sattamangalam, Maraimalai Nagar, Chengalpet Tk. Kanchipuram Dist.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Engineering Design",
+    "Civil Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

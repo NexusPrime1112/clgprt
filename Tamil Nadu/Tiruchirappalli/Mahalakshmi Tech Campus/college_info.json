@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44640562412",
+  "name": "Mahalakshmi Tech Campus",
+  "state": "Tamil Nadu",
+  "city": "Tiruchirappalli",
+  "address": "No.1 Bharathiyar Street, Prashanthi Nagar, Chromepet, Chennai 600044",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

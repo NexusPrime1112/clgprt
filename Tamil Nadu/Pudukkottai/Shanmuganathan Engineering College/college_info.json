@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642754370",
+  "name": "Shanmuganathan Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Arasampatti, Pilivalam(Po) Thirumayam Tk, Pudukkottai Dist-622507 Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence And Data Science",
+    "Information Technology"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44642822394",
+  "name": "Knowledge Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Salem",
+  "address": "Kiot Campus, Kakapalayam(Po), Salem - 637504",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Industrial Safety And Engineering",
+    "Information Technology",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Electronics And Computer Engineering",
+    "Automotive Electronics",
+    "Power Electronics And Drives",
+    "Software Engineering"
+  ]
+}

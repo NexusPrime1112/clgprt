@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44639443540",
+  "name": "St. Aloysius Institute Of Technology",
+  "state": "Madhya Pradesh",
+  "city": "Jabalpur",
+  "address": "Near Ekta Market, Gaur Bridge, Gouriya Ghat, Mandla Road, Jabalpur. M.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Data Sciences"
+  ]
+}

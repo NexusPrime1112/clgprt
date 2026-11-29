@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44639718546",
+  "name": "R.M.K. College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "R.S.M. Nagar Puduvoyal - 601 206 Gummidipoondi Taluk Thiruvallur District Tamilnadu",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643601597",
+  "name": "Christian College Of Engineering And Technology",
+  "state": "Chhattisgarh",
+  "city": "Durg",
+  "address": "Kailash Nagar, Industrial Estate P.O.",
+  "institution_type": "Private-Self Financing",
+  "university": "Chhattisgarh Swami Vivekanand Technical University, Bhilai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Nano Technology",
+    "Electronics And Telecommunications Engineering",
+    "Mechanical Engineering",
+    "Cad/Cam-Robotics",
+    "High Voltage Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

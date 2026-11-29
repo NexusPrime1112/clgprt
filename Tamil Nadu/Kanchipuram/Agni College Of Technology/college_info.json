@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44642244911",
+  "name": "Agni College Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Thalambur Off. Rajiv Gandhi Salai Chengalpattu Taluk Kancheepuram District Chennai Pin Code : 603 103",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechatronics Engineering",
+    "Biomedical Engineering",
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Chemical Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

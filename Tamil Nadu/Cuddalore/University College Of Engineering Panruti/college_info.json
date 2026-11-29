@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638259247",
+  "name": "University College Of Engineering Panruti",
+  "state": "Tamil Nadu",
+  "city": "Cuddalore",
+  "address": "Chennai Kumbakonam Highway, Panikkankuppam, Panruti -607106, Cuddalore District, Tamil Nadu.",
+  "institution_type": "State Government University",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

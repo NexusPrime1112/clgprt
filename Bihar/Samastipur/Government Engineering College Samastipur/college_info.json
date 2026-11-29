@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44638807972",
+  "name": "Government Engineering College Samastipur",
+  "state": "Bihar",
+  "city": "Samastipur",
+  "address": "Near Sarairanjan, Block- Narghoghi, Samastipur, Bihar-848127",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Electronics And Communication Engineering"
+  ]
+}

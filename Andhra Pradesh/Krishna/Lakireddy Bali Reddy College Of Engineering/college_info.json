@@ -1,0 +1,25 @@
+{
+  "aicte_id": "1-44643131234",
+  "name": "Lakireddy Bali Reddy College Of Engineering",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "L.B.Reddy Nagar Mylavaram - 521230, Krishna District, Andhra Pradesh.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Data Science",
+    "Thermal Power Engineering",
+    "Aero Space Engineering",
+    "Power Electronics And Electrical Drives",
+    "Civil Engineering",
+    "Vlsi And Embedded Systems Design",
+    "Artificial Intelligence And Data Science",
+    "Computer Science & Engineering (Artificial Intelligence And Machine Learning )"
+  ]
+}

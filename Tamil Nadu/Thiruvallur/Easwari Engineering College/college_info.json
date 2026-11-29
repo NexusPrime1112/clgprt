@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44642167083",
+  "name": "Easwari Engineering College",
+  "state": "Tamil Nadu",
+  "city": "Thiruvallur",
+  "address": "Bharathi Salai, Ramapuram, Chennai - 600 089",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Automobile Engineering",
+    "Electronics & Communication Engg",
+    "Communication Systems",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Embedded Systems",
+    "Engineering Design",
+    "Structural Engineering",
+    "Robotics And Automation",
+    "Artificial Intelligence And Data Science",
+    "Biomedical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Design",
+    "Computer Science And Business System",
+    "Biotechnology"
+  ]
+}

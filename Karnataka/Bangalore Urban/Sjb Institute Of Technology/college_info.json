@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641805094",
+  "name": "Sjb Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Bgs Health & Education City, No 67, Uttarahalli Road. Kengeri, Bangalore -60",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

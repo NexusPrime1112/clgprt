@@ -1,0 +1,31 @@
+{
+  "aicte_id": "1-44641605560",
+  "name": "Chaitanya Bharathi Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Chaitanya Bharathi Post, Gandipet, Kokapet(Vill.) Hyderabad. 500075",
+  "institution_type": "Private-Self Financing",
+  "university": "Osmania University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Chemical Engineering",
+    "Biotechnology",
+    "Structural Engineering",
+    "Cad Cam",
+    "Communication Engineering",
+    "Power Systems And Power Electronics",
+    "Masters In Computer Applications",
+    "Embedded System And Vlsi Design",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Electronics Engineering (Vlsi Design And Technology)",
+    "Information Technology (Artificial Intelligence And Robotics)"
+  ]
+}

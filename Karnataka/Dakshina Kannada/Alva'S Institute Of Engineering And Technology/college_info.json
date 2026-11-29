@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642135411",
+  "name": "Alva'S Institute Of Engineering And Technology",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Shobhavana Campus,Mijar Moodbidri - 574225 Mangalore Taluk Dhakshina Kannada District Karnataka State",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Civil Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Design",
+    "Agriculture Engineering",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

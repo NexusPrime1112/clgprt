@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44640984372",
+  "name": "Angadi Instittute Of Technology And Management",
+  "state": "Karnataka",
+  "city": "Belgaum",
+  "address": "Savagaon Road Belgaum",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Production Engineering System Technology",
+    "Waste Water Management, Health And Safety Engineering",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Artificial Intelligence And Data Science",
+    "Robotics And Automation"
+  ]
+}

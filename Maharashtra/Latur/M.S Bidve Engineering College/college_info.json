@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44640616452",
+  "name": "M.S Bidve Engineering College",
+  "state": "Maharashtra",
+  "city": "Latur",
+  "address": "P.O Box No. 112, Vaswadi, Barshi Road, Latur-413531",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Telecommunication Engg.",
+    "Information Technology",
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Machine Design",
+    "Structural Engineering",
+    "Electronics & Communication Engg",
+    "Computer Engineering",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

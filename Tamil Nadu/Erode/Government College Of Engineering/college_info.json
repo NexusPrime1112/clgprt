@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44642545660",
+  "name": "Government College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Erode",
+  "address": "Vasavi College(Po) Erode (Dt) Pin -638316",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Civil Engineering",
+    "Automobile Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Structural Engineering",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

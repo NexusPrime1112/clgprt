@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640975442",
+  "name": "Chendhuran College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Pudukkottai",
+  "address": "Madurai Main Raod, Lena Vilakku, Pilivalam Post, Thirumayam Taluk, Pudukkottai Dist-622 507.",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Manufacturing Engineering",
+    "Computer Science & Engineering",
+    "Communication Systems",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology"
+  ]
+}

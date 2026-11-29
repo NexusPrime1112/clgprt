@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44641922094",
+  "name": "Sri Krishna College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Sugunapuram Kuniamuthur Post Coimbatore - 641 008",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Mechatronics Engineering",
+    "Civil Engineering",
+    "Computer Science And Business System",
+    "Artificial Intelligence And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Applied Electronics",
+    "Structural Engineering",
+    "Engineering Design",
+    "Power Systems Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things)"
+  ]
+}

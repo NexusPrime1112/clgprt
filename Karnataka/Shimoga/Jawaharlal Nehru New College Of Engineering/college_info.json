@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642341545",
+  "name": "Jawaharlal Nehru New College Of Engineering",
+  "state": "Karnataka",
+  "city": "Shimoga",
+  "address": "P.B. No. 128, Navule, Shimoga",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Information Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electronics And Telecommunications Engineering",
+    "Electrical And Electronics Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Robotics And Artificial Intelligence",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641703088",
+  "name": "Nellai College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Tirunelveli",
+  "address": "Maruthakulam P.O Nanguneri Taluk",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

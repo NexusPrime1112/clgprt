@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638340832",
+  "name": "A. J. Institute Of Engineering And Technology Mangaluru",
+  "state": "Karnataka",
+  "city": "Dakshina Kannada",
+  "address": "Kottara Chowki Boloor Village",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Information Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Internet Of Things And Cyber Security Including Block Chain Techno",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Electronics Engineering (Vlsi Design And Technology)"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44640149650",
+  "name": "Jayalakshmi Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Dharmapuri",
+  "address": "Thoppur Dharmapuri (Dt)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Cad Cam",
+    "Embedded Systems",
+    "Power Systems Engineering",
+    "Artificial Intelligence And Data Science",
+    "Agricultural Engineering",
+    "Information Technology"
+  ]
+}

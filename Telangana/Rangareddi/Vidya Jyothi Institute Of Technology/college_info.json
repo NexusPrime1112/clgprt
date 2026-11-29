@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44641895076",
+  "name": "Vidya Jyothi Institute Of Technology",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Himayath Nagar Village C.B.Post Moinabad Mandal Hyderabad Ranga Reddy Dist-75",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Cad/Cam",
+    "Structural Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Embedded Systems",
+    "Civil Engineering",
+    "Electrical Power Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

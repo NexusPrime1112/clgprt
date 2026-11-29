@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44638237016",
+  "name": "Purnea College Of Engineering, Purnia",
+  "state": "Bihar",
+  "city": "Purnia",
+  "address": "Purnea College Of Engineering Purnea Near Ram Nagar And Subhash Nagar, Purnea-854303",
+  "institution_type": "Government",
+  "university": "Bihar Engineering University, Patna",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Mechatronics Engineering"
+  ]
+}

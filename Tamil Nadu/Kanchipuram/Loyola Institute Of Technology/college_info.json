@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44639770867",
+  "name": "Loyola Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "Palanchur Mevalurkuppam\"B\" Village Nazarathpet Post Sriperumpudur Taluk Kanchipuram District Pin- 600123",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Information Technology",
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electronics And Communications Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

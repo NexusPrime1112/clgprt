@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44638509402",
+  "name": "University Voc College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "Anna University: Thoothukudi Campus, Bryant Nagar 7Th Street West, Thoothukudi",
+  "institution_type": "State Government University",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communication Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering"
+  ]
+}

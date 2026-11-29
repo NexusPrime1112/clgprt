@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641561181",
+  "name": "Rajiv Gandhi College Of Engineering And Technology",
+  "state": "Puducherry",
+  "city": "Puducherry",
+  "address": "Rs No.25, Pondy-Cuddalor E E.C. Road, Kirumampakkam, Puducherry - 607 402",
+  "institution_type": "Private-Self Financing",
+  "university": "Pondicherry University, Pondicherry",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Wireless Communications",
+    "Information Technology",
+    "Biomedical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Master Of Computer Applications",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44642520288",
+  "name": "Akash Institute Of Engineering And Technology",
+  "state": "Karnataka",
+  "city": "Bangalore Rural",
+  "address": "Prasannahalli Main Road, Akkupete Village, Kasaba Hobli",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Electronics And Communication Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)",
+    "Information Science And Engineering"
+  ]
+}

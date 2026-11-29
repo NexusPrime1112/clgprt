@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44643116126",
+  "name": "Vishnu Institute Of Technology",
+  "state": "Andhra Pradesh",
+  "city": "West Godavari",
+  "address": "Vishnupur, Bhimavaram-534202. W.G.Dist. Andhra Pradesh",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Digital Electronics And Communication Systems",
+    "Advanced Manufacturing Systems",
+    "Electronics & Communication Engg",
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Civil Engineering",
+    "Electrical And Power Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Data Science)",
+    "Computer Science And Business System",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

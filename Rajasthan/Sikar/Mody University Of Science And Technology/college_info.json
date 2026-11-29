@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641910374",
+  "name": "Mody University Of Science And Technology",
+  "state": "Rajasthan",
+  "city": "Sikar",
+  "address": "Mody Institute Of Technology & Science National Highway -11",
+  "institution_type": "State Private University",
+  "university": "Mody University Of Science And Technology",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering",
+    "Vlsi",
+    "Masters In Computer Applications",
+    "Nuclear Science And Technology",
+    "Biomedical Engineering",
+    "Biotechnology"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641827052",
+  "name": "Hindusthan Institute Of Technology",
+  "state": "Tamil Nadu",
+  "city": "Coimbatore",
+  "address": "Othakkalmandapam Coimbatore",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Aeronautical Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Vlsi And Embedded Systems",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Data Science"
+  ]
+}

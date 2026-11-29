@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641257347",
+  "name": "Rcc Institute Of Information Technology",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Canal South Road, Beliaghata Kolkata-700015 West Bengal",
+  "institution_type": "Govt aided",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Information Technology",
+    "Electrical Engineering",
+    "Electronics And Communications Engineering",
+    "Masters In Computer Applications",
+    "Compute Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Vlsi And Microelectronics",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "aicte_id": "1-44641117103",
+  "name": "St. Xavier'S Catholic College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Kanyakumari",
+  "address": "Chunkankadai, Kanyakumari District, Tamilnadu, Pin-629003",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Communications Engineering",
+    "Electrical And Electronics Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Energy Engineering",
+    "Masters In Computer Applications",
+    "Communication Systems",
+    "Power Electronics And Drives",
+    "Medical Electronics",
+    "Structural Engineering",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Cyber Security)",
+    "Vlsi Design"
+  ]
+}

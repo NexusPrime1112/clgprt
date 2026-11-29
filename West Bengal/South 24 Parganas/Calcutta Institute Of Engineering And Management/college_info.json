@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642435766",
+  "name": "Calcutta Institute Of Engineering And Management",
+  "state": "West Bengal",
+  "city": "South 24 Parganas",
+  "address": "Prasanta Sur Campus, 24/1A Chandi Ghosh Road",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Electronics & Communication Engg",
+    "Electrical Engineering",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

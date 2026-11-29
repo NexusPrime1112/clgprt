@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44642191712",
+  "name": "N.P.R College Of Engineering & Technology",
+  "state": "Tamil Nadu",
+  "city": "Dindigul",
+  "address": "Punnappatti Village Uluppakudi Natham Dindigul (Dt)",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Civil Engineering",
+    "Vlsi Design",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Information Technology",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

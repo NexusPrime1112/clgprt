@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44753024404",
+  "name": "Academy Of Maritime Education And Training Deemed To Be University",
+  "state": "Tamil Nadu",
+  "city": "Kanchipuram",
+  "address": "121, Madura Thenpattinam, East Coast Road, Cheyyur Taluk, Mugaiyur Village, Chengalpattu - 603 305",
+  "institution_type": "Deemed to be University(Pvt)",
+  "university": "Academy Of Maritime Education And Training (Amet), Kanathur",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Marine Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Artificial Intelligence (Ai) And Data Science",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+    "Software Engineering"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643665368",
+  "name": "Acs College Of Engineering",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "207,Kambipura, Mysore Road, Kengeri Hobli, Bangalore - 560074.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Aeronautical Engineering",
+    "Biomedical Engineering",
+    "Structural Engineering",
+    "Aerospace Engineering",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

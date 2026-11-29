@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44642830603",
+  "name": "School Of Engineering & Technology",
+  "state": "Andhra Pradesh",
+  "city": "Chittoor",
+  "address": "The Registrar, Sri Padmavati Mahila Visvavidyalayam, Tirupati -517 502",
+  "institution_type": "Government",
+  "university": "Sri Padmavati Mahila Vishvavidyalayam, Tirupati",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electrical And Electronics Engineering",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Mechanical Engineering"
+  ]
+}

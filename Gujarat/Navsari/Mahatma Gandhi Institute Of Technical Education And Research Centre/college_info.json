@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44643471242",
+  "name": "Mahatma Gandhi Institute Of Technical Education And Research Centre",
+  "state": "Gujarat",
+  "city": "Navsari",
+  "address": "Npe-Campus ,Bhanunagar, Eru-Aat Road Ta:Jalalpor Di:Navsari",
+  "institution_type": "Private-Self Financing",
+  "university": "Gujarat Technological University, Ahmedabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering (Thermal Engg)",
+    "Computer Engineering"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aicte_id": "1-44638648912",
+  "name": "Goverment Engineering College Palamu",
+  "state": "Jharkhand",
+  "city": "Palamu",
+  "address": "Village- Basaura Anchal- Lesliganj",
+  "institution_type": "Government",
+  "university": "Jharkhand University Of Technology, Ranchi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "B.Tech (Civil Engineering)",
+    "B.Tech (Computer Science & Engineering)",
+    "B.Tech (Mechanical Engineering)",
+    "Electrical Engineering"
+  ]
+}

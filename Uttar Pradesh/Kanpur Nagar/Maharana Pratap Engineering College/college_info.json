@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641611455",
+  "name": "Maharana Pratap Engineering College",
+  "state": "Uttar Pradesh",
+  "city": "Kanpur Nagar",
+  "address": "430, Indrapuri, Sharda Nagar, Kanpur U.P.",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical Engineering",
+    "Mechanical Engineering",
+    "Masters In Computer Applications",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering (Data Science)",
+    "Civil Engineering",
+    "Computer Science And Engineering (Artificial Intelligence)",
+    "Computer Science"
+  ]
+}

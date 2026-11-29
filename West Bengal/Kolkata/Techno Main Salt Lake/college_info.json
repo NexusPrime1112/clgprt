@@ -1,0 +1,28 @@
+{
+  "aicte_id": "1-44642411493",
+  "name": "Techno Main Salt Lake",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "address": "Em-4/1, Sector-V, Salt Lake, Kolkata-700091",
+  "institution_type": "Private-Self Financing",
+  "university": "Maulana Abul Kalam Azad University Of Technology, West Bengal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Information Technology",
+    "Electronics And Communications Engineering",
+    "Food Technology",
+    "Electrical Engineering",
+    "Electronics And Instrumentation Engineering",
+    "Vlsi And Microelectronics",
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Masters In Computer Applications",
+    "Computer Science And Business Systems",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering (Cyber Security)",
+    "Computer Science And Engineering (Internet Of Things)",
+    "Electronics And Computer Science"
+  ]
+}

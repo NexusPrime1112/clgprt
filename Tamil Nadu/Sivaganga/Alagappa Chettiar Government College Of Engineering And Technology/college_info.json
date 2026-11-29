@@ -1,0 +1,24 @@
+{
+  "aicte_id": "1-44642603686",
+  "name": "Alagappa Chettiar Government College Of Engineering And Technology",
+  "state": "Tamil Nadu",
+  "city": "Sivaganga",
+  "address": "Karaikudi Sivaganga District Pin-630004 Tamilnadu",
+  "institution_type": "Government",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Microwave And Optical Communication",
+    "Computer Aided Design",
+    "Environmental Engineering",
+    "Structural Engineering",
+    "Power Electronics And Drives",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Manufacturing Engineering",
+    "Civil Engineering",
+    "Information Technology"
+  ]
+}

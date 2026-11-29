@@ -1,0 +1,20 @@
+{
+  "aicte_id": "1-44641790375",
+  "name": "Psit-Pranveer Singh Institute Of Technology",
+  "state": "Uttar Pradesh",
+  "city": "Kanpur Nagar",
+  "address": "Nh-2 Kanpur Agra National Highway,Bhauti, Kanpur",
+  "institution_type": "Private-Self Financing",
+  "university": "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Information Technology",
+    "Masters In Computer Applications",
+    "Computer Science And Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Artificial Intelligence )",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

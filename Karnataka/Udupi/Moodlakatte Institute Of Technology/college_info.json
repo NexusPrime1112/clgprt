@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44641859437",
+  "name": "Moodlakatte Institute Of Technology",
+  "state": "Karnataka",
+  "city": "Udupi",
+  "address": "Moodlakatte, Kundapura Taluk, Udupi District, Karnataka - 576 217.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Electronics And Communications Engineering",
+    "Civil Engineering",
+    "Computer Science & Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Data Science)",
+    "Information Science And Engineering",
+    "Computer Science And Engineering (Artificial Intelligence And Machine Learning)"
+  ]
+}

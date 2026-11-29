@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44641014149",
+  "name": "Engineering College Nowgong",
+  "state": "Madhya Pradesh",
+  "city": "Chhatarpur",
+  "address": "Nh-75, Jhansi Road, Nowgong, Chhatarpur,Mp",
+  "institution_type": "Government",
+  "university": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Electrical Engineering",
+    "Computer Science And Engineering",
+    "Electronics And Instrumentation Engineering"
+  ]
+}

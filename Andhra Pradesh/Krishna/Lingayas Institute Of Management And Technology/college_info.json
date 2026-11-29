@@ -1,0 +1,19 @@
+{
+  "aicte_id": "1-44643160198",
+  "name": "Lingayas Institute Of Management And Technology",
+  "state": "Andhra Pradesh",
+  "city": "Krishna",
+  "address": "Viveka Nagar, Madalavarigudem Nuzvid Road, Vijayawada.",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Kakinada",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Structural Engineering",
+    "Electronics And Communications Engineering",
+    "Computer Science & Engineering",
+    "Civil Engineering",
+    "Embedded Systems",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning"
+  ]
+}

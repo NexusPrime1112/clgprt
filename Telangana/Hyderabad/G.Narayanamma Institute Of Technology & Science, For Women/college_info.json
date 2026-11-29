@@ -1,0 +1,23 @@
+{
+  "aicte_id": "1-44643629019",
+  "name": "G.Narayanamma Institute Of Technology & Science, For Women",
+  "state": "Telangana",
+  "city": "Hyderabad",
+  "address": "Shaikpet, Hyderabad - 500 008",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Information Technology",
+    "Electronics And Telematics Engineering",
+    "Power Electronics And Electrical Drives",
+    "Digital Electronics And Communication Engineering",
+    "Wireless And Mobile Communications",
+    "Computer Networks And Information Security",
+    "Computer Science And Engineering (Data Science)",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)"
+  ]
+}

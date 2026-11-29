@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44638974230",
+  "name": "Grace College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Thoothukudi",
+  "address": "Chandy Nagar, Mullakkadu, Thoothukudi",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics & Communication Engg",
+    "Computer Science And Engineering",
+    "Applied Electronics",
+    "Power Systems Engineering",
+    "Marine Engineering",
+    "Artificial Intelligence (Ai) And Data Science"
+  ]
+}

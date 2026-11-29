@@ -1,0 +1,22 @@
+{
+  "aicte_id": "1-44643485624",
+  "name": "Bms Institute Of Technology & Management",
+  "state": "Karnataka",
+  "city": "Bangalore Urban",
+  "address": "Post Box No.6443, Avalahalli, Doddaballapura Main Road, Yelahanka, Bangalore - 560064.",
+  "institution_type": "Private-Self Financing",
+  "university": "Visvesvarayaâ Technological University, Belgaum",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Mechanical Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communication Engineering",
+    "Master Of Computer Applications",
+    "Civil Engineering",
+    "Artificial Intelligence And Machine Learning",
+    "Cyber Security",
+    "Computer Science And Business Systems",
+    "Vlsi System Design"
+  ]
+}

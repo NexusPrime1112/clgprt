@@ -1,0 +1,18 @@
+{
+  "aicte_id": "1-44642240162",
+  "name": "Hyderabad Institute Of Technology And Management",
+  "state": "Telangana",
+  "city": "Rangareddi",
+  "address": "Gowdavelly (V),",
+  "institution_type": "Private-Self Financing",
+  "university": "Jawaharlal Nehru Technological University, Hyderabad",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Mechanical Engineering",
+    "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+    "Computer Science And Engineering (Data Science)"
+  ]
+}

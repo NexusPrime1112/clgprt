@@ -1,0 +1,21 @@
+{
+  "aicte_id": "1-44641809661",
+  "name": "Ifet College Of Engineering",
+  "state": "Tamil Nadu",
+  "city": "Viluppuram",
+  "address": "Ifet Nagar, Gangarampalaya M,Valavanur Post, Villupuram District, Tamilnadu 605 108",
+  "institution_type": "Private-Self Financing",
+  "university": "Anna University, Chennai",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science And Engineering",
+    "Electrical And Electronics Engineering",
+    "Electronics And Communications Engineering",
+    "Information Technology",
+    "Mechanical Engineering",
+    "Applied Electronics",
+    "Artificial Intelligence And Data Science",
+    "Artificial Intelligence And Machine Learning",
+    "Computer Science And Engineering (Cyber Security)"
+  ]
+}

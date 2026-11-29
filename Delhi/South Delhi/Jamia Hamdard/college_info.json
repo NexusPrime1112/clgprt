@@ -1,0 +1,17 @@
+{
+  "aicte_id": "1-44642215912",
+  "name": "Jamia Hamdard",
+  "state": "Delhi",
+  "city": "South Delhi",
+  "address": "Hamdard Nagar, New Delhi-110062",
+  "institution_type": "Govt aided",
+  "university": "Jamia Hamdard, New Delhi",
+  "tier": "Tier 2/3",
+  "tech_courses": [
+    "Computer Science & Engineering",
+    "Masters In Computer Applications",
+    "Electronics And Communication Engineering",
+    "Food Technology",
+    "Computer Science And Engineering(Artificial Intelligence)"
+  ]
+}
