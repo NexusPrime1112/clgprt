@@ -3,9 +3,8 @@
   "state": "Maharashtra",
   "city": "Aurangabad",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:57:13Z",
-  "clubs": [],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:43:06Z",
   "leads": []
 }
