@@ -3,18 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:42:41Z",
-  "clubs": [
-    {
-      "name": "Gang Green Nation",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "ganggreennation.com\nhttps://www.ganggreennation.com\nGang Green Nation\n\nYour best source for quality New York Jets news, rumors, analysis, stats and scores from the fan perspective."
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:17:11Z",
   "leads": []
 }

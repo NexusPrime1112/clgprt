@@ -3,26 +3,8 @@
   "state": "Maharashtra",
   "city": "Ahmednagar",
   "tier": "Tier 2/3",
-  "discovery_done": true,
-  "reach_enriched": false,
-  "discovered_at": "2026-11-29T16:42:33Z",
-  "clubs": [
-    {
-      "name": "Account Login Options - Anthem Blue Cross Blue Shield",
-      "platform": "web",
-      "url": "https://www.bing.com/ck/a",
-      "email": "",
-      "followers": null,
-      "snippet": "anthem.com\nhttps://www.anthem.com › account-login\nAccount Login Options - Anthem Blue Cross Blue Shield\n\nAccess your account login options for members, employers, brokers, providers, and shoppers."
-    },
-    {
-      "name": "AI Tools - Holiday - Bing",
-      "platform": "web",
-      "url": "https://www.bing.com/tools/ai/images/holiday",
-      "email": "",
-      "followers": null,
-      "snippet": "bing.com\nhttps://www.bing.com › tools › ai › images › holiday\nAI Tools - Holiday - Bing\n\nReimagine your photos with warm holiday spirit - festive, cozy, and perfect for any season."
-    }
-  ],
+  "source": "linkedin_only",
+  "linkedin_done": true,
+  "discovered_at": "2026-11-29T17:16:36Z",
   "leads": []
 }
