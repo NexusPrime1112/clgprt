@@ -1,4 +1,4 @@
-name: LinkedIn-Only CPR Worker
+name: LinkedIn-Only CPR Worker (Undetected Chromium)
 
 on:
   workflow_dispatch:
@@ -18,21 +18,26 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Install Playwright & Chromium
-        run: |
-          pip install playwright
-          playwright install chromium
-          playwright install-deps chromium
+
+      - name: Build Docker container (Zara/Nexus stack)
+        run: docker build -t clgprt-worker:latest .
+
       - name: Clone CPR Chrome Profile
         run: |
           rm -rf cpr_profile
           git clone --depth 1 "https://github.com/NexusPrime1112/cpr.git" cpr_profile
-      - name: Run LinkedIn-Only Worker
+
+      - name: Run LinkedIn-Only Worker inside Docker
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
-          PYTHONUNBUFFERED: "1"
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          python _scripts/linkedin_worker.py --profile-path cpr_profile --workflow-file linkedin_only.yml
+          docker run --rm --shm-size=2g \
+            -e GH_PAT \
+            -e GITHUB_REPOSITORY \
+            -e PYTHONUNBUFFERED=1 \
+            -e DISPLAY=:99 \
+            -v "${{ github.workspace }}:/app" \
+            -w /app \
+            clgprt-worker:latest \
+            bash -lc 'Xvfb :99 -screen 0 1366x768x24 >/tmp/xvfb.log 2>&1 & sleep 1 && python3 _scripts/linkedin_worker.py --profile-path /app/cpr_profile --workflow-file linkedin_only.yml'
