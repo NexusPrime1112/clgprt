@@ -1,0 +1,180 @@
+{
+  "active_generation": "sv_1",
+  "updated_at": "2026-11-30T12:36:36Z",
+  "total_colleges": 3497,
+  "completed_colleges": 113,
+  "remaining_colleges": 3384,
+  "total_linkedin_leads": 222,
+  "states": {
+    "Delhi": {
+      "total": 23,
+      "done": 23,
+      "leads": 0
+    },
+    "Maharashtra": {
+      "total": 463,
+      "done": 90,
+      "leads": 0
+    },
+    "Karnataka": {
+      "total": 256,
+      "done": 0,
+      "leads": 156
+    },
+    "Tamil Nadu": {
+      "total": 570,
+      "done": 0,
+      "leads": 0
+    },
+    "Telangana": {
+      "total": 229,
+      "done": 0,
+      "leads": 46
+    },
+    "Uttar Pradesh": {
+      "total": 271,
+      "done": 0,
+      "leads": 20
+    },
+    "Gujarat": {
+      "total": 144,
+      "done": 0,
+      "leads": 0
+    },
+    "West Bengal": {
+      "total": 95,
+      "done": 0,
+      "leads": 0
+    },
+    "Rajasthan": {
+      "total": 115,
+      "done": 0,
+      "leads": 0
+    },
+    "Haryana": {
+      "total": 119,
+      "done": 0,
+      "leads": 0
+    },
+    "Punjab": {
+      "total": 94,
+      "done": 0,
+      "leads": 0
+    },
+    "Kerala": {
+      "total": 181,
+      "done": 0,
+      "leads": 0
+    },
+    "Andhra Pradesh": {
+      "total": 321,
+      "done": 0,
+      "leads": 0
+    },
+    "Madhya Pradesh": {
+      "total": 206,
+      "done": 0,
+      "leads": 0
+    },
+    "Andaman And Nicobar Islands": {
+      "total": 1,
+      "done": 0,
+      "leads": 0
+    },
+    "Arunachal Pradesh": {
+      "total": 3,
+      "done": 0,
+      "leads": 0
+    },
+    "Assam": {
+      "total": 27,
+      "done": 0,
+      "leads": 0
+    },
+    "Bihar": {
+      "total": 80,
+      "done": 0,
+      "leads": 0
+    },
+    "Chandigarh": {
+      "total": 7,
+      "done": 0,
+      "leads": 0
+    },
+    "Chhattisgarh": {
+      "total": 43,
+      "done": 0,
+      "leads": 0
+    },
+    "Daman And Diu": {
+      "total": 1,
+      "done": 0,
+      "leads": 0
+    },
+    "Goa": {
+      "total": 5,
+      "done": 0,
+      "leads": 0
+    },
+    "Himachal Pradesh": {
+      "total": 20,
+      "done": 0,
+      "leads": 0
+    },
+    "Jammu And Kashmir": {
+      "total": 19,
+      "done": 0,
+      "leads": 0
+    },
+    "Jharkhand": {
+      "total": 30,
+      "done": 0,
+      "leads": 0
+    },
+    "Manipur": {
+      "total": 2,
+      "done": 0,
+      "leads": 0
+    },
+    "Meghalaya": {
+      "total": 4,
+      "done": 0,
+      "leads": 0
+    },
+    "Mizoram": {
+      "total": 2,
+      "done": 0,
+      "leads": 0
+    },
+    "Nagaland": {
+      "total": 2,
+      "done": 0,
+      "leads": 0
+    },
+    "Odisha": {
+      "total": 114,
+      "done": 0,
+      "leads": 0
+    },
+    "Puducherry": {
+      "total": 15,
+      "done": 0,
+      "leads": 0
+    },
+    "Sikkim": {
+      "total": 1,
+      "done": 0,
+      "leads": 0
+    },
+    "Tripura": {
+      "total": 5,
+      "done": 0,
+      "leads": 0
+    },
+    "Uttarakhand": {
+      "total": 29,
+      "done": 0,
+      "leads": 0
+    }
+  }
+}
