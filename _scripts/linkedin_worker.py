@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LinkedIn-Only Multi-Tab CPR Worker: searches LinkedIn directly State -> City -> College."""
+"""LinkedIn-Only CPR Worker: auto-clicks 'Sign in as', searches LinkedIn directly State -> City -> College."""
 
 from __future__ import annotations
 
@@ -59,18 +59,84 @@ def ordered_state_dirs() -> list[Path]:
     return ordered
 
 
-def search_linkedin_people(page, keywords: str, max_urls: int = 5) -> list[str]:
+def ensure_linkedin_signed_in(page) -> bool:
+    """If LinkedIn shows 'Sign in as ...' saved profile card, click it and wait for feed/redirect."""
+    url = page.url or ""
+    if "/login" not in url and "/uas/login" not in url and "/authwall" not in url and url.rstrip("/") != "https://www.linkedin.com":
+        return True
+
+    log.info("Detected LinkedIn sign-in screen (%s); checking for 'Sign in as' button...", url[:80])
+    try:
+        # Look for the 'Sign in as ...' card/button
+        selectors = [
+            "button:has-text('Sign in as')",
+            "div[role='button']:has-text('Sign in as')",
+            "a:has-text('Sign in as')",
+            "button.sign-in-form__submit-btn--full-width",
+            "[data-test-id='sign-in-as-button']",
+        ]
+        clicked = False
+        for sel in selectors:
+            loc = page.locator(sel).first
+            if loc.count() > 0 and loc.is_visible():
+                log.info("Clicking saved account button (%s)...", sel)
+                loc.click()
+                clicked = True
+                break
+
+        if not clicked:
+            # Fallback: try Google one-click or 'Sign in' button if present
+            g_btn = page.locator("button:has-text('Continue with Google'), div[role='button']:has-text('Continue with Google')").first
+            if g_btn.count() > 0 and g_btn.is_visible():
+                log.info("Clicking 'Continue with Google'...")
+                g_btn.click()
+                clicked = True
+
+        if clicked:
+            time.sleep(6.0)
+            for _ in range(5):
+                if "/feed" in page.url or "/search/" in page.url or "/in/" in page.url:
+                    log.info("Signed in successfully -> %s", page.url[:60])
+                    return True
+                time.sleep(2.0)
+    except Exception as exc:
+        log.warning("Auto sign-in click error: %s", str(exc)[:120])
+
+    if "/checkpoint" in page.url:
+        log.error("LinkedIn hit security checkpoint: %s", page.url)
+        return False
+
+    return "/login" not in page.url and "/authwall" not in page.url
+
+
+def recover_page(ctx, page):
+    try:
+        if not page.is_closed():
+            page.close()
+    except Exception:
+        pass
+    return ctx.new_page()
+
+
+def search_linkedin_people(ctx, page, keywords: str, max_urls: int = 5) -> tuple[list[str], object]:
     url = f"https://www.linkedin.com/search/results/people/?keywords={urllib.parse.quote_plus(keywords)}"
     urls: list[str] = []
     seen: set[str] = set()
     try:
-        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+        page.goto(url, wait_until="domcontentloaded", timeout=35000)
         time.sleep(random.uniform(3.0, 5.0))
-        if "/login" in page.url or "/checkpoint" in page.url or "/authwall" in page.url:
-            log.error("LinkedIn session hit login/checkpoint: %s", page.url)
+
+        if "/login" in page.url or "/uas/login" in page.url or "/authwall" in page.url:
+            if not ensure_linkedin_signed_in(page):
+                raise RuntimeError("LINKEDIN_AUTH_WALL")
+            page.goto(url, wait_until="domcontentloaded", timeout=35000)
+            time.sleep(random.uniform(3.0, 5.0))
+
+        if "/checkpoint" in page.url:
             raise RuntimeError("LINKEDIN_AUTH_WALL")
 
-        anchors = page.query_selector_all("a[href*='/in/']")
+        # Only grab profile links inside <main> search results (not sidebar/header)
+        anchors = page.query_selector_all("main a[href*='/in/']")
         for a in anchors:
             href = (a.get_attribute("href") or "").split("?")[0].rstrip("/")
             if "/in/" not in href or href.endswith("/in"):
@@ -85,15 +151,24 @@ def search_linkedin_people(page, keywords: str, max_urls: int = 5) -> list[str]:
     except RuntimeError:
         raise
     except Exception as exc:
-        log.warning("LinkedIn search err (%s): %s", keywords[:40], str(exc)[:120])
-    return urls
+        msg = str(exc)
+        log.warning("LinkedIn search err (%s): %s", keywords[:40], msg[:120])
+        if "crash" in msg.lower() or "closed" in msg.lower():
+            page = recover_page(ctx, page)
+    return urls, page
 
 
-def extract_profile_details(page, profile_url: str, college: str, city: str, state: str) -> dict | None:
+def extract_profile_details(ctx, page, profile_url: str, college: str, city: str, state: str) -> tuple[dict | None, object]:
     try:
-        page.goto(profile_url, wait_until="domcontentloaded", timeout=30000)
-        time.sleep(random.uniform(2.8, 4.8))
-        if "/login" in page.url or "/checkpoint" in page.url:
+        page.goto(profile_url, wait_until="domcontentloaded", timeout=35000)
+        time.sleep(random.uniform(2.8, 4.5))
+        if "/login" in page.url or "/uas/login" in page.url or "/authwall" in page.url:
+            if not ensure_linkedin_signed_in(page):
+                raise RuntimeError("LINKEDIN_AUTH_WALL")
+            page.goto(profile_url, wait_until="domcontentloaded", timeout=35000)
+            time.sleep(random.uniform(2.8, 4.5))
+
+        if "/checkpoint" in page.url:
             raise RuntimeError("LINKEDIN_AUTH_WALL")
 
         body_text = page.inner_text("body")
@@ -102,7 +177,7 @@ def extract_profile_details(page, profile_url: str, college: str, city: str, sta
         if h1.count() > 0:
             name = h1.inner_text().strip()
         if not name:
-            return None
+            return None, page
 
         headline = ""
         hl = page.locator("div.text-body-medium").first
@@ -125,7 +200,7 @@ def extract_profile_details(page, profile_url: str, college: str, city: str, sta
             ci = page.locator("a#top-card-text-details-contact-info").first
             if ci.count() > 0 and ci.is_visible():
                 ci.click()
-                time.sleep(random.uniform(1.2, 2.0))
+                time.sleep(random.uniform(1.0, 1.8))
                 modal = page.locator("div.artdeco-modal__content").first
                 if modal.count() > 0:
                     m_text = modal.inner_text()
@@ -164,12 +239,15 @@ def extract_profile_details(page, profile_url: str, college: str, city: str, sta
             "reach_summary": " | ".join(reach_parts),
             "status": "DISCOVERED",
             "discovered_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        }
+        }, page
     except RuntimeError:
         raise
     except Exception as exc:
-        log.warning("Profile extract err (%s): %s", profile_url[:45], str(exc)[:120])
-        return None
+        msg = str(exc)
+        log.warning("Profile extract err (%s): %s", profile_url[:45], msg[:120])
+        if "crash" in msg.lower() or "closed" in msg.lower():
+            page = recover_page(ctx, page)
+        return None, page
 
 
 def main() -> int:
@@ -208,10 +286,26 @@ def main() -> int:
             user_data_dir=str(profile_dir),
             headless=True,
             viewport={"width": 1366, "height": 768},
-            args=["--no-sandbox", "--disable-dev-shm-usage", "--disable-http2", "--disable-blink-features=AutomationControlled"],
+            args=[
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+                "--disable-gpu",
+                "--disable-http2",
+                "--disable-blink-features=AutomationControlled",
+            ],
         )
-        search_page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        profile_pages = [ctx.new_page(), ctx.new_page()]
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+
+        # Boot check: visit LinkedIn feed and auto-click 'Sign in as' if needed
+        try:
+            page.goto("https://www.linkedin.com/feed/", wait_until="domcontentloaded", timeout=35000)
+            time.sleep(3.0)
+            if not ensure_linkedin_signed_in(page):
+                log.error("Could not sign into LinkedIn on boot.")
+                ctx.close()
+                return 1
+        except Exception as exc:
+            log.warning("Boot check nav warning: %s", str(exc)[:120])
 
         try:
             for clg_dir in pending_dirs:
@@ -236,13 +330,14 @@ def main() -> int:
                 q_name = clean_college_query(clg_name)
                 log.info("[LinkedIn] Searching: %s (%s, %s)", clg_name, city_name, state_name)
 
-                urls = search_linkedin_people(
-                    search_page,
+                urls, page = search_linkedin_people(
+                    ctx,
+                    page,
                     f"{q_name} Campus Ambassador OR President OR Lead OR E-Cell OR Coordinator",
                     max_urls=5,
                 )
                 if len(urls) < 3:
-                    extra = search_linkedin_people(search_page, f"{q_name} student", max_urls=5)
+                    extra, page = search_linkedin_people(ctx, page, f"{q_name} student", max_urls=5)
                     for u in extra:
                         if u not in urls:
                             urls.append(u)
@@ -250,9 +345,8 @@ def main() -> int:
                             break
 
                 leads: list[dict] = []
-                for idx, u in enumerate(urls[:5]):
-                    p_tab = profile_pages[idx % len(profile_pages)]
-                    det = extract_profile_details(p_tab, u, clg_name, city_name, state_name)
+                for u in urls[:5]:
+                    det, page = extract_profile_details(ctx, page, u, clg_name, city_name, state_name)
                     if det:
                         leads.append(det)
 
@@ -262,7 +356,7 @@ def main() -> int:
                     "city": city_name,
                     "tier": "Tier 2/3",
                     "source": "linkedin_only",
-                    "linkedin_done": True,
+                    "linkedin_done": bool(leads),
                     "discovered_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                     "leads": leads,
                 }
